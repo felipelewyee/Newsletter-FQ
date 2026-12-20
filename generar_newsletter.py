@@ -244,7 +244,7 @@ def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
     html_lines.append('        <tr>')
     html_lines.append(f'          <td bgcolor="{COLOR_PRIMARIO}" style="padding: 20px; text-align: center;">')
     html_lines.append(f'            <h1 style="margin: 0; color: white; font-size: 24px; font-family: Arial, sans-serif;">📰 Newsletter - Facultad de Química UNAM</h1>')
-    html_lines.append(f'            <p style="margin: 10px 0 0 0; color: white; font-size: 16px; font-family: Arial, sans-serif;">Artículos publicados - {html.escape(fecha_legible)}</p>')
+    html_lines.append(f'            <p style="margin: 10px 0 0 0; color: white; font-size: 16px; font-family: Arial, sans-serif;">Artículos publicados en {html.escape(fecha_legible)}</p>')
     html_lines.append('          </td>')
     html_lines.append('        </tr>')
     
