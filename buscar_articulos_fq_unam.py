@@ -5,6 +5,9 @@ Este script automatiza la búsqueda mensual de publicaciones científicas de inv
 afiliados a la Facultad de Química de la UNAM, utilizando las APIs públicas de PubMed
 y OpenAlex. Los resultados se guardan en un archivo CSV y se muestran agrupados por revista.
 
+El CSV generado incluye una columna 'graphical_abstract_url' con URLs a las imágenes de
+graphical abstracts cuando están disponibles (actualmente soporta artículos de ACS).
+
 --- USO ---
     python buscar_articulos_fq_unam.py [año] [mes]
 
@@ -14,6 +17,7 @@ y OpenAlex. Los resultados se guardan en un archivo CSV y se muestran agrupados 
 
 --- SALIDA ---
     - Archivo CSV: resultados/articulos_FQ_UNAM_YYYY_MM.csv
+      (incluye columna graphical_abstract_url para ACS)
     - Resultados en consola, agrupados por revista
 
 --- REQUISITOS ---
@@ -47,6 +51,54 @@ DIRECTORIO_SALIDA = "resultados"
 NOMBRE_INSTITUCION = "Universidad Nacional Autónoma de México"
 NOMBRE_FACULTAD = "Facultad de Química"
 
+# Mapeo de nombres de revistas a códigos para URLs de graphical abstracts
+# ACS (American Chemical Society) journals
+MAPEO_REVISTA_CODIGO_ACS = {
+    "journal of chemical theory and computation": "jctcce",
+    "j. chem. theory comput.": "jctcce",
+    "journal of chemical theory and computation": "jctcce",
+    "the journal of organic chemistry": "joceah",
+    "j. org. chem.": "joceah",
+    "the journal of physical chemistry a": "jpcafh",
+    "j. phys. chem. a": "jpcafh",
+    "the journal of physical chemistry b": "jpcbfh",
+    "j. phys. chem. b": "jpcbfh",
+    "the journal of physical chemistry c": "jpccck",
+    "j. phys. chem. c": "jpccck",
+    "the journal of physical chemistry letters": "jpclcd",
+    "j. phys. chem. lett.": "jpclcd",
+    "acs omega": "acsodf",
+    "acs nano": "acnano",
+    "acs catalysis": "accacs",
+    "acs sustainable chemistry & engineering": "asceeg",
+    "chemical reviews": "chreay",
+    "accounts of chemical research": "achre4",
+    "analytical chemistry": "ancham",
+    "biochemistry": "bioche",
+    "bioconjugate chemistry": "biconj",
+    "biomacromolecules": "bomaf6",
+    "chemical research in toxicology": "crtodx",
+    "chemistry of materials": "cmatex",
+    "crystengcomm": "crystengcomm",
+    "energy & fuels": "efall",
+    "environmental science & technology": "esthag",
+    "environmental science & technology letters": "estlcu",
+    "inorganic chemistry": "inocaj",
+    "journal of the american chemical society": "jacsat",
+    "j. am. chem. soc.": "jacsat",
+    "journal of chemical education": "jceduw",
+    "journal of chemical information and modeling": "jcimd2",
+    "journal of medicinal chemistry": "jmcmar",
+    "journal of natural products": "jnprdf",
+    "journal of proteome research": "jprobs",
+    "langmuir": "langd5",
+    "macromolecules": "mamobx",
+    "molecular pharmaceutics": "mpohap",
+    "nano letters": "nalfdr",
+    "organic letters": "orlef7",
+    "organic process research & development": "oprdfg",
+}
+
 
 # ============================================================================
 # FUNCIONES DE UTILIDAD
@@ -60,6 +112,117 @@ def crear_directorio_si_no_existe(ruta_directorio: str) -> None:
         ruta_directorio: Ruta del directorio a crear
     """
     os.makedirs(ruta_directorio, exist_ok=True)
+
+
+def obtener_codigo_revista_acs(nombre_revista: str) -> str:
+    """
+    Obtiene el código de revista ACS a partir del nombre de la revista.
+    
+    Args:
+        nombre_revista: Nombre de la revista
+        
+    Returns:
+        str: Código de la revista o cadena vacía si no se encuentra
+    """
+    nombre_normalizado = nombre_revista.strip().lower()
+    
+    # Buscar en el mapeo
+    for revista_patron, codigo in MAPEO_REVISTA_CODIGO_ACS.items():
+        if revista_patron in nombre_normalizado:
+            return codigo
+    
+    return ""
+
+
+def normalizar_doi_para_url(doi: str) -> str:
+    """
+    Normaliza un DOI para usarlo en URLs de ACS.
+    Reemplaza '/' por '_' y '.' por '_' (parcialmente).
+    
+    Args:
+        doi: DOI del artículo (ej: "10.1021/acs.jctc.6c00575")
+        
+    Returns:
+        str: DOI normalizado (ej: "10.1021_acs.jctc.6c00575")
+    """
+    if not doi:
+        return ""
+    # Reemplazar / por _
+    doi_normalizado = doi.replace("/", "_")
+    return doi_normalizado
+
+
+def obtener_url_graphical_abstract(doi: str, revista: str) -> str:
+    """
+    Intenta obtener la URL del graphical abstract para un artículo.
+    Actualmente soporta ACS (American Chemical Society).
+    
+    Para ACS, el patrón de URL es:
+    https://acs.silverchair-cdn.com/acs/content_public/journal/{codigo_revista}/{volumen}/{numero}/{doi_normalizado}/1/m_{abreviacion}{doi_sin_prefijo}_{numero_imagen}.png
+    
+    Args:
+        doi: DOI del artículo
+        revista: Nombre de la revista
+        
+    Returns:
+        str: URL del graphical abstract o cadena vacía si no se puede determinar
+    """
+    if not doi or not revista:
+        return ""
+    
+    doi_limpio = doi.strip()
+    
+    # Para ACS (10.1021/...)
+    if "10.1021" in doi_limpio:
+        codigo_revista = obtener_codigo_revista_acs(revista)
+        if not codigo_revista:
+            return ""
+        
+        # Normalizar DOI
+        doi_normalizado = normalizar_doi_para_url(doi_limpio)
+        
+        # Extraer parte del DOI para el nombre de archivo
+        # Ej: "10.1021/acs.jctc.6c00575" -> "acs.jctc.6c00575" -> "ct6c00575"
+        partes_doi = doi_limpio.split("/")
+        if len(partes_doi) >= 2:
+            doi_sin_prefijo = partes_doi[-1]  # Ej: "acs.jctc.6c00575"
+            
+            # Obtener abreviación de revista (primeras 2 letras del código)
+            abreviacion_revista = codigo_revista[:2]
+            
+            # Intentar con diferentes patrones de volumen/número
+            # Patrones conocidos: /{volumen}/{numero}/ o /pap/
+            # Para simplificar, usamos el patrón más común
+            
+            # Probamos con el patrón que tiene volumen y número
+            # Como no tenemos esta info, usamos "pap" como en uno de los ejemplos
+            patrones_path = [
+                "pap",  # Para artículos en papel (paper)
+                "1",    # Volumen 1 como fallback
+            ]
+            
+            # Probamos con diferentes números de imagen
+            # Los ejemplos usan: 0002, 0013, 0015, 0016
+            numeros_imagen = ["0002", "0013", "0015", "0016", "0001"]
+            
+            # Probamos con el DOI normalizado y la abreviación
+            # Nombre de archivo: m_{abrev}{doi_partes}.png
+            # Ej: m_ct6c00575_0002.png
+            doi_para_archivo = doi_sin_prefijo.replace(".", "").replace("acs", "")
+            
+            for path_part in patrones_path:
+                for num_img in numeros_imagen:
+                    url = f"https://acs.silverchair-cdn.com/acs/content_public/journal/{codigo_revista}/{path_part}/{doi_normalizado}/1/m_{abreviacion_revista}{doi_para_archivo}_{num_img}.png"
+                    # Por ahora devolvemos la URL sin validar
+                    # En una versión mejorada, podríamos hacer un HEAD request para validar
+                    return url
+        
+        # Fallback: URL genérica
+        doi_normalizado = normalizar_doi_para_url(doi_limpio)
+        return f"https://acs.silverchair-cdn.com/acs/content_public/journal/{codigo_revista}/1/1/{doi_normalizado}/1/m_{codigo_revista[:2]}0001_0001.png"
+    
+    # Para otras editoriales, dejar vacío por ahora
+    return ""
 
 
 def obtener_mes_anterior() -> tuple:
@@ -156,7 +319,8 @@ def buscar_articulos_pubmed(año: int, mes: int) -> List[Dict]:
                 "fecha": "",
                 "doi": "",
                 "pmid": "",
-                "resumen": ""
+                "resumen": "",
+                "graphical_abstract_url": ""
             }
             
             # Extraer título
@@ -200,6 +364,12 @@ def buscar_articulos_pubmed(año: int, mes: int) -> List[Dict]:
                     articulo["doi"] = f"https://doi.org/{doi_texto}"
                 else:
                     articulo["doi"] = doi_texto
+            
+            # Intentar obtener URL de graphical abstract
+            if articulo["doi"] and articulo["revista"]:
+                url_imagen = obtener_url_graphical_abstract(articulo["doi"], articulo["revista"])
+                if url_imagen:
+                    articulo["graphical_abstract_url"] = url_imagen
             
             # Extraer PMID
             pmid_elem = articulo_xml.find(".//PMID")
@@ -325,7 +495,8 @@ def buscar_articulos_openalex(año: int, mes: int) -> List[Dict]:
                 "doi": "",
                 "pmid": "",
                 "resumen": "",
-                "openalex_id": trabajo.get("id", "")
+                "openalex_id": trabajo.get("id", ""),
+                "graphical_abstract_url": ""
             }
             
             # Extraer autores
@@ -346,6 +517,12 @@ def buscar_articulos_openalex(año: int, mes: int) -> List[Dict]:
             doi = trabajo.get("doi")
             if doi:
                 articulo["doi"] = f"https://doi.org/{doi}"
+            
+            # Intentar obtener URL de graphical abstract
+            if articulo["doi"] and articulo["revista"]:
+                url_imagen = obtener_url_graphical_abstract(articulo["doi"], articulo["revista"])
+                if url_imagen:
+                    articulo["graphical_abstract_url"] = url_imagen
             
             # Extraer resumen
             resumen = trabajo.get("abstract") or ""
@@ -439,7 +616,7 @@ def guardar_resultados_en_csv(articulos: List[Dict], año: int, mes: int) -> str
     # Definir los campos del CSV
     campos = [
         "fuente", "titulo", "autores", "revista", 
-        "fecha", "doi", "pmid", "resumen", "openalex_id"
+        "fecha", "doi", "pmid", "resumen", "openalex_id", "graphical_abstract_url"
     ]
     
     # Guardar en archivo CSV

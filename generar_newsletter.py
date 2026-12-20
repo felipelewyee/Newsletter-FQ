@@ -7,6 +7,10 @@ Este script automatiza la creación de newsletters a partir de los archivos CSV
 generados por buscar_articulos_fq_unam.py. Permite filtrar por revistas específicas
 o usar todos los artículos sin filtrar si no se especifica ninguna revista.
 
+SOPORTE PARA GRAPHICAL ABSTRACTS:
+    Si el archivo CSV contiene una columna 'graphical_abstract_url' con URLs de imágenes,
+    el script incluirá automáticamente las imágenes en el newsletter.
+
 --- USO ---
     python generar_newsletter.py [opciones]
 
@@ -204,6 +208,23 @@ def formatear_doi_url(doi: str) -> str:
 # GENERADOR DE HTML PARA EMAIL
 # ============================================================================
 
+def obtener_url_imagen_articulo(articulo: Dict) -> str:
+    """
+    Obtiene la URL de la imagen de graphical abstract de un artículo.
+    
+    Args:
+        articulo: Diccionario con los datos del artículo
+        
+    Returns:
+        str: URL de la imagen, o cadena vacía si no hay
+    """
+    # Verificar si el artículo tiene URL de graphical abstract
+    url = articulo.get("graphical_abstract_url", "")
+    if url:
+        return url.strip()
+    return ""
+
+
 def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
     """
     Genera un newsletter en formato HTML optimizado para envío por correo electrónico.
@@ -273,11 +294,17 @@ def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
                 autores = articulo.get("autores", "")
                 doi = articulo.get("doi", "")
                 doi_url = formatear_doi_url(doi)
+                imagen_url = obtener_url_imagen_articulo(articulo)
                 
                 html_lines.append('                <td width="50%" valign="top" style="padding: 10px;">')
                 html_lines.append(f'                  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO_ARTICULO}" style="border: 1px solid {COLOR_BORDE}; border-collapse: collapse;">')
                 html_lines.append('                    <tr><td style="padding: 15px;">')
                 html_lines.append(f'                      <h3 style="margin: 0 0 10px 0; color: {COLOR_TEXTO}; font-size: 16px;">{html.escape(titulo)}</h3>')
+                
+                # Incluir imagen de graphical abstract si está disponible
+                if imagen_url:
+                    html_lines.append(f'                      <p style="margin: 5px 0; text-align: center;"><img src="{imagen_url}" alt="Graphical Abstract" style="max-width: 100%; height: auto; display: block; margin: 0 auto;" /></p>')
+                
                 html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Revista:</strong> <font color="{COLOR_PRIMARIO}"><i><b>{html.escape(revista)}</b></i></font></p>')
                 if autores:
                     html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Autores:</strong> {html.escape(autores)}</p>')
@@ -296,11 +323,17 @@ def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
                 autores = articulo.get("autores", "")
                 doi = articulo.get("doi", "")
                 doi_url = formatear_doi_url(doi)
+                imagen_url = obtener_url_imagen_articulo(articulo)
                 
                 html_lines.append('                <td width="50%" valign="top" style="padding: 10px;">')
                 html_lines.append(f'                  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO_ARTICULO}" style="border: 1px solid {COLOR_BORDE}; border-collapse: collapse;">')
                 html_lines.append('                    <tr><td style="padding: 15px;">')
                 html_lines.append(f'                      <h3 style="margin: 0 0 10px 0; color: {COLOR_TEXTO}; font-size: 16px;">{html.escape(titulo)}</h3>')
+                
+                # Incluir imagen de graphical abstract si está disponible
+                if imagen_url:
+                    html_lines.append(f'                      <p style="margin: 5px 0; text-align: center;"><img src="{imagen_url}" alt="Graphical Abstract" style="max-width: 100%; height: auto; display: block; margin: 0 auto;" /></p>')
+                
                 html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Revista:</strong> <font color="{COLOR_PRIMARIO}"><i><b>{html.escape(revista)}</b></i></font></p>')
                 if autores:
                     html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Autores:</strong> {html.escape(autores)}</p>')
