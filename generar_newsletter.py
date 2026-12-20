@@ -1,10 +1,11 @@
+#!/usr/bin/env python3
 """
 Script para generar un newsletter mensual con artículos de la Facultad de Química UNAM
 en formato HTML optimizado para envío por correo electrónico.
 
 Este script automatiza la creación de newsletters a partir de los archivos CSV
 generados por buscar_articulos_fq_unam.py. Permite filtrar por revistas específicas
-y agrupar artículos por revista.
+o usar todos los artículos sin filtrar si no se especifica ninguna revista.
 
 --- USO ---
     python generar_newsletter.py [opciones]
@@ -13,16 +14,20 @@ y agrupar artículos por revista.
     --csv FILE        Especificar un archivo CSV concreto para procesar
     --revistas LIST   Lista de revistas a filtrar, separadas por coma
                       Ejemplo: "Journal of Chemical Theory,Angewandte Chemie"
+                      Si no se especifica, NO se aplica filtro (se usan TODOS los artículos)
     --fecha FECHA     Fecha en formato YYYY-MM o 'YYYY MM' (ej: 2026-12 o '2026 12')
                       Si no se especifica, usa el mes anterior al actual
     --salida FILE     Archivo de salida. Si no se especifica, se genera automáticamente
                       con el nombre: newsletter_YYYY_MM.html
 
 --- EJEMPLOS ---
-    # Usar el mes anterior con revistas default
+    # Usar el mes anterior con TODOS los artículos (sin filtrar)
     python generar_newsletter.py
 
-    # Especificar fecha y revistas
+    # Especificar fecha y usar TODOS los artículos
+    python generar_newsletter.py --fecha "2026 12"
+
+    # Filtrar por revistas específicas
     python generar_newsletter.py --fecha "2026 12" --revistas "Journal of Chemical Theory,Angewandte Chemie"
 
     # Especificar archivo CSV
@@ -58,19 +63,21 @@ COLOR_BORDE = "#e0e0e0"  # Gris claro
 # Ancho estándar para newsletters por email
 ANCHO_EMAIL = 600
 
-# Revistas de alto impacto en química (valores por defecto)
-REVISTAS_DEFAULT = [
-    "Journal of the American Chemical Society",
-    "Angewandte Chemie",
-    "Chemical Communications",
-    "Nature Chemistry",
-    "Science",
-    "Journal of Chemical Theory and Computation",
-    "Chemical Science",
-    "ACS Central Science",
-    "Journal of Organic Chemistry",
-    "Inorganic Chemistry"
-]
+# Nombres de meses en español
+MESES_ESPANOL = {
+    1: "Enero",
+    2: "Febrero",
+    3: "Marzo",
+    4: "Abril",
+    5: "Mayo",
+    6: "Junio",
+    7: "Julio",
+    8: "Agosto",
+    9: "Septiembre",
+    10: "Octubre",
+    11: "Noviembre",
+    12: "Diciembre"
+}
 
 
 # ============================================================================
@@ -114,6 +121,20 @@ def parsear_fecha(fecha_str: str) -> Tuple[int, int]:
         return año, mes
     else:
         raise ValueError(f"Formato de fecha inválido: {fecha_str}")
+
+
+def formatear_fecha_legible(año: int, mes: int) -> str:
+    """
+    Formatea año y mes en formato legible en español (ej: "Marzo 2026").
+    
+    Args:
+        año: Año
+        mes: Mes (1-12)
+        
+    Returns:
+        str: Fecha en formato "NombreDelMes Año" en español
+    """
+    return f"{MESES_ESPANOL[mes]} {año}"
 
 
 # ============================================================================
@@ -183,18 +204,20 @@ def formatear_doi_url(doi: str) -> str:
 # GENERADOR DE HTML PARA EMAIL
 # ============================================================================
 
-def generar_html(articulos: List[Dict]) -> str:
+def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
     """
     Genera un newsletter en formato HTML optimizado para envío por correo electrónico.
     
-    Usa:
-    - Tablas anidadas para layout
-    - Atributos HTML (bgcolor, font color) + CSS inline para máxima compatibilidad
-    - DOCTYPE XHTML 1.0 Transitional
-    - Caracteres HTML escapados
+    Args:
+        articulos: Lista de artículos a incluir en el newsletter
+        año: Año de los artículos
+        mes: Mes de los artículos
+        
+    Returns:
+        str: Código HTML completo del newsletter
     """
     grupos = agrupar_por_revista(articulos)
-    fecha_actual = datetime.now().strftime("%B %Y")
+    fecha_legible = formatear_fecha_legible(año, mes)
     
     html_lines = []
     
@@ -221,7 +244,7 @@ def generar_html(articulos: List[Dict]) -> str:
     html_lines.append('        <tr>')
     html_lines.append(f'          <td bgcolor="{COLOR_PRIMARIO}" style="padding: 20px; text-align: center;">')
     html_lines.append(f'            <h1 style="margin: 0; color: white; font-size: 24px; font-family: Arial, sans-serif;">📰 Newsletter - Facultad de Química UNAM</h1>')
-    html_lines.append(f'            <p style="margin: 10px 0 0 0; color: white; font-size: 16px; font-family: Arial, sans-serif;">Artículos publicados - {html.escape(fecha_actual)}</p>')
+    html_lines.append(f'            <p style="margin: 10px 0 0 0; color: white; font-size: 16px; font-family: Arial, sans-serif;">Artículos publicados - {html.escape(fecha_legible)}</p>')
     html_lines.append('          </td>')
     html_lines.append('        </tr>')
     
@@ -299,7 +322,7 @@ def generar_html(articulos: List[Dict]) -> str:
     # PIE DE PÁGINA
     html_lines.append('        <tr>')
     html_lines.append(f'          <td bgcolor="{COLOR_FONDO}" style="padding: 20px; text-align: center; font-size: 12px; color: {COLOR_TEXTO_CLARO}; border-top: 1px solid {COLOR_BORDE};">')
-    html_lines.append('            Newsletter generado automáticamente - Facultad de Química UNAM')
+    html_lines.append('            Newsletter compilado por Dr. Juan Felipe Huan Lew Yee y QuART group')
     html_lines.append('          </td>')
     html_lines.append('        </tr>')
     
@@ -334,8 +357,9 @@ def main():
     parser.add_argument(
         "--revistas",
         type=str,
-        default=",".join(REVISTAS_DEFAULT),
-        help="Lista de revistas a filtrar, separadas por coma"
+        default=None,
+        help="Lista de revistas a filtrar, separadas por coma. "
+             "Si no se especifica, NO se aplica filtro (se usan TODOS los artículos)"
     )
     
     parser.add_argument(
@@ -369,15 +393,7 @@ def main():
         print(f"📅 No se especificó fecha, usando el mes anterior: {año}-{mes:02d}")
     
     # ========================================================================
-    # 2. PROCESAR REVISTAS
-    # ========================================================================
-    revistas = [r.strip() for r in args.revistas.split(",") if r.strip()]
-    if not revistas:
-        revistas = REVISTAS_DEFAULT
-    print(f"🔍 Revistas a filtrar: {', '.join(revistas)}")
-    
-    # ========================================================================
-    # 3. OBTENER ARCHIVOS CSV
+    # 2. OBTENER ARCHIVOS CSV
     # ========================================================================
     if args.csv:
         archivos_csv = [args.csv]
@@ -391,7 +407,7 @@ def main():
             sys.exit(1)
     
     # ========================================================================
-    # 4. LEER ARTÍCULOS
+    # 3. LEER ARTÍCULOS
     # ========================================================================
     todos_articulos = []
     for archivo in archivos_csv:
@@ -404,22 +420,30 @@ def main():
         sys.exit(1)
     
     # ========================================================================
-    # 5. FILTRAR ARTÍCULOS
+    # 4. FILTRAR ARTÍCULOS (solo si se especificaron revistas)
     # ========================================================================
-    articulos_filtrados = filtrar_por_revistas(todos_articulos, revistas)
-    print(f"✅ Artículos filtrados: {len(articulos_filtrados)}")
+    if args.revistas:
+        # Usar revistas especificadas y filtrar
+        revistas = [r.strip() for r in args.revistas.split(",") if r.strip()]
+        print(f"🔍 Filtrando por revistas: {', '.join(revistas)}")
+        articulos_filtrados = filtrar_por_revistas(todos_articulos, revistas)
+        print(f"✅ Artículos filtrados: {len(articulos_filtrados)}")
+        
+        if not articulos_filtrados:
+            print("⚠️  No se encontraron artículos en las revistas especificadas.")
+            sys.exit(1)
+    else:
+        # NO filtrar, usar todos los artículos
+        articulos_filtrados = todos_articulos
+        print(f"✅ Total de artículos: {len(articulos_filtrados)} (sin filtro por revista)")
     
-    if not articulos_filtrados:
-        print("⚠️  No se encontraron artículos en las revistas especificadas.")
-        sys.exit(1)
+    # ========================================================================
+    # 5. GENERAR HTML
+    # ========================================================================
+    contenido = generar_html(articulos_filtrados, año, mes)
     
     # ========================================================================
-    # 6. GENERAR HTML
-    # ========================================================================
-    contenido = generar_html(articulos_filtrados)
-    
-    # ========================================================================
-    # 7. GUARDAR RESULTADO
+    # 6. GUARDAR RESULTADO
     # ========================================================================
     if args.salida:
         nombre_archivo = args.salida
@@ -439,7 +463,7 @@ def main():
         sys.exit(1)
     
     # ========================================================================
-    # 8. MOSTRAR PREVIEW
+    # 7. MOSTRAR PREVIEW
     # ========================================================================
     preview = contenido[:1500] + "..." if len(contenido) > 1500 else contenido
     print(f"\n--- Preview ---\n{preview}")
