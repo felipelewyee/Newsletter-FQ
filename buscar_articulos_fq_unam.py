@@ -28,11 +28,14 @@ graphical abstracts cuando están disponibles (actualmente soporta artículos de
 # BIBLIOTECAS / IMPORTACIONES
 # ============================================================================
 import argparse
+import calendar
 import csv
+import glob
 import os
+import re
 import sys
 from datetime import datetime, timedelta
-from typing import List, Dict
+from typing import List, Dict, Optional, Set, Tuple
 import requests
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -238,28 +241,108 @@ def obtener_mes_anterior() -> tuple:
     return (ultimo_dia_del_mes_anterior.year, ultimo_dia_del_mes_anterior.month)
 
 
+MESES_PUBMED = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+    "january": 1, "february": 2, "march": 3, "april": 4, "june": 6,
+    "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
+}
+
+
 def formatear_rango_fechas_pubmed(año: int, mes: int) -> str:
     """
     Formatea un rango de fechas para usar en la API de PubMed.
-    
+    Usa el último día real del mes para evitar solapamientos con el día 1 del mes siguiente.
+
     Args:
         año: Año de búsqueda
         mes: Mes de búsqueda (1-12)
-    
+
     Returns:
         str: Rango de fechas en formato PubMed
     """
-    # Calcular mes siguiente
-    mes_siguiente = mes + 1
-    año_siguiente = año
-    
-    if mes_siguiente > 12:
-        mes_siguiente = 1
-        año_siguiente = año + 1
-    
+    ultimo_dia = calendar.monthrange(año, mes)[1]
+
     # Formato: YYYY/MM/DD[Date - Publication]
     return (f"{año}/{mes:02d}/01[Date - Publication]:"
-            f"{año_siguiente}/{mes_siguiente:02d}/01[Date - Publication]")
+            f"{año}/{mes:02d}/{ultimo_dia:02d}[Date - Publication]")
+
+
+def parsear_mes_pubmed(mes_texto: Optional[str]) -> Optional[int]:
+    """Convierte un mes de XML de PubMed ('Jan', '01', 'January', etc.) a entero 1-12."""
+    if not mes_texto:
+        return None
+    limpio = mes_texto.strip().lower()
+    if limpio.isdigit():
+        valor = int(limpio)
+        return valor if 1 <= valor <= 12 else None
+    return MESES_PUBMED.get(limpio) or MESES_PUBMED.get(limpio[:3])
+
+
+def extraer_fecha_elemento_pubmed(fecha_elem: Optional[ET.Element]) -> Tuple[Optional[int], Optional[int], str]:
+    """Extrae (año, mes, texto_fecha) de un elemento PubDate o ArticleDate."""
+    if fecha_elem is None:
+        return (None, None, "")
+
+    partes_fecha = []
+    for parte in ["Year", "Month", "Day"]:
+        elem = fecha_elem.find(parte)
+        if elem is not None and elem.text:
+            partes_fecha.append(elem.text.strip())
+
+    año_texto = fecha_elem.findtext("Year")
+    mes_texto = fecha_elem.findtext("Month")
+    año_num = int(año_texto.strip()) if año_texto and año_texto.strip().isdigit() else None
+    mes_num = parsear_mes_pubmed(mes_texto)
+
+    # Fallback para Season o MedlineDate (ej: "Nov-Dec", "2026 Jan-Feb")
+    season_texto = fecha_elem.findtext("Season")
+    if (año_num is None or mes_num is None) and season_texto:
+        season = season_texto.strip()
+        partes_fecha.append(season)
+        if mes_num is None:
+            match_mes = re.search(r"\b([A-Za-z]{3,9})\b", season)
+            if match_mes:
+                mes_num = parsear_mes_pubmed(match_mes.group(1))
+
+    if (año_num is None or mes_num is None) and fecha_elem.findtext("MedlineDate"):
+        medline = fecha_elem.findtext("MedlineDate").strip()
+        if not partes_fecha:
+            partes_fecha = [medline]
+        match_año = re.search(r"\b(\d{4})\b", medline)
+        if año_num is None and match_año:
+            año_num = int(match_año.group(1))
+        if mes_num is None:
+            match_mes = re.search(r"\b([A-Za-z]{3,9})\b", medline)
+            if match_mes:
+                mes_num = parsear_mes_pubmed(match_mes.group(1))
+
+    return (año_num, mes_num, "-".join(partes_fecha))
+
+
+def obtener_fecha_canonica_pubmed(articulo_xml: ET.Element) -> Tuple[Optional[Tuple[int, int]], str]:
+    """
+    Determina una única fecha canónica (año, mes) para un artículo de PubMed,
+    evitando que un mismo artículo aparezca en dos meses cuando PubDate y
+    ArticleDate (epub) pertenecen a meses distintos.
+
+    Prioridad:
+    1. PubDate si incluye año y mes.
+    2. ArticleDate[@DateType='Electronic'] si incluye año y mes.
+    3. PubDate si solo incluye año (se asigna enero de ese año).
+    """
+    pub_año, pub_mes, pub_texto = extraer_fecha_elemento_pubmed(articulo_xml.find(".//PubDate"))
+    elec_año, elec_mes, elec_texto = extraer_fecha_elemento_pubmed(
+        articulo_xml.find('.//ArticleDate[@DateType="Electronic"]')
+    )
+
+    if pub_año is not None and pub_mes is not None:
+        return ((pub_año, pub_mes), pub_texto)
+    if elec_año is not None and elec_mes is not None:
+        return ((elec_año, elec_mes), elec_texto)
+    if pub_año is not None:
+        return ((pub_año, 1), pub_texto)
+    return (None, pub_texto or elec_texto)
 
 
 # ============================================================================
@@ -308,15 +391,21 @@ def buscar_articulos_pubmed(año: int, mes: int) -> List[Dict]:
         
         # Parsear el XML para extraer información de cada artículo
         articulos = []
+        omitidos_por_fecha = 0
         root = ET.fromstring(respuesta.text)
         
         for articulo_xml in root.findall(".//PubmedArticle"):
+            fecha_canonica, fecha_texto = obtener_fecha_canonica_pubmed(articulo_xml)
+            if fecha_canonica is not None and fecha_canonica != (año, mes):
+                omitidos_por_fecha += 1
+                continue
+
             articulo = {
                 "fuente": "PubMed",
                 "titulo": "",
                 "autores": "",
                 "revista": "",
-                "fecha": "",
+                "fecha": fecha_texto,
                 "doi": "",
                 "pmid": "",
                 "resumen": "",
@@ -345,17 +434,6 @@ def buscar_articulos_pubmed(año: int, mes: int) -> List[Dict]:
             if revista_elem is not None and revista_elem.text:
                 articulo["revista"] = revista_elem.text.strip()
             
-            # Extraer fecha
-            fecha_elem = articulo_xml.find(".//PubDate")
-            if fecha_elem is not None:
-                partes_fecha = []
-                for parte in ["Year", "Month", "Day"]:
-                    elem = fecha_elem.find(parte)
-                    if elem is not None and elem.text:
-                        partes_fecha.append(elem.text)
-                if partes_fecha:
-                    articulo["fecha"] = "-".join(partes_fecha)
-            
             # Extraer DOI
             doi_elem = articulo_xml.find(".//ELocationID[@EIdType='doi']")
             if doi_elem is not None and doi_elem.text:
@@ -383,6 +461,11 @@ def buscar_articulos_pubmed(año: int, mes: int) -> List[Dict]:
             
             articulos.append(articulo)
         
+        if omitidos_por_fecha > 0:
+            print(
+                f"⏭️  Se omitieron {omitidos_por_fecha} artículos de PubMed cuya fecha "
+                f"canónica no corresponde a {año}-{mes:02d}."
+            )
         print(f"✅ Encontrados {len(articulos)} artículos en PubMed.")
         return articulos
         
@@ -563,34 +646,71 @@ def mensaje_busqueda_manual(año: int, mes: int) -> List[Dict]:
 # FUNCIONES DE PROCESAMIENTO DE DATOS
 # ============================================================================
 
-def eliminar_articulos_duplicados(articulos: List[Dict]) -> List[Dict]:
+def cargar_dois_meses_anteriores(año: int, mes: int) -> Set[str]:
     """
-    Elimina artículos duplicados basándose en el DOI.
+    Carga los DOIs ya registrados en archivos CSV de meses anteriores al período buscado.
+    Evita duplicados si PubMed actualiza posteriormente la fecha de un artículo.
+    """
+    dois_previos: Set[str] = set()
+    patron = os.path.join(DIRECTORIO_SALIDA, "articulos_FQ_UNAM_*.csv")
+    for ruta in glob.glob(patron):
+        nombre = os.path.basename(ruta)
+        match = re.match(r"articulos_FQ_UNAM_(\d{4})_(\d{2})\.csv$", nombre)
+        if not match:
+            continue
+        archivo_año, archivo_mes = int(match.group(1)), int(match.group(2))
+        if (archivo_año, archivo_mes) >= (año, mes):
+            continue
+        try:
+            with open(ruta, mode='r', encoding='utf-8') as archivo_csv:
+                for fila in csv.DictReader(archivo_csv):
+                    doi = (fila.get("doi") or "").strip().lower()
+                    if doi:
+                        dois_previos.add(doi)
+        except Exception as error:
+            print(f"⚠️  No se pudo leer {ruta} para deduplicación: {error}")
+    return dois_previos
+
+
+def eliminar_articulos_duplicados(
+    articulos: List[Dict],
+    dois_previos: Optional[Set[str]] = None
+) -> List[Dict]:
+    """
+    Elimina artículos duplicados basándose en el DOI, tanto dentro del mes actual
+    como contra meses anteriores si se proporciona dois_previos.
     Mantiene solo la primera aparición de cada artículo.
     
     Args:
         articulos: Lista de artículos
+        dois_previos: Conjunto opcional de DOIs ya incluidos en meses anteriores
     
     Returns:
         List[Dict]: Lista de artículos sin duplicados
     """
-    dois_vistos = set()
+    dois_vistos = set(dois_previos) if dois_previos else set()
     articulos_unicos = []
+    duplicados_mes_actual = 0
+    duplicados_meses_anteriores = 0
     
     for articulo in articulos:
         doi = articulo.get("doi", "").strip().lower()
         
-        if doi and doi not in dois_vistos:
+        if doi and doi in dois_vistos:
+            if dois_previos and doi in dois_previos:
+                duplicados_meses_anteriores += 1
+            else:
+                duplicados_mes_actual += 1
+            continue
+        if doi:
             dois_vistos.add(doi)
-            articulos_unicos.append(articulo)
-        elif not doi:
-            # Si no tiene DOI, incluir igual (no podemos comparar)
-            articulos_unicos.append(articulo)
+        articulos_unicos.append(articulo)
     
     # Informar cuántos duplicados se eliminaron
-    eliminados = len(articulos) - len(articulos_unicos)
-    if eliminados > 0:
-        print(f"🗑️  Se eliminaron {eliminados} artículos duplicados (basado en DOI).")
+    if duplicados_mes_actual > 0:
+        print(f"🗑️  Se eliminaron {duplicados_mes_actual} artículos duplicados (basado en DOI).")
+    if duplicados_meses_anteriores > 0:
+        print(f"🗑️  Se omitieron {duplicados_meses_anteriores} artículos ya incluidos en meses anteriores (basado en DOI).")
     
     return articulos_unicos
 
@@ -730,8 +850,9 @@ def main():
     todos_articulos.extend(buscar_articulos_openalex(args.año, args.mes))
     todos_articulos.extend(mensaje_busqueda_manual(args.año, args.mes))
     
-    # Eliminar duplicados
-    todos_articulos = eliminar_articulos_duplicados(todos_articulos)
+    # Eliminar duplicados (dentro del mes y contra meses anteriores)
+    dois_previos = cargar_dois_meses_anteriores(args.año, args.mes)
+    todos_articulos = eliminar_articulos_duplicados(todos_articulos, dois_previos)
     
     # Guardar resultados
     if todos_articulos:

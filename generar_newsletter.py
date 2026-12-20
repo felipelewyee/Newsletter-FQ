@@ -66,6 +66,8 @@ COLOR_BORDE = "#e0e0e0"  # Gris claro
 
 # Ancho estándar para newsletters por email
 ANCHO_EMAIL = 600
+# Ancho interior de cada tarjeta en 1 columna (600px menos padding 10px*2, borde 1px*2, padding interno 15px*2)
+ANCHO_IMAGEN_CARD = ANCHO_EMAIL - 52
 
 # Nombres de meses en español
 MESES_ESPANOL = {
@@ -259,7 +261,7 @@ def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
     html_lines.append(f'<table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO}" style="border-collapse: collapse;">')
     html_lines.append('  <tr>')
     html_lines.append('    <td align="center" valign="top">')
-    html_lines.append(f'      <table width="{ANCHO_EMAIL}" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse;">')
+    html_lines.append(f'      <table width="{ANCHO_EMAIL}" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; table-layout: fixed;">')
     
     # ENCABEZADO
     html_lines.append('        <tr>')
@@ -278,73 +280,37 @@ def generar_html(articulos: List[Dict], año: int, mes: int) -> str:
         html_lines.append('          </td>')
         html_lines.append('        </tr>')
         
-        # Tabla para artículos en 2 columnas
+        # Tabla para artículos en 1 columna
         html_lines.append('        <tr>')
         html_lines.append('          <td style="padding: 10px 0;">')
-        html_lines.append(f'            <table width="100%" border="0" cellspacing="0" cellpadding="0">')
+        html_lines.append(f'            <table width="100%" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; table-layout: fixed;">')
         
-        # Filas con 2 artículos cada una
-        for i in range(0, len(art_revista), 2):
+        # Una fila por artículo (1 columna)
+        for articulo in art_revista:
+            titulo = articulo.get("titulo", "Sin título")
+            autores = articulo.get("autores", "")
+            doi = articulo.get("doi", "")
+            doi_url = formatear_doi_url(doi)
+            imagen_url = obtener_url_imagen_articulo(articulo)
+            
             html_lines.append('              <tr>')
+            html_lines.append('                <td width="100%" valign="top" style="padding: 10px;">')
+            html_lines.append(f'                  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO_ARTICULO}" style="border: 1px solid {COLOR_BORDE}; border-collapse: collapse;">')
+            html_lines.append('                    <tr><td style="padding: 15px; word-wrap: break-word; overflow-wrap: break-word;">')
+            html_lines.append(f'                      <h3 style="margin: 0 0 10px 0; color: {COLOR_TEXTO}; font-size: 16px;">{html.escape(titulo)}</h3>')
             
-            # ARTÍCULO 1 (izquierda)
-            if i < len(art_revista):
-                articulo = art_revista[i]
-                titulo = articulo.get("titulo", "Sin título")
-                autores = articulo.get("autores", "")
-                doi = articulo.get("doi", "")
-                doi_url = formatear_doi_url(doi)
-                imagen_url = obtener_url_imagen_articulo(articulo)
-                
-                html_lines.append('                <td width="50%" valign="top" style="padding: 10px;">')
-                html_lines.append(f'                  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO_ARTICULO}" style="border: 1px solid {COLOR_BORDE}; border-collapse: collapse;">')
-                html_lines.append('                    <tr><td style="padding: 15px;">')
-                html_lines.append(f'                      <h3 style="margin: 0 0 10px 0; color: {COLOR_TEXTO}; font-size: 16px;">{html.escape(titulo)}</h3>')
-                
-                # Incluir imagen de graphical abstract si está disponible
-                if imagen_url:
-                    html_lines.append(f'                      <p style="margin: 5px 0; text-align: center;"><img src="{imagen_url}" alt="Graphical Abstract" style="max-width: 100%; height: auto; display: block; margin: 0 auto;" /></p>')
-                
-                html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Revista:</strong> <font color="{COLOR_PRIMARIO}"><i><b>{html.escape(revista)}</b></i></font></p>')
-                if autores:
-                    html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Autores:</strong> {html.escape(autores)}</p>')
-                if doi_url:
-                    html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>DOI:</strong> <a href="{doi_url}" target="_blank"><font color="{COLOR_SECUNDARIO}" style="text-decoration: none; font-weight: bold;">{html.escape(doi)}</font></a></p>')
-                html_lines.append('                    </td></tr>')
-                html_lines.append('                  </table>')
-                html_lines.append('                </td>')
-            else:
-                html_lines.append('                <td width="50%" style="padding: 10px;"></td>')
+            # Incluir imagen de graphical abstract si está disponible
+            if imagen_url:
+                html_lines.append(f'                      <p style="margin: 5px 0; text-align: center;"><img src="{imagen_url}" alt="Graphical Abstract" width="{ANCHO_IMAGEN_CARD}" style="max-width: 100%; width: auto; height: auto; display: block; margin: 0 auto; border: 0;" /></p>')
             
-            # ARTÍCULO 2 (derecha)
-            if i + 1 < len(art_revista):
-                articulo = art_revista[i + 1]
-                titulo = articulo.get("titulo", "Sin título")
-                autores = articulo.get("autores", "")
-                doi = articulo.get("doi", "")
-                doi_url = formatear_doi_url(doi)
-                imagen_url = obtener_url_imagen_articulo(articulo)
-                
-                html_lines.append('                <td width="50%" valign="top" style="padding: 10px;">')
-                html_lines.append(f'                  <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="{COLOR_FONDO_ARTICULO}" style="border: 1px solid {COLOR_BORDE}; border-collapse: collapse;">')
-                html_lines.append('                    <tr><td style="padding: 15px;">')
-                html_lines.append(f'                      <h3 style="margin: 0 0 10px 0; color: {COLOR_TEXTO}; font-size: 16px;">{html.escape(titulo)}</h3>')
-                
-                # Incluir imagen de graphical abstract si está disponible
-                if imagen_url:
-                    html_lines.append(f'                      <p style="margin: 5px 0; text-align: center;"><img src="{imagen_url}" alt="Graphical Abstract" style="max-width: 100%; height: auto; display: block; margin: 0 auto;" /></p>')
-                
-                html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Revista:</strong> <font color="{COLOR_PRIMARIO}"><i><b>{html.escape(revista)}</b></i></font></p>')
-                if autores:
-                    html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Autores:</strong> {html.escape(autores)}</p>')
-                if doi_url:
-                    html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>DOI:</strong> <a href="{doi_url}" target="_blank"><font color="{COLOR_SECUNDARIO}" style="text-decoration: none; font-weight: bold;">{html.escape(doi)}</font></a></p>')
-                html_lines.append('                    </td></tr>')
-                html_lines.append('                  </table>')
-                html_lines.append('                </td>')
-            else:
-                html_lines.append('                <td width="50%" style="padding: 10px;"></td>')
-            
+            html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Revista:</strong> <font color="{COLOR_PRIMARIO}"><i><b>{html.escape(revista)}</b></i></font></p>')
+            if autores:
+                html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>Autores:</strong> {html.escape(autores)}</p>')
+            if doi_url:
+                html_lines.append(f'                      <p style="margin: 5px 0; font-size: 14px; color: {COLOR_TEXTO_CLARO};"><strong>DOI:</strong> <a href="{doi_url}" target="_blank"><font color="{COLOR_SECUNDARIO}" style="text-decoration: none; font-weight: bold;">{html.escape(doi)}</font></a></p>')
+            html_lines.append('                    </td></tr>')
+            html_lines.append('                  </table>')
+            html_lines.append('                </td>')
             html_lines.append('              </tr>')
         
         # Cierre de tabla de artículos
