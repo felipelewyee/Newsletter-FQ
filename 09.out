@@ -2,13 +2,12 @@
 🔎 Buscando artículos para 2026-09
 
 🔍 Buscando en PubMed para 2026-09...
-✅ Encontrados 29 artículos en PubMed.
+⏭️  Se omitieron 3 artículos de PubMed cuya fecha canónica no corresponde a 2026-09.
+✅ Encontrados 21 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-09...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-09
@@ -65,38 +64,16 @@
      🆔 PMID: 42883827
      📝 Resumen: Fibromyalgia (FM) is a chronic, widespread musculoskeletal pain syndrome of still unknown etiology, characterized by allodynia and hyperalgesia. It affects between 2% and 8% of the population and is s...
 
-📖 Nanomaterials (Basel, Switzerland) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Inorganic-Ion-Stabilized Au Nanoparticles Supported on SiO
-     📅 Fecha: 2026-Oct-01
-     👥 Autores: Jorge Luis Mendoza Tellez; Omar E Uribe-Juárez; Bruno Landeros-Rivera; Alba Adriana Vallejo-Cardona; Diana M Osorio-Londoño; Federico González García; Francisco Tzompantzi; Raúl Pérez-Hernández; Rebeca Sosa Fonseca; Luis Alberto Moreno Ruiz; Ana María Soto-Estada; Iris N Serratos
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.3390/nano16191243
-     🆔 PMID: 42873027
-     📝 Resumen: Silica nanostructures are attractive platforms for hybrid nanomaterials because of their chemical stability and versatile surface functionalization. Here, spherical SiO...
-
 📖 Frontiers in cellular and infection microbiology (1 artículo(s))
 ------------------------------------------------------------
 
   1. Antimicrobial susceptibility patterns in Jalisco, Mexico: a snapshot of regional resistance (2021-2023).
-     📅 Fecha: 2026
+     📅 Fecha: 2026-09-22
      👥 Autores: Braulio Josué Méndez-Sotelo; Marco Antonio Delaye-Martínez; Adolfo Gómez-Quiroz; Sara Alejandra Aguirre-Díaz; Rodrigo Escobedo-Sánchez; José Manuel Ramírez-Rodríguez; Alba Guadalupe Juárez-Lomelí; Claudia Lara-Rangel; Constanza Otero; Nils Ramírez; Luisina Carozza-Renaud; Ixchel Magaña-Matienzo; Elvira Garza-González; Rafael Franco-Cendejas; Luis Esaú López-Jácome
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3389/fcimb.2026.1866897
      🆔 PMID: 42840071
      📝 Resumen: Antimicrobial resistance (AMR) is a major global public health threat, responsible for an estimated 4.9 million deaths worldwide and associated with increased morbi-mortality, and healthcare costs. Th...
-
-📖 Journal of applied crystallography (1 artículo(s))
-------------------------------------------------------------
-
-  1. Application of electrostatic and multi-layer embedding in Hirshfeld atom refinements: a cost-effective approach for approximating bulk effects in crystalline environments.
-     📅 Fecha: 2026-Oct-01
-     👥 Autores: Bruno Landeros-Rivera; Florian Kleemiss
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1107/S160057672600717X
-     🆔 PMID: 42835909
-     📝 Resumen: One of the main advantages of Hirshfeld atom refinement (HAR), besides improved refinement statistics and reduced uncertainties of all derived parameters, is the possibility of refining anisotropic hy...
 
 📖 ACS omega (2 artículo(s))
 ------------------------------------------------------------
@@ -151,7 +128,7 @@
 ------------------------------------------------------------
 
   1. CFEM proteins: unique to fungi with essential roles in plant host interactions.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-09-04
      👥 Autores: Edgar David Carrillo-Hernández; Nohemi Carreras-Villaseñor; Javier Plasencia; Eric Edmundo Hernández-Dominguez; Diana Sánchez-Rangel
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3389/ffunb.2026.1866984
@@ -169,25 +146,6 @@
      🆔 PMID: 42723329
      📝 Resumen: Paracetamol is a widely used analgesic and antipyretic agent; however, its use is limited by minimal anti-inflammatory activity and the risk of hepatotoxicity from prolonged oral use or in acute overd...
 
-📖 Steroids (2 artículo(s))
-------------------------------------------------------------
-
-  1. Synthesis of dimeric steroid-glycylglycine conjugates by Ugi four-component reaction. NMR and X-ray diffraction characterization.
-     📅 Fecha: 2026
-     👥 Autores: Jorge Victoria-Miguel; J Leonardo Morales-Baez; Eduardo Hernández-Huerta; Leslie Reguera; Marcos Flores-Alamo; Martín A Iglesias-Arteaga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109852
-     🆔 PMID: 42705515
-     📝 Resumen: Ugi-four component reaction of bile acids, formaldehyde, ethyl isocyanoacetate and 1,4-phenylenediamine produced dimeric steroid-glycylglycine conjugates in low yields. The structure of the new compou...
-
-  2. Synthesis NMR characterization and X-ray structure of α,β-unsaturated steroid spiroketal lactones. evaluation of cytotoxicity and anti-inflammatory activity.
-     📅 Fecha: 2026
-     👥 Autores: Juan E Hernández-Martínez; Nimsi Campos-Xolalpa; Salud Pérez-Gutiérez; Marcos Flores-Álamo; Martín A Iglesias-Arteaga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109818
-     🆔 PMID: 42250668
-     📝 Resumen: Aldol condensation between different steroid sapogenins and pyruvic acid in the presence of BF...
-
 📖 ACS applied materials & interfaces (1 artículo(s))
 ------------------------------------------------------------
 
@@ -198,17 +156,6 @@
      🔗 DOI: https://doi.org/10.1021/acsami.6c10426
      🆔 PMID: 42679358
      📝 Resumen: Herein, we report the rational design, synthesis, and photophysical characterization of a new family of N-substituted 2,4,5-arylimidazole derivatives that integrate excited-state intramolecular proton...
-
-📖 Expert opinion on drug discovery (1 artículo(s))
-------------------------------------------------------------
-
-  1. Advances in the emerging field of epi-informatics in drug discovery: roads taken and future prospects.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Aylin Del Moral-Morales; Erik D Díaz-Dionisio; José L Medina-Franco
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1080/17460441.2026.2727574
-     🆔 PMID: 42670235
-     📝 Resumen: Epigenetic drug discovery remains a promising drug discovery strategy that has long been driven by advances in computational approaches. The subfield of epi-informatics, established more than a decade...
 
 📖 Journal of computational chemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -236,23 +183,12 @@
 ------------------------------------------------------------
 
   1. Chemical repair, regeneration, and the role of superoxide in antioxidant activity.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-Sep-Dec
      👥 Autores: Juan Raúl Alvarez-Idaboy
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1080/10715762.2026.2712426
      🆔 PMID: 42535631
      📝 Resumen: Antioxidant activity is commonly discussed in fields like chemistry, biology, nutrition, and medicine, but it is often viewed in functional terms rather than as a process controlled by basic radical k...
-
-📖 Journal of plant physiology (1 artículo(s))
-------------------------------------------------------------
-
-  1. The cell cycle machinery regulates glucose-6-phosphate dehydrogenase activity in maize.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Aurora Lara-Núñez; Estefany Damaris Guerrero-Molina; Roberto Labastida-Cuevas; Rogelio Rodríguez-Sotres; Jorge Manuel Vázquez-Ramos
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jplph.2026.154843
-     🆔 PMID: 42456620
-     📝 Resumen: Glucose-6-phosphate dehydrogenase (G6PDH), a key regulatory enzyme of the oxidative pentose phosphate pathway, plays a central role during seed germination through the generation of NADPH and metaboli...
 
 📖 Fitoterapia (1 artículo(s))
 ------------------------------------------------------------
@@ -276,16 +212,16 @@
      🆔 PMID: 42276442
      📝 Resumen: The p38α mitogen-activated protein kinase (MAPK) is a central regulator of cellular responses to stress and inflammation, making it an attractive therapeutic target for a broad range of diseases. Like...
 
-📖 The Journal of steroid biochemistry and molecular biology (1 artículo(s))
+📖 Steroids (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Testosterone increases clonogenicity and self-renewal capacity of human glioblastoma cells.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Juan Carlos Quintero; Omar Rafael Alemán; Laura Noemi Hernández-Lúa; Martha Robles-Flores; Néstor Fabián Díaz; Ignacio Camacho-Arroyo
+  1. Synthesis NMR characterization and X-ray structure of α,β-unsaturated steroid spiroketal lactones. evaluation of cytotoxicity and anti-inflammatory activity.
+     📅 Fecha: 2026-Sep-Oct
+     👥 Autores: Juan E Hernández-Martínez; Nimsi Campos-Xolalpa; Salud Pérez-Gutiérez; Marcos Flores-Álamo; Martín A Iglesias-Arteaga
      🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jsbmb.2026.107057
-     🆔 PMID: 42264401
-     📝 Resumen: Glioblastoma is the most common and aggressive malignant brain tumor in adults, characterized by rapid progression and limited therapeutic response. The presence of glioma stem cells contributes to hi...
+     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109818
+     🆔 PMID: 42250668
+     📝 Resumen: Aldol condensation between different steroid sapogenins and pyruvic acid in the presence of BF...
 
 📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
 ------------------------------------------------------------
@@ -297,25 +233,3 @@
      🔗 DOI: https://doi.org/10.1007/s10096-026-05550-0
      🆔 PMID: 42192043
      📝 Resumen: Nebulized colistin has shown promise in treating ventilator-associated pneumonia (VAP) due to carbapenem-resistant strains; evidence in burn patients is limited. This study evaluated the efficacy of n...
-
-📖 Talanta (1 artículo(s))
-------------------------------------------------------------
-
-  1. A novel approach for determining organochlorine pesticides in atmospheric samples collected on polyurethane foam based on thermal desorption and resorption processes: design, validation, and application.
-     📅 Fecha: 2026-Oct-01
-     👥 Autores: Alejandro Nuñez-Vilchis; León Manuel García Y Espinosa-de Los Reyes; Omar Amador-Muñoz
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.talanta.2026.129863
-     🆔 PMID: 42019288
-     📝 Resumen: Organochlorine pesticides (OCPs) in the air represent a risk to human health and other organisms. Their determination must involve methodologies that do not generate additional pollutants. This study ...
-
-📖 American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Genetic Risk and High Burden of Depression and Suicide in the Maya-Mestizo Population of Yucatán, México.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Marta Menjivar; Erandi Bravo; Margarita Rivera-Balancan; Barbara Itzel Pena Espinoza
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/ajmg.b.70017
-     🆔 PMID: 41968289
-     📝 Resumen: Major depression and suicide are critical public health concerns, particularly in underrepresented populations with unique genetic and sociocultural contexts. The Maya-mestizo population presents the ...

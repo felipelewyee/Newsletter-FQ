@@ -2,40 +2,17 @@
 🔎 Buscando artículos para 2026-02
 
 🔍 Buscando en PubMed para 2026-02...
-✅ Encontrados 32 artículos en PubMed.
+⏭️  Se omitieron 9 artículos de PubMed cuya fecha canónica no corresponde a 2026-02.
+✅ Encontrados 18 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-02...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_02.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_02.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-02
 ================================================================================
 
-
-📖 American journal of human biology : the official journal of the Human Biology Council (1 artículo(s))
-------------------------------------------------------------
-
-  1. Distribution of Polymorphisms Associated With Obesity in a Sample of Admixed Mexican Adults.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Luis Orlando Pérez; Anahi Ruderman; Juan Camilo Chacón-Duque; Kaustubh Adhikari; Maria-Cátira Bortolini; Victor Acuña-Alonzo; Samuel Canizales-Quinteros; Carla Gallo; Giovanni Poletti; Francisco Rothhammer; Winston Rojas; Andrés Ruiz-Linares; Rolando González-José
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/ajhb.70244
-     🆔 PMID: 41858194
-     📝 Resumen: In Mexico, two-thirds of the adult population are overweight and almost a quarter are affected by obesity. These high obesity rates are primarily attributed to low-nutrient, high-calorie diets, reduce...
-
-📖 Biotechnology reports (Amsterdam, Netherlands) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Comparative analysis of anti-MICA scFv affinities: Insights from three label-free biophysical methods and biological validation.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Karen Toledo-Stuardo; Nicolás Fehring; Homero Gómez-Velasco; Rodrigo Sierpe; Daniel Guerra; Douglas J Matthies; Yuneisy Guerra; Fabiola González-Herrera; Mauricio González; Ivo Campos; Samantha Tello; María José Garrido; Gonzalo Vásquez; Jose Rodríguez-Siza; Mauricio Vergara; Carolina H Ribeiro; Gerald Zapata-Torres; Soledad Bollo; Enrique García-Hernández; Denis Fuentealba; Norma A Valdez-Cruz; Claudia Altamirano; María Carmen Molina
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.btre.2026.e00955
-     🆔 PMID: 41852580
-     📝 Resumen: Antibody-antigen affinity is a key factor in the development of therapeutic antibodies, influencing candidate selection and their clinical efficacy. We used a combination of three label-free biophysic...
 
 📖 Foods (Basel, Switzerland) (1 artículo(s))
 ------------------------------------------------------------
@@ -59,17 +36,6 @@
      🆔 PMID: 41828771
      📝 Resumen: The photocatalytic activity as a function of effective irradiance, photocatalytic quantum yield and reactant coverage was thoroughly assessed for the proper photoreactor (PhR) selection. The emitted w...
 
-📖 Mycoses (1 artículo(s))
-------------------------------------------------------------
-
-  1. Azole Resistance in Candida parapsilosis From Patients With Burns in Mexico: A Genomic and Phylogenetic Analysis.
-     📅 Fecha: 2026-Mar
-     👥 Autores: María de Lourdes García-Hernández; Luis Ángel Nuñez-García; Jossue Ortíz-Álvarez; Marco Antonio Delaye-Martínez; Marlen Flores-Huacuja; María Del Rocío Vazquez-Olivares; Luis Fernando Espinosa-Camacho; Gabriela Delgado-Sapien; María Del Rosario Morales-Espinosa; Noé Becerra-Lobato; Rafael Franco-Cendejas; Elvira Garza-González; Luis Ostrosky-Zeichner; Tatiana Chávez-Heres; Melissa Hernández-Durán; Luis Esaú López-Jácome; Claudia Adriana Colín-Castro
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1111/myc.70161
-     🆔 PMID: 41793231
-     📝 Resumen: Candida species are common causes of nosocomial infections. Candida parapsilosis has emerged as an important pathogen. Mortality rates associated with invasive C. parapsilosis infections range from 14...
-
 📖 Pharmaceutics (1 artículo(s))
 ------------------------------------------------------------
 
@@ -79,17 +45,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/pharmaceutics18020249
      🆔 PMID: 41754990
-
-📖 Hormones and behavior (1 artículo(s))
-------------------------------------------------------------
-
-  1. Hormonal regulation of androgen, estrogen receptor-α, and progesterone receptor expression in the adult male rabbit brain.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Beatriz Molina; Karina Hernández-Ortega; Laura Noemi Hernández-Lúa; Gabriela González-Mariscal; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.yhbeh.2026.105903
-     🆔 PMID: 41747668
-     📝 Resumen: Sex hormones regulate a broad range of brain functions beyond reproduction via specific receptors, whose expression can be modulated by hormones. However, the regulation of sex hormone receptors acros...
 
 📖 Marine drugs (1 artículo(s))
 ------------------------------------------------------------
@@ -102,22 +57,11 @@
      🆔 PMID: 41745471
      📝 Resumen: This study explores the taxonomic diversity, metabolic profile, and bioactivity of marine-derived actinomycetes isolated from sediments collected off the coast of Lisbon and Setúbal Peninsula, Portuga...
 
-📖 Clinical rheumatology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Exploring the relationship between XDH gene variants and serum urate and xanthine dehydrogenase levels in gout.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Juan Alan Román-Olmos; Yessica Zamudio-Cuevas; Karina Martínez-Flores; Rolando Espinosa-Morales; Javier Fernández-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10067-026-08002-4
-     🆔 PMID: 41729472
-     📝 Resumen: Gout is a type of arthritis caused by high levels of urate in the body, leading to inflammation and joint pain. Xanthine dehydrogenase (XDH) is a key enzyme in urate biosynthesis, and genetic variatio...
-
 📖 Conservation physiology (1 artículo(s))
 ------------------------------------------------------------
 
   1. Osmoregulation and hypoxia tolerance in the cenote isopod
-     📅 Fecha: 2026
+     📅 Fecha: 2026-02-17
      👥 Autores: Jorge Arturo Vargas-Abúndez; Carlos Rosas; Kurt Paschke; Claudia Caamal-Monsreal; Gabriela Rodríguez Fuentes; Fernando Diaz; Ana Denisse Re Araujo; Maite Mascaró; Efraín M Chávez Solís
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1093/conphys/coag009
@@ -134,17 +78,6 @@
      🔗 DOI: https://doi.org/10.1063/5.0316927
      🆔 PMID: 41705671
      📝 Resumen: In this work, we present the second version of the Donostia natural orbital functional software, an open-source program for natural orbital functional calculations. The new release incorporates improv...
-
-📖 Accounts of chemical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Thermodynamic Principles Behind Mechanisms and Reactivities: Hydrogen Atom Abstraction and Related Radical Reactions.
-     📅 Fecha: 2026-Mar-03
-     👥 Autores: Martin Srnec; Daniel Bím; Mauricio Maldonado-Domínguez; Zuzanna Wojdyla; Radek Fučík
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.accounts.5c00879
-     🆔 PMID: 41701952
-     📝 Resumen: ConspectusHydrogen atom abstraction (HAA) is one of the most pervasive radical reactions in biology and chemistry. It is central to enzymatic catalysis, respiration, and photosynthesis, and underpins ...
 
 📖 Microbial genomics (2 artículo(s))
 ------------------------------------------------------------
@@ -165,28 +98,6 @@
      🆔 PMID: 41661184
      📝 Resumen: Carbapenem resistance in...
 
-📖 Journal of contaminant hydrology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Multivariate assessment of groundwater contamination levels associated with saline intrusion processes in Mediterranean coastal aquifers.
-     📅 Fecha: 2026-Mar
-     👥 Autores: R Álvarez-Alonso; P A Robledo Ardila; S Deudero; C A Melo-Aguilar; C Alomar; F Micheo; J J Durán; S Pérez; F Árcega Cabrera; S Martínez Pérez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jconhyd.2026.104877
-     🆔 PMID: 41678906
-     📝 Resumen: Groundwater in Mediterranean coastal aquifers supplies a large part of the demand for freshwater but is increasingly threatened by seawater intrusion and anthropogenic pollution. During the springs of...
-
-📖 Journal of chromatography. A (1 artículo(s))
-------------------------------------------------------------
-
-  1. Advances in sample preparation techniques for chromatographic analysis of personal care products and their metabolites in human biological matrices: A critical review.
-     📅 Fecha: 2026-Apr-12
-     👥 Autores: José de Jesús Olmos-Espejel; Jerónimo Cabrera-Peralta; Araceli Peña-Alvarez; Iran Ocaña-Rios
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.chroma.2026.466763
-     🆔 PMID: 41671805
-     📝 Resumen: The extensive use of personal care products (PCPs) - including preservatives, UV filters, insect repellents, antimicrobials, and synthetic musks - has led to widespread human exposure, making them con...
-
 📖 Communications biology (1 artículo(s))
 ------------------------------------------------------------
 
@@ -197,28 +108,6 @@
      🔗 DOI: https://doi.org/10.1038/s42003-026-09673-0
      🆔 PMID: 41667606
      📝 Resumen: Fungi that live in deep-sea sediments experience extreme environmental conditions, yet little is known about how they adapt their growth and metabolism to these stresses. This study explores the morph...
-
-📖 Archives of biochemistry and biophysics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Unlocking ferroptosis: A novel link between triple-negative breast cancer and immune regulation.
-     📅 Fecha: 2026-May
-     👥 Autores: Laura Montero-León; Alfredo Cruz-Gregorio; Estefani Yaquelin Hernández-Cruz; Edda Sciutto; Gladis Fragoso; José Pedraza-Chaverri
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.abb.2026.110760
-     🆔 PMID: 41662919
-     📝 Resumen: Breast cancer is the most diagnosed malignant tumor worldwide and remains the leading cause of cancer-related death among women. Among its subtypes, triple-negative breast cancer (TNBC) is the most ag...
-
-📖 Archives of medical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Role of Bisphenol A and its Analogues on Epigenetics and their Impact on the Developmental Origins of Female and Male Reproductive Disorders.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Alejandra Martínez-Ibarra; Luis Daniel Martínez-Razo; Miguel Morales-Pacheco; Ignacio González-Sánchez; Mauricio Rodríguez-Dorantes; Marco Cerbón
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103380
-     🆔 PMID: 41650704
-     📝 Resumen: Reproductive disorders may originate from many factors including exposure to environmental chemicals in the womb or during the early stages of postnatal life. Throughout these stages, the exposure to ...
 
 📖 Food science & nutrition (1 artículo(s))
 ------------------------------------------------------------
@@ -231,17 +120,6 @@
      🆔 PMID: 41648642
      📝 Resumen: Ginsenoside Rg1 (GRg1), a major bioactive component of...
 
-📖 Stem cell reviews and reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. The Impact of Large-Scale Expansion on the Functional Properties of Mesenchymal Stem Cells.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Guadalupe Antonio-Ríos; Rosa María Ribas-Aparicio; Gerardo Leyva-Gómez; Gloria Soldevila; Karla Alejandra Espinoza Dueñas; Cynthia Georgina Trejo-Iriarte; Maykel González-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s12015-026-11068-x
-     🆔 PMID: 41644937
-     📝 Resumen: Mesenchymal stem cells (MSCs) are highly valuable for their potential in cell therapy and tissue engineering because of their self-renewal, multilineage differentiation, and immunomodulatory capabilit...
-
 📖 Analytical chemistry (1 artículo(s))
 ------------------------------------------------------------
 
@@ -252,17 +130,6 @@
      🔗 DOI: https://doi.org/10.1021/acs.analchem.5c05489
      🆔 PMID: 41637651
      📝 Resumen: An innovative method, termed FRAP/ABTS-SIA, was developed to simultaneously integrate the FRAP and ABTS antioxidant assays within a single sequential injection analysis (SIA) system with spectrophotom...
-
-📖 Biopolymers (1 artículo(s))
-------------------------------------------------------------
-
-  1. Prolonged Release of IL-10 From Enzyme-Mediated Poly-l-(Tyrosine-co-Phenylalanine) Nanocrystals Enhances Stability and Modulates Inflammatory Responses.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Fátima Landa-Tencle; Carmen G Hernández-Valencia; Fernando Guzmán-Lagunes; Carmina Montiel; Yoan Cuellar-Entenza; Carlos Guerrero-Sánchez; Steffi Stumpf; Stephanie Hoeppener; Ulrich S Schubert; Yessica Zamudio-Cuevas; Roberto Sánchez-Sánchez; Miquel Gimeno
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/bip.70083
-     🆔 PMID: 41631664
-     📝 Resumen: Protease-catalyzed synthesis of a peptide composed of l-tyrosine and l-phenylalanine (2.2:1 M ratio) was achieved in a natural deep eutectic solvent (NADES) medium and subsequently employed to encapsu...
 
 📖 Health science reports (1 artículo(s))
 ------------------------------------------------------------
@@ -286,17 +153,6 @@
      🆔 PMID: 41589857
      📝 Resumen: We report the complete genome sequences of three endophytic...
 
-📖 Fitoterapia (1 artículo(s))
-------------------------------------------------------------
-
-  1. Metabolomic and cheminformatic study of Sida hyssopifolia: A first record of potential multi-target antidiabetic compounds and chemotaxonomic comparison with Sida glabra and Sida rhombifolia.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Cecilia I Mayo-Montor; Juan F Avellaneda-Tamayo; Abraham Vidal-Limon; Oscar Carmona-Hernández; José Martín Barreda-Castillo; Víctor Manuel Loyola-Vargas; José L Medina-Franco; Juan L Monribot-Villanueva; José A Guerrero-Analco
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.fitote.2026.107100
-     🆔 PMID: 41565124
-     📝 Resumen: The Mexican cloud forest harbors an exceptional diversity of vascular plants, most of which remain unexplored. Sida hyssopifolia C.Presl (Malvaceae) is reported for the first time in this ecosystem an...
-
 📖 Cell stress & chaperones (1 artículo(s))
 ------------------------------------------------------------
 
@@ -307,17 +163,6 @@
      🔗 DOI: https://doi.org/10.1016/j.cstres.2025.100141
      🆔 PMID: 41421763
      📝 Resumen: The unfolded protein response (UPR) of the endoplasmic reticulum (ER) is a classic cellular reaction to stress that helps restore ER homeostasis. However, growing evidence demonstrates that the main U...
-
-📖 Plant biology (Stuttgart, Germany) (1 artículo(s))
-------------------------------------------------------------
-
-  1. The tasiR-ARF pathway in plants: origin, functions, and interplay of miR-390, tasiRNAs and ARF3.
-     📅 Fecha: 2026-Mar
-     👥 Autores: B A López-Ruiz; V T Juárez González; R F Jiménez-Ortega; J L Reyes; T D Dinkova
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1111/plb.70154
-     🆔 PMID: 41386637
-     📝 Resumen: Trans-acting small interfering RNA (tasiRNAs) are a special type of endogenous small RNAs (sRNAs) found only in plants. Their biogenesis requires an initial miRNA-mediated cleavage of RNA precursors t...
 
 📖 Steroids (1 artículo(s))
 ------------------------------------------------------------

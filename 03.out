@@ -2,51 +2,17 @@
 🔎 Buscando artículos para 2026-03
 
 🔍 Buscando en PubMed para 2026-03...
-✅ Encontrados 27 artículos en PubMed.
+⏭️  Se omitieron 4 artículos de PubMed cuya fecha canónica no corresponde a 2026-03.
+✅ Encontrados 15 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-03...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-03
 ================================================================================
 
-
-📖 ISME communications (1 artículo(s))
-------------------------------------------------------------
-
-  1. Genome-resolved metagenomics reveals a phylogenetically cohesive
-     📅 Fecha: 2026-Jan
-     👥 Autores: Aurora Xolalpa-Aroche; Haydeé Contreras-Peruyero; Enrique J Delgado-Suárez; David I Hernández-Mena; Wilson I Moguel-Chin; Jose F Rivero-Cruz; Rodrigo A Velarde; Elizabeth Ortiz-Vázquez; Blanca E Rivero-Cruz; Jose Abel Lovaco-Flores; Lorena Rodríguez Orduña; Cuauhtémoc Licona-Cassani; Francisco Barona-Gómez; Nelly Sélem-Mojica
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1093/ismeco/ycag063
-     🆔 PMID: 42079427
-     📝 Resumen: Pot honey, the honey produced by stingless bees, is valued for its antimicrobial capacity, which may be influenced by its microbial content. While Lactobacillaceae species are commonly associated with...
-
-📖 Chemistry & biodiversity (1 artículo(s))
-------------------------------------------------------------
-
-  1. Enzymatic Poly(gallic acid)-grafted L-Histidine Reduces Cell Inflammation and Oxidative Stress: In Silico and In Vitro Studies.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Carmen G Hernández-Valencia; Iris N Serratos; Carlos M Torre-Morales; Rosa Isela Ortiz-Huidobro; Alfredo Vázquez; José Pedraza-Chaverri; Valentín Martínez-López; Javier Fernández-Torres; Roberto Sánchez-Sánchez; Yessica Zamudio-Cuevas; Miquel Gimeno
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/cbdv.71266
-     🆔 PMID: 42037562
-     📝 Resumen: Enzyme-mediated poly(gallic acid) (PGAL) exhibits intrinsic anti-inflammatory and antioxidant properties; in this study, its chemical functionality was enhanced by microwave-assisted grafting of L-his...
-
-📖 Current developments in nutrition (1 artículo(s))
-------------------------------------------------------------
-
-  1. Pilot Trial of
-     📅 Fecha: 2026-Apr
-     👥 Autores: Yonatan Y Cariño-Cervantes; Martha Guevara-Cruz; Omar Noel Medina-Campos; José Pedraza-Chaverri; Lilia Castillo-Martínez; Victoria Ramírez; Sara Montaño-Benavidez; Alexandro J Martagón; Paloma Almeda-Valdes; Luis Cisneros-Zevallos; Carlos A Aguilar-Salinas; Claudia Delgadillo-Puga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.cdnut.2026.107670
-     🆔 PMID: 42005782
-     📝 Resumen: Medicinal plants contain bioactive compounds with potential benefits for metabolic regulation, including glucose homeostasis....
 
 📖 ACS applied polymer materials (1 artículo(s))
 ------------------------------------------------------------
@@ -70,17 +36,6 @@
      🆔 PMID: 41977597
      📝 Resumen: Managing excessive water production in oil fields during primary, secondary, or enhanced recovery remains challenging. It increases costs and reduces hydrocarbon recovery, particularly in reservoirs w...
 
-📖 Journal of molecular evolution (1 artículo(s))
-------------------------------------------------------------
-
-  1. Experimental and Computational Simulation of the Prebiotic Peptide Bond Formation Driven by Wet-Dry Cycles and Gamma Ionizing Radiation: An Insight into Molecular Evolution.
-     📅 Fecha: 2026-Apr
-     👥 Autores: E Fonseca-González; C A Fuentes-Carreon; A Heredia-Barbero
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s00239-026-10309-4
-     🆔 PMID: 41940950
-     📝 Resumen: The origin of life through prebiotic chemistry and molecular evolution processes is a significant and unresolved issue in science. A key part of this process is how simple molecules, such as amino aci...
-
 📖 Molecules (Basel, Switzerland) (1 artículo(s))
 ------------------------------------------------------------
 
@@ -102,28 +57,6 @@
      🔗 DOI: https://doi.org/10.1002/ajhb.70244
      🆔 PMID: 41858194
      📝 Resumen: In Mexico, two-thirds of the adult population are overweight and almost a quarter are affected by obesity. These high obesity rates are primarily attributed to low-nutrient, high-calorie diets, reduce...
-
-📖 International journal of biological macromolecules (1 artículo(s))
-------------------------------------------------------------
-
-  1. Characterization and application of two novel environmental DyP-type peroxidases as sustainable biocatalysts for textile dye treatment.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Jesús Alberto Segovia-Cruz; Andrés Zárate-Romero; Martha Mariana Herrera-Hernández; Herminia Loza-Tavera; Martín Vargas-Suárez; Marcela Ayala; Alma D Paz-González; Gildardo Rivera; Nallely Magaña-Montiel; Denhi Schnabel; Ayixon Sánchez-Reyes
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.151457
-     🆔 PMID: 41846023
-     📝 Resumen: The environmental impact of synthetic textile dyes highlights the urgent need for sustainable wastewater treatment solutions. Here, we report the cloning, heterologous expression, purification, and ch...
-
-📖 Tissue & cell (1 artículo(s))
-------------------------------------------------------------
-
-  1. Obesity impacts the histological features and modifies the apelin levels in different skeletal muscles of aging female wistar rat.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Mirna Guadalupe Martínez-Damas; Luis Antonio Reyes-Castro; Francisca Fernández-Valverde; Ramón Mauricio Coral-Vázquez; Luis Javier Cano-Martínez; Sara Vélez-Caballero; Vidblain Prieto-Ibañez; Diego García-Mata; Elena Zambrano; Patricia Canto
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.tice.2026.103455
-     🆔 PMID: 41830843
-     📝 Resumen: The aim was to evaluate the apelinergic system (Apln/Aplnr) levels, and the TEAD1-YAP intracellular signalling via, as well as the histological parameters of three muscles (soleus [Sol], gastrocnemius...
 
 📖 Mycoses (1 artículo(s))
 ------------------------------------------------------------
@@ -169,28 +102,6 @@
      🆔 PMID: 41747668
      📝 Resumen: Sex hormones regulate a broad range of brain functions beyond reproduction via specific receptors, whose expression can be modulated by hormones. However, the regulation of sex hormone receptors acros...
 
-📖 G3 (Bethesda, Md.) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Chromosome-level assembly and phylophenetic insights of Cladosporium oxysporum A3.I.1, a fungus with the ability to degrade polyurethane polymers.
-     📅 Fecha: 2026-Apr-01
-     👥 Autores: Ayixon Sánchez-Reyes; Itzayana Chavarría-Quintanilla; Martín Vargas-Suárez; Miguel A Cevallos; Itzel Gaytán; Herminia Loza-Tavera
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1093/g3journal/jkag025
-     🆔 PMID: 41742723
-     📝 Resumen: Notwithstanding the ecological significance of the Cladosporium genus, which includes several cosmopolitan fungi reported as saprobes, plant pathogens, and causes of allergic and cutaneous diseases in...
-
-📖 Clinical rheumatology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Exploring the relationship between XDH gene variants and serum urate and xanthine dehydrogenase levels in gout.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Juan Alan Román-Olmos; Yessica Zamudio-Cuevas; Karina Martínez-Flores; Rolando Espinosa-Morales; Javier Fernández-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10067-026-08002-4
-     🆔 PMID: 41729472
-     📝 Resumen: Gout is a type of arthritis caused by high levels of urate in the body, leading to inflammation and joint pain. Xanthine dehydrogenase (XDH) is a key enzyme in urate biosynthesis, and genetic variatio...
-
 📖 Accounts of chemical research (1 artículo(s))
 ------------------------------------------------------------
 
@@ -224,28 +135,6 @@
      🆔 PMID: 41678906
      📝 Resumen: Groundwater in Mediterranean coastal aquifers supplies a large part of the demand for freshwater but is increasingly threatened by seawater intrusion and anthropogenic pollution. During the springs of...
 
-📖 Archives of medical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Role of Bisphenol A and its Analogues on Epigenetics and their Impact on the Developmental Origins of Female and Male Reproductive Disorders.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Alejandra Martínez-Ibarra; Luis Daniel Martínez-Razo; Miguel Morales-Pacheco; Ignacio González-Sánchez; Mauricio Rodríguez-Dorantes; Marco Cerbón
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103380
-     🆔 PMID: 41650704
-     📝 Resumen: Reproductive disorders may originate from many factors including exposure to environmental chemicals in the womb or during the early stages of postnatal life. Throughout these stages, the exposure to ...
-
-📖 Stem cell reviews and reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. The Impact of Large-Scale Expansion on the Functional Properties of Mesenchymal Stem Cells.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Guadalupe Antonio-Ríos; Rosa María Ribas-Aparicio; Gerardo Leyva-Gómez; Gloria Soldevila; Karla Alejandra Espinoza Dueñas; Cynthia Georgina Trejo-Iriarte; Maykel González-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s12015-026-11068-x
-     🆔 PMID: 41644937
-     📝 Resumen: Mesenchymal stem cells (MSCs) are highly valuable for their potential in cell therapy and tissue engineering because of their self-renewal, multilineage differentiation, and immunomodulatory capabilit...
-
 📖 Biopolymers (1 artículo(s))
 ------------------------------------------------------------
 
@@ -268,17 +157,6 @@
      🆔 PMID: 41565124
      📝 Resumen: The Mexican cloud forest harbors an exceptional diversity of vascular plants, most of which remain unexplored. Sida hyssopifolia C.Presl (Malvaceae) is reported for the first time in this ecosystem an...
 
-📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
-------------------------------------------------------------
-
-  1. The threat of multidrug-resistant microorganisms: active surveillance of key antimicrobial resistant pathogens in 2025 - a report from the INVIFAR network.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Adrián Martínez-Meléndez; Elvira Garza-González; María Del Rosario Vázquez-Larios; Melissa Garibaldi-Rojas; Bernardo Alfonso Martinez-Guerra; Christian Daniel Mireles-Davalos; Samuel Pavel Escalante-Armenta; José Manuel Feliciano-Guzmán; Daniel Romero-Romero; Maria Del Consuelo Velazquez-Acosta; Sandra Quintana-Ponce; Shaúl Ariel Navarro-Lara; Jesús Alfonso Aguirre-Torres; María Guadalupe Martínez-Zavaleta; Ana Karina Castillo-Perez; Juan Pablo Mena-Ramírez; Elena Victoria Choy-Chang; Laura Karina Avilés-Benítez; María Guadalupe Fong-Camargo; Carlos Antonio Couoh-May; Eduardo López-Gutiérrez; Talia Pérez-Vicelis; Aldo Rafael Silva-Gamiño; Joaquín Rincón-Zuno; Mariana Gil-Veloz; Héctor Miguel Zubiate-Tejeda; Eloisa Ramirez-Alanis; Maricruz Gutierrez-Brito; Josue Gomez-Espinosa; Ricardo García-Romo; Juan Manuel Barajas-Magallón; Cecilia Teresita Morales-de-la-Peña; Guillermo Jacobo-Baca; María Bertha Ballesteros-Silva; Paola Alejandra Preciado-Jiménez; Luis David Chora-Hernández; Isabel Cristina Márquez-Avalos; Hiram Villanueva-Lozano; Enrique Bolado-Martínez; Juan de Dios Castañeda-Duarte; Cecilia Padilla-Ibarra; Victor Hugo Peralta-Peñuñuri; Lizbeth Soraya Duarte-Miranda; Anabel Valenzuela-Oroz; Angela Cecilia Valtierra-Diosdado; Paulina Fabiola González-Melgoza; Jorge Arturo Salazar-Mares; Diana Eugenia Perales-Martínez; Marliz Andrea Vazquez-Diaz; Guadalupe Soledad Huirache-Villalobos; Filiberto Alejandro Martínez-Lazo; Margarita Alcaraz-Espejel; Rodrigo E Vázquez-Olvera; Martha Dorado-Del-Rio; Iván Ramón Pérez-Méndez; Zaira Lucero Clemente-Callejas; Juana Narmy Cardona-Olguin; Elisa Sánchez-García; Paola Bocanegra-Ibarias; Rafael Franco-Cendejas; Luis Esaú López-Jácome
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10096-025-05330-2
-     🆔 PMID: 41493746
-     📝 Resumen: Systematic collection and analysis of antimicrobial resistance data from key bacterial pathogens is essential to contribute to control antimicrobial resistance (AMR). The aim of this work was to surve...
-
 📖 Plant biology (Stuttgart, Germany) (1 artículo(s))
 ------------------------------------------------------------
 
@@ -300,14 +178,3 @@
      🔗 DOI: https://doi.org/10.1093/biolre/ioaf261
      🆔 PMID: 41324426
      📝 Resumen: Maternal obesity (MO) predisposes male offspring to impaired fertility and premature aging of reproductive function. We hypothesized that postnatal high-fat diet (HF) from early childhood to adulthood...
-
-📖 Environmental toxicology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Mono(2-Ethylhexyl) Phthalate Induces Inflammatory and Angiogenic Alterations Mediated by the PI3K/AKT Pathway in HTR-8/SVneo Trophoblastic Cells.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Luis Daniel Martínez-Razo; Ericka Karol Pamela Almeida-Aguirre; Mariana Bobadilla-Bravo; Ismael Mancilla-Herrera; Alejandra Martínez-Ibarra; Marco Cerbón
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/tox.24570
-     🆔 PMID: 41001692
-     📝 Resumen: Exposure to mono(2-ethylhexyl) phthalate (MEHP) during pregnancy has been associated with adverse pregnancy and birth outcomes characterized by extravillous trophoblast (EVT) abnormal function. Previo...

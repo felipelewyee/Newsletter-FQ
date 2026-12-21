@@ -2,13 +2,12 @@
 🔎 Buscando artículos para 2026-05
 
 🔍 Buscando en PubMed para 2026-05...
-✅ Encontrados 27 artículos en PubMed.
+⏭️  Se omitieron 8 artículos de PubMed cuya fecha canónica no corresponde a 2026-05.
+✅ Encontrados 15 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-05...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_05.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_05.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-05
@@ -41,34 +40,12 @@
 ------------------------------------------------------------
 
   1. Maternal obesity and inadequate gestational weight gain disrupts placental dopaminergic signaling: impact on infant neurodevelopment.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-05-25
      👥 Autores: Nicole Soria-Reinoso; Arturo Flores-Pliego; Juan Mario Solis-Paredes; Arturo Alejandro Canul-Euan; Aurora Espejel-Nuñez; Teresa Hernández-Juárez; Sandra Martínez-Medina; Mariana Torres-Calapiz; Otilia Perichart-Perera; Carmen J Zamora-Sánchez; Edgar Barrientos-Galeana; Héctor Borboa-Olivares; Guadalupe Estrada-Gutierrez; Ignacio Camacho-Arroyo
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3389/fendo.2026.1799454
      🆔 PMID: 42267298
      📝 Resumen: The maternal-fetal axis plays a critical role in human development. Obesity during pregnancy may be associated with alterations in this axis, particularly the placental dopaminergic signaling, potenti...
-
-📖 Marine environmental research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Assessment of the metabolic potential and transformation of aliphatic and polycyclic aromatic hydrocarbons by marine fungi from Mexican coastal and deep-sea environments.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Julio Olguin; Vivianne Solís-Weiss; Guadalupe Ponce-Vélez; Alfonso V Botello; Mario Figueroa; Allison K Walker; Patricia Velez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.marenvres.2026.108161
-     🆔 PMID: 42229192
-     📝 Resumen: The oil industry represents an environmental threat to marine ecosystems due to the risks of associated pollution. Crude oil is composed of various fractions, including saturated aliphatic and polycyc...
-
-📖 The FEBS journal (1 artículo(s))
-------------------------------------------------------------
-
-  1. Wee1 kinase differentially regulates maize CDKA2;1a and CDKB1;1.
-     📅 Fecha: 2026-Nov
-     👥 Autores: Mingyar N López-Hernández; Estefany D Guerrero-Molina; Ulises Martínez-Ortega; Aurora Lara-Núñez; Jorge M Vázquez-Ramos
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1111/febs.70594
-     🆔 PMID: 42216427
-     📝 Resumen: In eukaryotes, cyclin-dependent kinase/cyclin (CDK/Cyc) complexes regulate cell cycle progression by phosphorylating hundreds of substrates. Full CDK activation requires the phosphorylation of a conse...
 
 📖 Journal of nanobiotechnology (1 artículo(s))
 ------------------------------------------------------------
@@ -102,17 +79,6 @@
      🆔 PMID: 42197220
      📝 Resumen: Jacareubin (...
 
-📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Combined therapy with nebulized and intravenous colistin for the treatment of multidrug resistance pneumonia in burn patients: experience from a third referral burn care center in Mexico City.
-     📅 Fecha: 2026-Sep
-     👥 Autores: Marco Antonio Delaye-Martínez; Bianca Paola Aguilar-Rodea; Alex Francisco Cardona-Ortiz; Claudia Adriana Colín-Castro; Melissa Hernández-Durán; Tatiana Chávez-Heres; María Del Consuelo Martinez-Wbaldo; Marcos Artemio Gómez-López; Luis Esaú López-Jácome; Rafael Franco-Cendejas
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10096-026-05550-0
-     🆔 PMID: 42192043
-     📝 Resumen: Nebulized colistin has shown promise in treating ventilator-associated pneumonia (VAP) due to carbapenem-resistant strains; evidence in burn patients is limited. This study evaluated the efficacy of n...
-
 📖 Biomimetics (Basel, Switzerland) (1 artículo(s))
 ------------------------------------------------------------
 
@@ -124,17 +90,6 @@
      🆔 PMID: 42187423
      📝 Resumen: Bone grafting remains limited, and the strategies to design even more structurally complex scaffolds-able to reproduce the hierarchical architecture of bone extracellular matrix-are rapidly growing. I...
 
-📖 Langmuir : the ACS journal of surfaces and colloids (1 artículo(s))
-------------------------------------------------------------
-
-  1. Scalable Ni-Based Diffusion Synthesis of Highly Graphitic Nanointerlaced and Photopatternable Material with Fast Charge Transfer Kinetics.
-     📅 Fecha: 2026-Jun-23
-     👥 Autores: Carina Chávez-Granados; Pedro Roquero; Oscar Pilloni; Margarita Rivera; Marc J Madou; Laura Oropeza-Ramos
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.langmuir.5c06421
-     🆔 PMID: 42165343
-     📝 Resumen: Graphitic and nanostructured carbon materials exhibit exceptional properties, including high electrical conductivity and chemical stability, yet their integration into microdevices remains challenging...
-
 📖 Genes & nutrition (1 artículo(s))
 ------------------------------------------------------------
 
@@ -145,58 +100,6 @@
      🔗 DOI: https://doi.org/10.1186/s12263-026-00806-y
      🆔 PMID: 42157060
      📝 Resumen: Recent studies have demonstrated that vitamin D (VD) influences gut microbiota (GM) by regulating epithelial barrier function and immune responses, thereby affecting microbial composition and diversit...
-
-📖 Journal of chemical information and modeling (1 artículo(s))
-------------------------------------------------------------
-
-  1. Fast Fourier Transform Enables Automated Parametrization of Complex Dihedral Potentials in All-Atom and Coarse-Grained Force Fields.
-     📅 Fecha: 2026-Jun-08
-     👥 Autores: Humberto T Flores-Trujillo; Guillermo L Rodríguez-Segura; Carlos Amador-Bedolla; Laura Dominguez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.jcim.6c00123
-     🆔 PMID: 42154442
-     📝 Resumen: Torsional parametrization remains one of the most persistent challenges and weaknesses of modern force fields, particularly for dihedrals whose asymmetry and multimodality evade traditional Fourier or...
-
-📖 International journal of biological macromolecules (2 artículo(s))
-------------------------------------------------------------
-
-  1. Physicochemical transformations of starch during ohmic heating considering amylose concentration at high temperatures.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Edgar A Esquivel-Fajardo; Cristian Felipe Ramirez-Gutierrez; Anai Zavala-Franco; Eduardo Morales-Sánchez; Mario E Rodríguez-García; Rosalia Reynoso-Camacho; Marcela Gaytán-Martínez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152495
-     🆔 PMID: 42119871
-     📝 Resumen: This study investigates the physicochemical and structural transformations of starches with different amylose contents subjected to high-temperature processing by ohmic heating. Conventional thermal t...
-
-  2. Radiation-grafted poly(acrylic acid) on bacterial nanocellulose scaffolds modulates human adipose-derived stem cell morphology, proliferation, and extracellular matrix expression.
-     📅 Fecha: 2026-May
-     👥 Autores: Aurora Rodríguez Martínez; Alejandro Elizalde Cárdenas; Aleida Nuñez Ruiz; Roxana Olguín Alor; Gloria Soldevila; Gerardo Leyva Gómez; Israel Nuñez Tapia; Alfredo Maciel Cerda; Rosa María Ribas Aparicio; Maykel González Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152031
-     🆔 PMID: 41991125
-     📝 Resumen: Bacterial nanocellulose (BNC) is a promising biomaterial for wound healing due to its nanofibrillar architecture and high biocompatibility. In this study, BNC was produced using mango pulp waste as an...
-
-📖 Steroids (1 artículo(s))
-------------------------------------------------------------
-
-  1. Testosterone-TGF-β crosstalk modulates cell migration in human glioblastoma-derived cell lines.
-     📅 Fecha: 2026
-     👥 Autores: Omar Rafael Alemán; Juan Carlos Quintero; Laura Noemi Hernández-Lúa; Aurora Espejel-Nuñez; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109798
-     🆔 PMID: 42119662
-     📝 Resumen: Glioblastoma (GB) is the most aggressive brain tumor due to its extensive cellular migration. Although testosterone (T) and transforming growth factor-β (TGF-β) can regulate GB cell migration, the int...
-
-📖 Computers in biology and medicine (1 artículo(s))
-------------------------------------------------------------
-
-  1. Mechanical approach of some liver diseases and their impact on hemodynamics.
-     📅 Fecha: 2026-Jul-01
-     👥 Autores: Aimee M Torres Rojas; Sylvie Lorente
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.compbiomed.2026.111749
-     🆔 PMID: 42114434
-     📝 Resumen: The hepatic circulatory system consists of two inflow vascular networks -the hepatic artery (HA) and the portal vein (PV)-, liver capillaries (sinusoids), and an outflow network formed by the hepatic ...
 
 📖 ACS omega (1 artículo(s))
 ------------------------------------------------------------
@@ -231,17 +134,6 @@
      🆔 PMID: 42091765
      📝 Resumen: Chronic kidney disease is an increasing global public health concern, and the Developmental Origins of Health and Disease (DOHaD) concept proposes that adverse conditions during critical developmental...
 
-📖 Protein science : a publication of the Protein Society (1 artículo(s))
-------------------------------------------------------------
-
-  1. Stability and cooperativity in chimeric de novo TIM barrels via quarter swapping.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Oscar Rodríguez-Meza; Isabel Velázquez-López; A Jessica Díaz-Salazar; Sergio Romero-Romero; Miguel Costas; D Alejandro Fernández-Velasco
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/pro.70600
-     🆔 PMID: 42080298
-     📝 Resumen: The use of repetitive units as building blocks in protein design, mimicking evolutionary duplication events, is a valuable strategy that reduces structural complexity. Such modular designs offer an op...
-
 📖 ACS chemical neuroscience (1 artículo(s))
 ------------------------------------------------------------
 
@@ -264,27 +156,16 @@
      🆔 PMID: 42059381
      📝 Resumen: An integrative phytochemical investigation of Porophyllum linaria was conducted in comparison with Porophyllum macrocephalum, combining structural elucidation, volatilome profiling, analytical method ...
 
-📖 Clinical nutrition (Edinburgh, Scotland) (1 artículo(s))
+📖 International journal of biological macromolecules (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Omics-based molecular signatures of adrenal, kidney, and lung development in male rat offspring exposed to maternal protein restriction.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Matheus N Fioretto; Marcel R Ferreira; Gabriel H Caxali; Patrick V de Souza; Flávia A Maciel; Isabelle T Ribeiro; Luisa A Barata; Ana Lívia S Vieira; Marina P Pires; Lucas S Lemos; Renato Mattos; Flávia K Delella; Wellerson R Scarano; Elena Zambrano; Luis A Justulin
+  1. Radiation-grafted poly(acrylic acid) on bacterial nanocellulose scaffolds modulates human adipose-derived stem cell morphology, proliferation, and extracellular matrix expression.
+     📅 Fecha: 2026-May
+     👥 Autores: Aurora Rodríguez Martínez; Alejandro Elizalde Cárdenas; Aleida Nuñez Ruiz; Roxana Olguín Alor; Gloria Soldevila; Gerardo Leyva Gómez; Israel Nuñez Tapia; Alfredo Maciel Cerda; Rosa María Ribas Aparicio; Maykel González Torres
      🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.clnu.2026.106656
-     🆔 PMID: 42025250
-     📝 Resumen: Maternal malnutrition remains a global social and public health challenge, with long-lasting effects on offspring's health, as proposed by the Developmental Origins of Health and Disease (DOHaD) theor...
-
-📖 Biotechnology reports (Amsterdam, Netherlands) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Comparative analysis of anti-MICA scFv affinities: Insights from three label-free biophysical methods and biological validation.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Karen Toledo-Stuardo; Nicolás Fehring; Homero Gómez-Velasco; Rodrigo Sierpe; Daniel Guerra; Douglas J Matthies; Yuneisy Guerra; Fabiola González-Herrera; Mauricio González; Ivo Campos; Samantha Tello; María José Garrido; Gonzalo Vásquez; Jose Rodríguez-Siza; Mauricio Vergara; Carolina H Ribeiro; Gerald Zapata-Torres; Soledad Bollo; Enrique García-Hernández; Denis Fuentealba; Norma A Valdez-Cruz; Claudia Altamirano; María Carmen Molina
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.btre.2026.e00955
-     🆔 PMID: 41852580
-     📝 Resumen: Antibody-antigen affinity is a key factor in the development of therapeutic antibodies, influencing candidate selection and their clinical efficacy. We used a combination of three label-free biophysic...
+     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152031
+     🆔 PMID: 41991125
+     📝 Resumen: Bacterial nanocellulose (BNC) is a promising biomaterial for wound healing due to its nanofibrillar architecture and high biocompatibility. In this study, BNC was produced using mango pulp waste as an...
 
 📖 Archives of biochemistry and biophysics (1 artículo(s))
 ------------------------------------------------------------
@@ -296,14 +177,3 @@
      🔗 DOI: https://doi.org/10.1016/j.abb.2026.110760
      🆔 PMID: 41662919
      📝 Resumen: Breast cancer is the most diagnosed malignant tumor worldwide and remains the leading cause of cancer-related death among women. Among its subtypes, triple-negative breast cancer (TNBC) is the most ag...
-
-📖 Archives of medical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Protein Restriction During Pregnancy and Lactation Triggers Steatohepatitis and Adrenal Disorders in Rat Dams: Insights into Maternal Metabolic Health.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Luísa Annibal Barata; Matheus Naia Fioretto; Vinícius Alexandre de Andrade Felipe; Patrick Vieira de Souza; Isabelle Tenori Ribeiro; Flávia Alessandra Maciel; Luiz Marcos Frediani Portela; Mirella Franco Moreira; Gustavo Monezzi Cordeiro; Ana Lívia Silvério Vieira; Wellerson Rodrigo Scarano; Elena Zambrano; Luis Antonio Justulin
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.arcmed.2025.103334
-     🆔 PMID: 41289844
-     📝 Resumen: The Developmental Origins of Health and Disease (DOHaD) concept is strongly supported by epidemiological and experimental data demonstrating that exposure to adverse conditions early in life can impac...

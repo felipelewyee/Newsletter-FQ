@@ -2,29 +2,17 @@
 🔎 Buscando artículos para 2026-06
 
 🔍 Buscando en PubMed para 2026-06...
-✅ Encontrados 30 artículos en PubMed.
+⏭️  Se omitieron 7 artículos de PubMed cuya fecha canónica no corresponde a 2026-06.
+✅ Encontrados 19 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-06...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_06.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_06.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-06
 ================================================================================
 
-
-📖 Environmental science and pollution research international (1 artículo(s))
-------------------------------------------------------------
-
-  1. Biomass burning and African dust influence on seasonal aerosol chemistry over the Western Caribbean (Part I): Atmospheric variability and human health risk from particle-bound PAHs.
-     📅 Fecha: 2026-Jul
-     👥 Autores: Daniel Rosas; Omar Y Rodríguez-Gamboa; Marisela I Vega-De-Lille; Graciela B Raga; Darrel Baumgardner; Carmen Ponce-Caballero; Luis A Ladino
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s11356-026-38193-x
-     🆔 PMID: 42696085
-     📝 Resumen: Seasonal aerosol variability over the Western Caribbean is strongly influenced by two recurrent atmospheric regimes: regional biomass burning (BB, March-May) associated with cold-front intrusions and ...
 
 📖 Current issues in molecular biology (1 artículo(s))
 ------------------------------------------------------------
@@ -46,28 +34,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/healthcare14131883
      🆔 PMID: 42450893
-
-📖 Journal of chemical theory and computation (1 artículo(s))
-------------------------------------------------------------
-
-  1. Systematic Molecularity-Dependent Entropy Errors in Continuum/RRHO Solution Thermochemistry: Origin and Correction.
-     📅 Fecha: 2026-Jul-14
-     👥 Autores: Aida Rebollar-Zepeda; Mirzam Carreon-Gonzalez; Leonardo Muñoz-Rugeles; Juan Raúl Alvarez-Idaboy
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.jctc.6c00575
-     🆔 PMID: 42380732
-     📝 Resumen: Continuum solvation models often reproduce standard solvation free energies accurately, but this does not ensure that solution-phase reaction free energies are thermodynamically consistent. In common ...
-
-📖 Fitoterapia (1 artículo(s))
-------------------------------------------------------------
-
-  1. Neo-clerodane diterpenoids with cytotoxic activity from Salvia ozolotepecensis.
-     📅 Fecha: 2026-Sep
-     👥 Autores: Xitlalick García-Nava; Miguel A Fuentes-Figueroa; Jennifer Alexis Rojas-Morales; Mabel Fragoso-Serrano; Rubén A Toscano; Susana Madrigal-Ortiz; Omar Cortezano-Arellano; Itzi Fragoso-Martínez; Martha Martínez-Gordillo; Rogelio Pereda-Miranda; Elihú Bautista
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.fitote.2026.107357
-     🆔 PMID: 42373054
-     📝 Resumen: Chemical investigation of the aerial parts of Salvia ozolotepecensis J.G. González & Fragoso led to the isolation of two undescribed neo-clerodane-type diterpenoids, ozolotepensin A (1) and ozolotepen...
 
 📖 World journal of microbiology & biotechnology (1 artículo(s))
 ------------------------------------------------------------
@@ -152,58 +118,6 @@
      🔗 DOI: https://doi.org/10.3390/nu18111803
      🆔 PMID: 42280446
 
-📖 Archives of biochemistry and biophysics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Estimating residence times of type II p38α MAPK inhibitors using τ-RAMD simulations.
-     📅 Fecha: 2026-Sep
-     👥 Autores: M Andrés Velasco-Saavedra; Rodrigo Aguayo-Ortiz
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.abb.2026.110904
-     🆔 PMID: 42276442
-     📝 Resumen: The p38α mitogen-activated protein kinase (MAPK) is a central regulator of cellular responses to stress and inflammation, making it an attractive therapeutic target for a broad range of diseases. Like...
-
-📖 Human immunology (1 artículo(s))
-------------------------------------------------------------
-
-  1. An integrated immunogenetic network architecture linking antigen processing and innate immune activation in Ankylosing Spondylitis.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Karina Martínez-Flores; Yessica Zamudio-Cuevas; Ambar López-Macay; Javier Fernández-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.humimm.2026.111771
-     🆔 PMID: 42269371
-     📝 Resumen: Ankylosing spondylitis (AS) is a polygenic inflammatory disease in which antigen presentation and innate immune activation converge. While HLA-B27 is the strongest genetic determinant, other loci, suc...
-
-📖 The Journal of steroid biochemistry and molecular biology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Testosterone increases clonogenicity and self-renewal capacity of human glioblastoma cells.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Juan Carlos Quintero; Omar Rafael Alemán; Laura Noemi Hernández-Lúa; Martha Robles-Flores; Néstor Fabián Díaz; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jsbmb.2026.107057
-     🆔 PMID: 42264401
-     📝 Resumen: Glioblastoma is the most common and aggressive malignant brain tumor in adults, characterized by rapid progression and limited therapeutic response. The presence of glioma stem cells contributes to hi...
-
-📖 Steroids (2 artículo(s))
-------------------------------------------------------------
-
-  1. Synthesis NMR characterization and X-ray structure of α,β-unsaturated steroid spiroketal lactones. evaluation of cytotoxicity and anti-inflammatory activity.
-     📅 Fecha: 2026
-     👥 Autores: Juan E Hernández-Martínez; Nimsi Campos-Xolalpa; Salud Pérez-Gutiérez; Marcos Flores-Álamo; Martín A Iglesias-Arteaga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109818
-     🆔 PMID: 42250668
-     📝 Resumen: Aldol condensation between different steroid sapogenins and pyruvic acid in the presence of BF...
-
-  2. Testosterone-TGF-β crosstalk modulates cell migration in human glioblastoma-derived cell lines.
-     📅 Fecha: 2026
-     👥 Autores: Omar Rafael Alemán; Juan Carlos Quintero; Laura Noemi Hernández-Lúa; Aurora Espejel-Nuñez; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109798
-     🆔 PMID: 42119662
-     📝 Resumen: Glioblastoma (GB) is the most aggressive brain tumor due to its extensive cellular migration. Although testosterone (T) and transforming growth factor-β (TGF-β) can regulate GB cell migration, the int...
-
 📖 Journal of chemical information and modeling (2 artículo(s))
 ------------------------------------------------------------
 
@@ -234,28 +148,6 @@
      🆔 PMID: 42233983
      📝 Resumen: Pseudomonas aeruginosa causes life-threatening infections among patients with burn-wounds and other debilitating conditions, especially if they are resistant to carbapenem antibiotics. This study aime...
 
-📖 Small (Weinheim an der Bergstrasse, Germany) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Mechanistic Insight into H
-     📅 Fecha: 2026-Jul
-     👥 Autores: Valeria B López-Cervantes; Juan L Obeso; J Gabriel Flores; Ricardo A Peralta; José Antonio de Los Reyes; Jiangnan Li; Sihai Yang; Elodie Strupiechonski; Andrés De Luna Bugallo; Aída Gutiérrez-Alejandre; Yoarhy A Amador-Sánchez; Diego Solis-Ibarra; Ilich A Ibarra
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/smll.74030
-     🆔 PMID: 42227276
-     📝 Resumen: The development of chemically robust sorbents capable of integrating capture and optical sensing of toxic gas remains a major challenge. Herein, the ultramicroporous Zn(II)-based metal-organic framewo...
-
-📖 Journal of environmental sciences (China) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Efficient high molecular weight polycyclic aromatic hydrocarbons removal by microalgal extracts containing degrading enzymes induced by benzo(a)pyrene exposure.
-     📅 Fecha: 2026-Jul
-     👥 Autores: Manuel Méndez García; Martha Patricia García de Llasera
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jes.2025.10.057
-     🆔 PMID: 42217934
-     📝 Resumen: Polycyclic aromatic hydrocarbons (PAHs) degradative capacity by intra- and extracellular extracts (IE and EE) from Selenastrum capricornutum cultures exposed to benzo(a)pyrene (BaP) was evaluated. The...
-
 📖 International journal of biological macromolecules (1 artículo(s))
 ------------------------------------------------------------
 
@@ -266,17 +158,6 @@
      🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152495
      🆔 PMID: 42119871
      📝 Resumen: This study investigates the physicochemical and structural transformations of starches with different amylose contents subjected to high-temperature processing by ohmic heating. Conventional thermal t...
-
-📖 Computers in biology and medicine (1 artículo(s))
-------------------------------------------------------------
-
-  1. Mechanical approach of some liver diseases and their impact on hemodynamics.
-     📅 Fecha: 2026-Jul-01
-     👥 Autores: Aimee M Torres Rojas; Sylvie Lorente
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.compbiomed.2026.111749
-     🆔 PMID: 42114434
-     📝 Resumen: The hepatic circulatory system consists of two inflow vascular networks -the hepatic artery (HA) and the portal vein (PV)-, liver capillaries (sinusoids), and an outflow network formed by the hepatic ...
 
 📖 Protein science : a publication of the Protein Society (1 artículo(s))
 ------------------------------------------------------------

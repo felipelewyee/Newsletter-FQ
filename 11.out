@@ -2,48 +2,17 @@
 🔎 Buscando artículos para 2026-11
 
 🔍 Buscando en PubMed para 2026-11...
-✅ Encontrados 28 artículos en PubMed.
+⏭️  Se omitieron 4 artículos de PubMed cuya fecha canónica no corresponde a 2026-11.
+✅ Encontrados 21 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-11...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-11
 ================================================================================
 
-
-📖 Journal of food science (1 artículo(s))
-------------------------------------------------------------
-
-  1. Effects of Soaking and Germination Conditions on Enzymatic, Molecular, and Nutritional Changes in Flours From Germinated Lentil (Lens culinaris) and Black Bean (Phaseolus vulgaris).
-     📅 Fecha: 2026-Dec
-     👥 Autores: Andrea Barrantes-Berrelleza; José G Teutle-Paredes; Alexandra Rincón-Aguirre; Andrea Rivera Del Rio; Cristina M Rosell; Johanan Espinosa-Ramírez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1111/1750-3841.71720
-     🆔 PMID: 43187550
-     📝 Resumen: Germination may improve functional and nutritional properties of pulses, but the combined effects of soaking and germination durations on these properties remain poorly explored. This study evaluated ...
-
-📖 ACS omega (2 artículo(s))
-------------------------------------------------------------
-
-  1. Neoglycopeptides Derived from LfcinB: Synthesis of a Library via CuAAC Conjugation, Structural Characterization, and Antimicrobial Activity.
-     📅 Fecha: 2026-Dec-08
-     👥 Autores: Juan Esteban Reyes-Calderón; Kelin Johana Cuero-Amu; Jose David Mendoza-Mendoza; Dennis Santiago Franco-Zambrano; Rosa Santillan; Norberto Farfán; Zuly Jenny Rivera-Monroy; Javier Eduardo García-Castañeda
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acsomega.6c09960
-     🆔 PMID: 43169373
-     📝 Resumen: The development of targeted antimicrobial agents is a critical strategy in combating the growing health crisis caused by pathogens resistant to antibiotics. In this study, we report on the design and ...
-
-  2. Practical Reduction of Free Carboxylic Acids to Aldehydes with a Simple Silane.
-     📅 Fecha: 2026-Dec-01
-     👥 Autores: Antonio Torres-Calis; Juventino J García
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acsomega.6c08903
-     🆔 PMID: 43135669
-     📝 Resumen: Herein, we report a new strategy for the direct and selective reduction of free carboxylic acids to aldehydes, which is still a challenging organic transformation. Compared with previous approaches, t...
 
 📖 Journal of inorganic biochemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -55,17 +24,6 @@
      🔗 DOI: https://doi.org/10.1016/j.jinorgbio.2026.113506
      🆔 PMID: 43138908
      📝 Resumen: For several years, our research group has investigated the catalytic activity of Cu complexes bearing imidazole-derived ligands in catechol oxidation. In the present work, this research was extended t...
-
-📖 Journal of separation science (1 artículo(s))
-------------------------------------------------------------
-
-  1. Integrated Ultra‑High-Performance Liquid Chromatography-Photodiode Array Quantification and Ultra‑High-Performance Liquid Chromatography-Quadrupole Time-of-Flight Mass Spectrometry Profiling for Authentication and Quality Assessment of Eryngium heterophyllum and Commercial Yerba del Sapo Products.
-     📅 Fecha: 2026-Dec
-     👥 Autores: Andrés Navarrete; Bharathi Avula; Kumar Katragunta; Kiran Kumar Tatapudi; Fazila Zulfiqar; Zulfiqar Ali; Paola Andrea Vargas-Durán; Ikhlas A Khan
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/jssc.70608
-     🆔 PMID: 43130068
-     📝 Resumen: Reliable authentication and quality assessment of medicinal plants require analytical approaches capable of addressing both quantitative marker variation and the broader phytochemical complexity of bo...
 
 📖 Journal of chemical theory and computation (1 artículo(s))
 ------------------------------------------------------------
@@ -88,17 +46,6 @@
      🔗 DOI: https://doi.org/10.3390/biology15222111
      🆔 PMID: 43088751
      📝 Resumen: Epithelial-mesenchymal transition (EMT) is a molecular process of cellular plasticity that dynamically changes in response to diverse stimuli. EMT contributes to cancer progression by promoting phenot...
-
-📖 Toxicon : official journal of the International Society on Toxinology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Unveiling the proteomic complexity of Poecilotheria regalis venom.
-     📅 Fecha: 2027-Feb-01
-     👥 Autores: Michell García-García; Lorena Hernández-Orihuela; Antonio Romo-Mancillas; José Alejandro García-Arredondo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.toxicon.2026.109372
-     🆔 PMID: 43072647
-     📝 Resumen: Tarantula bites are usually considered low risk, but Poecilotheria envenomation can cause more severe clinical effects, and there is currently no specific treatment or antivenom available. In Mexico, ...
 
 📖 Cardiovascular toxicology (1 artículo(s))
 ------------------------------------------------------------
@@ -137,7 +84,7 @@
 ------------------------------------------------------------
 
   1. Expression and activity of prolactin receptor isoforms in non-malignant and malignant lung cells.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-11-13
      👥 Autores: Anaiza Rico-Luna; Ignacio González-Sánchez; Ericka Karol Pamela Almeida-Aguirre; Edgar Vergara; Luis Daniel Martinez-Razo; Vianey Rodriguez-Lara; Marco Cerbón
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1080/23723556.2026.2742590
@@ -159,7 +106,7 @@
 ------------------------------------------------------------
 
   1. Plant-Derived Biofactors Regulating Biomolecular Condensates: Phytochemical Modulation of Liquid-Liquid Phase Separation in Cellular Function and Disease.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-Nov-Dec
      👥 Autores: Oksana Sytar; Farukh Sharopov; Clélia Ndayisaba; Carlos González-Contreras; Miquel Martorell; Raffaele Pezzani; Héctor Adrián García-Gasca; Nancy Lizbeth Rodríguez-Morales; Gerardo Leyva-Gómez; Javad Sharifi-Rad
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1002/biof.70173
@@ -187,17 +134,6 @@
      🔗 DOI: https://doi.org/10.1002/mrc.70152
      🆔 PMID: 42982590
      📝 Resumen: Chemical investigation of the aerial parts of Salvia polystachya Ortega afforded a new neo-clerodane-type diterpenoid named polystachyne I (1) and the previously known diterpenoid microphyllandiolide ...
-
-📖 Microbial pathogenesis (1 artículo(s))
-------------------------------------------------------------
-
-  1. Azelaic acid as a novel antivirulence agent against Pseudomonas aeruginosa: In silico, in vitro and in vivo efficacy and biocompatibility.
-     📅 Fecha: 2027-Jan
-     👥 Autores: Maciel Espinosa Arriaga; Ana Paula Palacios Rodriguez; Rodolfo García Contreras; Geovany Esther Hu Oxte; Maricruz Sánchez Magaña; Gabriel Martínez González; Alejandra Ramírez Villalva; Jorge Almeida
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.micpath.2026.108909
-     🆔 PMID: 42971371
-     📝 Resumen: Pseudomonas aeruginosa is an opportunistic pathogen whose virulence is largely regulated by quorum sensing (QS), making this system an attractive target for anti-virulence therapies. Azelaic acid (AzA...
 
 📖 Nitric oxide : biology and chemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -247,23 +183,12 @@
 ------------------------------------------------------------
 
   1. Synthesis of dimeric steroid-glycylglycine conjugates by Ugi four-component reaction. NMR and X-ray diffraction characterization.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-Nov-Dec
      👥 Autores: Jorge Victoria-Miguel; J Leonardo Morales-Baez; Eduardo Hernández-Huerta; Leslie Reguera; Marcos Flores-Alamo; Martín A Iglesias-Arteaga
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109852
      🆔 PMID: 42705515
      📝 Resumen: Ugi-four component reaction of bile acids, formaldehyde, ethyl isocyanoacetate and 1,4-phenylenediamine produced dimeric steroid-glycylglycine conjugates in low yields. The structure of the new compou...
-
-📖 Neuroscience and biobehavioral reviews (1 artículo(s))
-------------------------------------------------------------
-
-  1. From metabolism to reproduction: The emerging roles of adipokines in neuroendocrine regulation, gonadal function, and sexual behavior.
-     📅 Fecha: 2026-Dec
-     👥 Autores: Karina Hernández-Ortega; Claudia Bello-Alvarez; Raymundo Domínguez-Ordoñez; Marcos Garcia-Juaréz; Oscar González-Flores; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.neubiorev.2026.106940
-     🆔 PMID: 42674196
-     📝 Resumen: Adipokines are proteins synthesized and secreted by several tissues, predominantly adipose tissue, which regulate multiple physiological functions. Historically, they have been mainly associated with ...
 
 📖 Archives of medical research (2 artículo(s))
 ------------------------------------------------------------

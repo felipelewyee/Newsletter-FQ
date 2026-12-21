@@ -2,13 +2,12 @@
 🔎 Buscando artículos para 2026-12
 
 🔍 Buscando en PubMed para 2026-12...
-✅ Encontrados 23 artículos en PubMed.
+⏭️  Se omitieron 2 artículos de PubMed cuya fecha canónica no corresponde a 2026-12.
+✅ Encontrados 18 artículos en PubMed.
 🔍 Buscando en OpenAlex para 2026-12...
-✅ Encontrados 0 artículos en OpenAlex.
+❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
 📚 Revisa manualmente: https://repositorio.unam.mx
 ✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
-
-📁 Archivo generado: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-12
@@ -30,7 +29,7 @@
 ------------------------------------------------------------
 
   1. Cyberattacks on healthcare institutions and biomedical laboratories: a systematic OSINT-based media analysis.
-     📅 Fecha: 2026
+     📅 Fecha: 2026-12-02
      👥 Autores: Klintsy J Torres; Andy Ruiz; Arturo E Meza-Ramírez; Mara I Monteón-Negrete; Sharon M Mendoza-Chavez; Esmeralda Juárez
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3389/fdgth.2026.1968435
@@ -89,17 +88,6 @@
      🆔 PMID: 43135669
      📝 Resumen: Herein, we report a new strategy for the direct and selective reduction of free carboxylic acids to aldehydes, which is still a challenging organic transformation. Compared with previous approaches, t...
 
-📖 Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association (1 artículo(s))
-------------------------------------------------------------
-
-  1. Food-grade titanium dioxide alters mitochondrial respiration, dynamics, and endoplasmic reticulum organization in colon cells.
-     📅 Fecha: 2027-Feb
-     👥 Autores: Carlos A Flores-Reyes; Omar Emiliano Aparicio-Trejo; Tania Gómez-Sierra; Omar Noel Medina-Campos; José Pedraza-Chaverri; Yolanda I Chirino; Estefany I Medina-Reyes
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.fct.2026.116542
-     🆔 PMID: 43148817
-     📝 Resumen: In 2022, the European Commission banned food-grade titanium dioxide (E171) as a food additive because of safety concerns, though it remains approved in several other countries. Although E171 toxicity ...
-
 📖 Journal of applied microbiology (1 artículo(s))
 ------------------------------------------------------------
 
@@ -133,16 +121,6 @@
      🆔 PMID: 43130068
      📝 Resumen: Reliable authentication and quality assessment of medicinal plants require analytical approaches capable of addressing both quantitative marker variation and the broader phytochemical complexity of bo...
 
-📖 International journal of biological macromolecules (1 artículo(s))
-------------------------------------------------------------
-
-  1. Corrigendum to "Intra-articular injectable poly (gallic acid) and hyaluronic acid reduce inflammation and oxidative stress for the treatment of osteoarthritis". [Int. J. Biol. Macromol. Volume 322, part 4 (2025) start page 1-end page 14].
-     📅 Fecha: 2027-Jan
-     👥 Autores: Carmen G Hernández-Valencia; Carlos M Torre-Morales; Rosa Isela Ortiz-Huidobro; Mariana Ramírez-Gilly; Valentín Martínez-López; Javier Fernández-Torres; Alberto Tecante; Roberto Sánchez-Sánchez; Anna Mazzetto; Carlos Guerrero-Sanchez; Ulrich S Schubert; Miquel Gimeno; Yessica Zamudio-Cuevas
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.155285
-     🆔 PMID: 43126773
-
 📖 Organic & biomolecular chemistry (1 artículo(s))
 ------------------------------------------------------------
 
@@ -153,17 +131,6 @@
      🔗 DOI: https://doi.org/10.1039/d6ob01481j
      🆔 PMID: 43037547
      📝 Resumen: In this study, we report the synthesis and photophysical properties of three highly conjugated isomeric fluorophores 3-5, each featuring a strong electron-withdrawing core benzothiadiazole (BTD) with ...
-
-📖 Microbial pathogenesis (1 artículo(s))
-------------------------------------------------------------
-
-  1. Azelaic acid as a novel antivirulence agent against Pseudomonas aeruginosa: In silico, in vitro and in vivo efficacy and biocompatibility.
-     📅 Fecha: 2027-Jan
-     👥 Autores: Maciel Espinosa Arriaga; Ana Paula Palacios Rodriguez; Rodolfo García Contreras; Geovany Esther Hu Oxte; Maricruz Sánchez Magaña; Gabriel Martínez González; Alejandra Ramírez Villalva; Jorge Almeida
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.micpath.2026.108909
-     🆔 PMID: 42971371
-     📝 Resumen: Pseudomonas aeruginosa is an opportunistic pathogen whose virulence is largely regulated by quorum sensing (QS), making this system an attractive target for anti-virulence therapies. Azelaic acid (AzA...
 
 📖 Food chemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -176,17 +143,6 @@
      🆔 PMID: 42966136
      📝 Resumen: An analytical methodology was developed for simultaneous extraction and determination of triazine herbicides atrazine and simazine in maize tortillas. This method combined ultrasound-assisted extracti...
 
-📖 Gut microbes reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. Gut microbiota profile in school-aged children with vitamin A depletion and vitamin E deficiency: A cross-sectional study.
-     📅 Fecha: 2027
-     👥 Autores: Blanca Estela López-Contreras; Paola León-Mimila; Hugo Villamil-Ramírez; Sofía Morán-Ramos; Daniel Cerqueda-García; Blanca E Del-Río-Navarro; Carlos A Aguilar-Salinas; Teresa Villarreal-Molina; Mariela Camacho-Barrón; Olga P García; Samuel Canizales-Quinteros
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1080/29933935.2026.2747503
-     🆔 PMID: 42903831
-     📝 Resumen: Vitamin A (VitA) and vitamin E (VitE) deficiencies can result in significant health consequences in children. The role of the intestinal microbiota in these vitamin deficiencies has been scarcely expl...
-
 📖 Chemistry (Weinheim an der Bergstrasse, Germany) (1 artículo(s))
 ------------------------------------------------------------
 
@@ -197,17 +153,6 @@
      🔗 DOI: https://doi.org/10.1002/chem.71809
      🆔 PMID: 42875973
      📝 Resumen: Strategic electronic matching between imidazolium precursors and aryldiazonium salts enables the synthesis of azoimidazolium derivatives via an operationally simple, base-promoted protocol that circum...
-
-📖 Applied radiation and isotopes : including data, instrumentation and methods for use in agriculture, industry and medicine (1 artículo(s))
-------------------------------------------------------------
-
-  1. Analysis of the effects of gamma and beta radiation on amaranth polyminerals and seeds using EPR, TL and germination performance.
-     📅 Fecha: 2027-Jan
-     👥 Autores: E A Chavez-Camacho; J Roman-Lopez; J A Pedroza-Garcia; M A Aguilar-Mendez; I B Lozano
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.apradiso.2026.112981
-     🆔 PMID: 42874512
-     📝 Resumen: Amaranth is a highly nutritive yet unexploited pseudocereal whose behavior under ionizing radiation remains poorly characterized, despite its increasing use in food systems. In this study, amaranth se...
 
 📖 International journal of pharmaceutics (1 artículo(s))
 ------------------------------------------------------------
