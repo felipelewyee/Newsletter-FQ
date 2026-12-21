@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-06
-
-🔍 Buscando en PubMed para 2026-06...
-⏭️  Se omitieron 7 artículos de PubMed cuya fecha canónica no corresponde a 2026-06.
-✅ Encontrados 19 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-06...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_06.csv
+2026-12-20 23:07:50,592 - INFO - Buscando artículos para 2026-06
+2026-12-20 23:07:50,592 - INFO - [PubMed] Buscando artículos para 2026-06...
+2026-12-20 23:07:51,821 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-06.
+2026-12-20 23:07:51,821 - INFO - [PubMed] Encontrados 19 artículos.
+2026-12-20 23:07:51,821 - INFO - [OpenAlex] Buscando artículos para 2026-06...
+2026-12-20 23:07:52,968 - INFO - [OpenAlex] Encontrados 41 artículos.
+2026-12-20 23:07:52,971 - INFO - [CrossRef] Buscando artículos para 2026-06...
+2026-12-20 23:07:57,741 - INFO - [CrossRef] Encontrados 16 artículos.
+2026-12-20 23:07:57,745 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:07:57,751 - INFO - Eliminados 24 duplicados del mismo mes.
+2026-12-20 23:07:57,751 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-20 23:07:57,752 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_06.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-06
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 June
 ================================================================================
 
 
@@ -34,6 +36,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/healthcare14131883
      🆔 PMID: 42450893
+     📝 Resumen: Background: Diagnostic communication influences patient understanding, adherence, and shared decision-making in high-burden cardiometabolic disease and high-stakes oncologic care. However, scalable tr...
 
 📖 World journal of microbiology & biotechnology (1 artículo(s))
 ------------------------------------------------------------
@@ -55,6 +58,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/molecules31122114
      🆔 PMID: 42357510
+     📝 Resumen: Heliopsis longipes, commonly known as chilcuague, is a Mexican medicinal plant recognized for its diverse biological activities, largely attributed to its alkamide content, particularly affinin. Howev...
 
 📖 Plant foods for human nutrition (Dordrecht, Netherlands) (1 artículo(s))
 ------------------------------------------------------------
@@ -76,7 +80,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.langmuir.6c02376
      🆔 PMID: 42311086
-     📝 Resumen: A multiscale analysis of photoresponsive micellar systems based on CTAB/NaSal and 4-amine tetraortho-azobenzenes (AzoCH...
+     📝 Resumen: A multiscale analysis of photoresponsive micellar systems based on CTAB/NaSal and 4-amine tetraortho-azobenzenes (AzoCH3 and AzoCl) was carried out to elucidate how molecular photoisomerization modula...
 
   2. Scalable Ni-Based Diffusion Synthesis of Highly Graphitic Nanointerlaced and Photopatternable Material with Fast Charge Transfer Kinetics.
      📅 Fecha: 2026-Jun-23
@@ -117,8 +121,9 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/nu18111803
      🆔 PMID: 42280446
+     📝 Resumen: Background/Objectives: Gestational Diabetes Mellitus (GDM) involves metabolic alterations that may affect breast milk composition. Imbalances in protein and fatty acid (FA) profiles have been reported...
 
-📖 Journal of chemical information and modeling (2 artículo(s))
+📖 Journal of chemical information and modeling (1 artículo(s))
 ------------------------------------------------------------
 
   1. Chemical Space Exploration of a Database of Covalent Binders in the PDB.
@@ -128,14 +133,6 @@
      🔗 DOI: https://doi.org/10.1021/acs.jcim.6c00846
      🆔 PMID: 42240241
      📝 Resumen: Covalent binders (CBs) represent a broad and increasingly important class of compounds with substantial clinical potential. Although they have historically been overlooked because of toxicity concerns...
-
-  2. Fast Fourier Transform Enables Automated Parametrization of Complex Dihedral Potentials in All-Atom and Coarse-Grained Force Fields.
-     📅 Fecha: 2026-Jun-08
-     👥 Autores: Humberto T Flores-Trujillo; Guillermo L Rodríguez-Segura; Carlos Amador-Bedolla; Laura Dominguez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.jcim.6c00123
-     🆔 PMID: 42154442
-     📝 Resumen: Torsional parametrization remains one of the most persistent challenges and weaknesses of modern force fields, particularly for dihedrals whose asymmetry and multimodality evade traditional Fourier or...
 
 📖 Current microbiology (1 artículo(s))
 ------------------------------------------------------------
@@ -148,61 +145,6 @@
      🆔 PMID: 42233983
      📝 Resumen: Pseudomonas aeruginosa causes life-threatening infections among patients with burn-wounds and other debilitating conditions, especially if they are resistant to carbapenem antibiotics. This study aime...
 
-📖 International journal of biological macromolecules (1 artículo(s))
-------------------------------------------------------------
-
-  1. Physicochemical transformations of starch during ohmic heating considering amylose concentration at high temperatures.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Edgar A Esquivel-Fajardo; Cristian Felipe Ramirez-Gutierrez; Anai Zavala-Franco; Eduardo Morales-Sánchez; Mario E Rodríguez-García; Rosalia Reynoso-Camacho; Marcela Gaytán-Martínez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152495
-     🆔 PMID: 42119871
-     📝 Resumen: This study investigates the physicochemical and structural transformations of starches with different amylose contents subjected to high-temperature processing by ohmic heating. Conventional thermal t...
-
-📖 Protein science : a publication of the Protein Society (1 artículo(s))
-------------------------------------------------------------
-
-  1. Stability and cooperativity in chimeric de novo TIM barrels via quarter swapping.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Oscar Rodríguez-Meza; Isabel Velázquez-López; A Jessica Díaz-Salazar; Sergio Romero-Romero; Miguel Costas; D Alejandro Fernández-Velasco
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/pro.70600
-     🆔 PMID: 42080298
-     📝 Resumen: The use of repetitive units as building blocks in protein design, mimicking evolutionary duplication events, is a valuable strategy that reduces structural complexity. Such modular designs offer an op...
-
-📖 Clinical nutrition (Edinburgh, Scotland) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Omics-based molecular signatures of adrenal, kidney, and lung development in male rat offspring exposed to maternal protein restriction.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Matheus N Fioretto; Marcel R Ferreira; Gabriel H Caxali; Patrick V de Souza; Flávia A Maciel; Isabelle T Ribeiro; Luisa A Barata; Ana Lívia S Vieira; Marina P Pires; Lucas S Lemos; Renato Mattos; Flávia K Delella; Wellerson R Scarano; Elena Zambrano; Luis A Justulin
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.clnu.2026.106656
-     🆔 PMID: 42025250
-     📝 Resumen: Maternal malnutrition remains a global social and public health challenge, with long-lasting effects on offspring's health, as proposed by the Developmental Origins of Health and Disease (DOHaD) theor...
-
-📖 Dalton transactions (Cambridge, England : 2003) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Novel non-symmetric POCOP-Ni(II) pincer complexes derived from 2,4-dihydroxybenzaldehyde.
-     📅 Fecha: 2026-Jun-16
-     👥 Autores: Jordi R-Galindo; Jhon Sebastian Oviedo-Ortiz; Antonino Arenaza-Corona; Adrián Ruíz-Martínez; Juan S Serrano-García; Simón Hernández-Ortega; Marcos Flores-Alamo; T Keith Hollis; David Morales-Morales
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1039/d6dt00442c
-     🆔 PMID: 41878878
-     📝 Resumen: Pincer ligands have long captivated chemists for their ability to merge rigidity, modularity, and fine-tuned electronic control into a single molecular scaffold. Within this class, POCOP-type ligands ...
-
-📖 Biotechnology reports (Amsterdam, Netherlands) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Comparative analysis of anti-MICA scFv affinities: Insights from three label-free biophysical methods and biological validation.
-     📅 Fecha: 2026-Jun
-     👥 Autores: Karen Toledo-Stuardo; Nicolás Fehring; Homero Gómez-Velasco; Rodrigo Sierpe; Daniel Guerra; Douglas J Matthies; Yuneisy Guerra; Fabiola González-Herrera; Mauricio González; Ivo Campos; Samantha Tello; María José Garrido; Gonzalo Vásquez; Jose Rodríguez-Siza; Mauricio Vergara; Carolina H Ribeiro; Gerald Zapata-Torres; Soledad Bollo; Enrique García-Hernández; Denis Fuentealba; Norma A Valdez-Cruz; Claudia Altamirano; María Carmen Molina
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.btre.2026.e00955
-     🆔 PMID: 41852580
-     📝 Resumen: Antibody-antigen affinity is a key factor in the development of therapeutic antibodies, influencing candidate selection and their clinical efficacy. We used a combination of three label-free biophysic...
-
 📖 Archives of medical research (1 artículo(s))
 ------------------------------------------------------------
 
@@ -213,3 +155,325 @@
      🔗 DOI: https://doi.org/10.1016/j.arcmed.2025.103334
      🆔 PMID: 41289844
      📝 Resumen: The Developmental Origins of Health and Disease (DOHaD) concept is strongly supported by epidemiological and experimental data demonstrating that exposure to adverse conditions early in life can impac...
+
+📖 Next Materials (1 artículo(s))
+------------------------------------------------------------
+
+  1. Heavy metal removal from water using lignosulfonate-graft-poly(4-vinylpirydine) with grafts obtained by SI-ATRP
+     📅 Fecha: 2026-06-13
+     👥 Autores: Miriam García-Vargas; María Fernanda Munguía-Quintero; Maribel Pineda-Herrera; Jorge Alcaraz‐Cienfuegos; Alberto Rosas‐Aburto; Martín Guillermo Hernández-Luna; Eduardo Vivaldo‐Lima
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.nxmate.2026.102507
+     🆔 OpenAlex: https://openalex.org/W7164646541
+     📝 Resumen: Sodium lignosulfonate (LSNa) was obtained from a pine tree biomass using a gas-phase acid pretreatment process (GPAPP). The resulting lignosulfonate was subsequently modified via esterification of the...
+
+📖 Zenodo (CERN European Organization for Nuclear Research) (2 artículo(s))
+------------------------------------------------------------
+
+  1. Evaluación de actividad citotóxica y sinergismo de productos naturales
+     📅 Fecha: 2026-06-05
+     👥 Autores: Mabel Fragoso‐Serrano; Rogelio Pereda‐Miranda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5281/zenodo.20376261
+     🆔 OpenAlex: https://openalex.org/W7162284541
+
+  2. Evaluación de actividad citotóxica y sinergismo de productos naturales
+     📅 Fecha: 2026-06-05
+     👥 Autores: Mabel Fragoso‐Serrano; Rogelio Pereda‐Miranda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5281/zenodo.20376395
+     🆔 OpenAlex: https://openalex.org/W7162300116
+     📝 Resumen: Resumen en extenso de la participación en el 4o Congreso Anual Encuentro de Personas Técnicas Académicas de la UNAM...
+
+📖 Journal of Chemical Theory and Computation (1 artículo(s))
+------------------------------------------------------------
+
+  1. Systematic Molecularity-Dependent Entropy Errors in Continuum/RRHO Solution Thermochemistry: Origin and Correction
+     📅 Fecha: 2026-06-30
+     👥 Autores: Aida Mariana Rebollar‐Zepeda; Mirzam Carreón-González; Leonardo Muñoz‐Rugeles; Juan Raúl Alvarez-Idaboy
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.jctc.6c00575
+     🆔 OpenAlex: https://openalex.org/W7166835698
+     📝 Resumen: Continuum solvation models often reproduce standard solvation free energies accurately, but this does not ensure that solution-phase reaction free energies are thermodynamically consistent. In common ...
+
+📖 Catalysis Today (1 artículo(s))
+------------------------------------------------------------
+
+  1. Modification of hydrogen titanate nanotubes-graphene oxide photocatalysts with Au nanoparticles and their performance in the degradation of methylene blue upon UV and genuine solar light
+     📅 Fecha: 2026-06-01
+     👥 Autores: Luis Ángel García-Pérez; Miguel Roberto Rendón-Hernández; Luis Escobar-Alarcón; Tatiana Klimova
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.cattod.2026.115869
+     🆔 OpenAlex: https://openalex.org/W7162987540
+     📝 Resumen: The present study aims to synthesize and characterize hydrogen titanate nanotubes-graphene oxide composites modified with Au ( x Au/NTGO2, x = 0.5-4 wt.% Au) for the photocatalytic degradation of meth...
+
+📖 Archives of Biochemistry and Biophysics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Estimating residence times of type II p38α MAPK inhibitors using τ-RAMD simulations
+     📅 Fecha: 2026-06-11
+     👥 Autores: M. Andrés Velasco-Saavedra; Rodrigo Aguayo‐Ortiz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.abb.2026.110904
+     🆔 OpenAlex: https://openalex.org/W7164359874
+
+📖 Processes (2 artículo(s))
+------------------------------------------------------------
+
+  1. Pressure-Induced Viscoelastic Strengthening in Heavy Crude Oils: Experimental Quantification Under Reservoir-Relevant Conditions
+     📅 Fecha: 2026-06-30
+     👥 Autores: Esteban Alberto González García; Rafael Herrera‐Nájera; Fernando Barragán-Aroche; Simón López‐Ramírez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/pr14132126
+     🆔 OpenAlex: https://openalex.org/W7166742432
+     📝 Resumen: Heavy crude oils exhibit complex rheological behavior governed by the interplay between temperature, pressure, and colloidal microstructure. In this work, the coupled influence of pressure and tempera...
+
+  2. A Hybrid Physics-Informed Neural Network (PINN) for the Electro-Oxidation of 2-Chlorophenol on BDD Electrodes in a Flow-By Reactor Under Batch Recirculation
+     📅 Fecha: 2026-06-09
+     👥 Autores: Alejandro Regalado-Méndez; Damayrí M. Salinas-Camacho; Reyna Natividad; Mario E. Cordero; Luis Gonzaga Alonso Zárate; Hugo Pérez-Pastenes; César Pérez‐Alonso; Ever Peralta-Reyes
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/pr14121862
+     🆔 OpenAlex: https://openalex.org/W7164005655
+     📝 Resumen: The electro-oxidation of persistent organic pollutants such as 2-chlorophenol (2-CPh) using boron-doped diamond (BDD) electrodes offers a promising wastewater treatment route, yet conventional mechani...
+
+📖 Research Square (1 artículo(s))
+------------------------------------------------------------
+
+  1. Trace Metal Contamination and Human Health Risk in Urban Karst Groundwater: Evidence from the Mérida Metropolitan Area, Yucatán, México
+     📅 Fecha: 2026-06-05
+     👥 Autores: José Andrés Martínez-Trejo; Flor Árcega-Cabrera; Julia Guadalupe Pacheco Ávila; Armando Cabrera Sansores
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.21203/rs.3.rs-9450977/v1
+     🆔 OpenAlex: https://openalex.org/W7163708159
+     📝 Resumen: The Mérida Metropolitan Area (MMA), located in the northwest Yucatán Peninsula, relies exclusively on its karst aquifer for freshwater supply. Rapid urban expansion, limited wastewater treatment, and ...
+
+📖 Steroids (1 artículo(s))
+------------------------------------------------------------
+
+  1. Synthesis NMR characterization and X-ray structure of α,β-unsaturated steroid spiroketal lactones. evaluation of cytotoxicity and anti-inflammatory activity
+     📅 Fecha: 2026-06-06
+     👥 Autores: Juan E. Hernández-Martínez; Nimsi Campos‐Xolalpa; Salud Pérez-Gutiérez; Marcos Flores-Álamo; Martín A. Iglesias‐Arteaga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109818
+     🆔 OpenAlex: https://openalex.org/W7163738598
+
+📖 The Journal of Steroid Biochemistry and Molecular Biology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Testosterone increases clonogenicity and self-renewal capacity of human glioblastoma cells
+     📅 Fecha: 2026-06-08
+     👥 Autores: Juan Carlos Quintero; Omar Rafael Alemán; Laura Noemi Hernández-Lúa; Martha Robles‐Flores; Néstor Fabián Díaz; Ignacio Camacho‐Arroyo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jsbmb.2026.107057
+     🆔 OpenAlex: https://openalex.org/W7163866851
+     📝 Resumen: Glioblastoma is the most common and aggressive malignant brain tumor in adults, characterized by rapid progression and limited therapeutic response. The presence of glioma stem cells contributes to hi...
+
+📖 Journal of Chemical Technology & Biotechnology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Integrated pretreatment and fermentation strategies for L‐lactic acid production from brewers' spent grain using native Streptococcus infantarius and Bacillus coagulans
+     📅 Fecha: 2026-06-03
+     👥 Autores: Monica Olvera; Carmen Guadalupe Hernández-Valencia; Carmina Montiel; Agata Olszewska‐Widdrat; Joachim Venus; Miquel Gimeno
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/jctb.70212
+     🆔 OpenAlex: https://openalex.org/W7163372517
+     📝 Resumen: BACKGROUND Brewers' spent grain (BSG) is an abundant lignocellulosic byproduct of the brewing industry with strong potential as a renewable substrate for biotechnological production of lactic acid (LA...
+
+📖 Computational and Theoretical Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Balancing attraction and repulsion: A local energy density model for hydrogen bonds
+     📅 Fecha: 2026-06-20
+     👥 Autores: Luis Antonio Soriano-Agueda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.comptc.2026.115922
+     🆔 OpenAlex: https://openalex.org/W7165382323
+
+📖 Materials Letters (1 artículo(s))
+------------------------------------------------------------
+
+  1. Photoluminescent oxidized carbon nanostructures colloidal suspensions from coffee biochar
+     📅 Fecha: 2026-06-10
+     👥 Autores: Noé Enríquez-Sánchez; Alfredo Rafael Vilchis-Nestor; Santiago Camacho-López; Miguel Angel Camacho-Lopez; Marco Antonio Camacho-López
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.matlet.2026.141084
+     🆔 OpenAlex: https://openalex.org/W7164172805
+
+📖 Investigación y Ciencia Aplicada a la Ingeniería (1 artículo(s))
+------------------------------------------------------------
+
+  1. Remediación fotocatalítica de vinazas de la industria mezcalera
+     📅 Fecha: 2026-06-16
+     👥 Autores: Ruby Sheila Gines-Palestino; MONTALVO-ROMERO Carlos; Sinuhé Ginés-Palestino; Daniel Montalvo Salinas; Nohemí Sánchez Valeriano
+     🌐 Fuente: OpenAlex
+     🆔 OpenAlex: https://openalex.org/W7220876136
+     📝 Resumen: Resumen - Los líquidos residuales provenientes de la industria mezcalera, denominados vinazas provocan un serio cambio en el ecosistema cuando son descargadas en suelos o en mantos acuíferos, lo que s...
+
+📖 Fitoterapia (1 artículo(s))
+------------------------------------------------------------
+
+  1. Neo-clerodane diterpenoids with cytotoxic activity from Salvia ozolotepecensis
+     📅 Fecha: 2026-06-29
+     👥 Autores: Xitlalick García-Nava; Miguel Ángel Fuentes-Figueroa; Jennifer Alexis Rojas-Morales; Mabel Fragoso‐Serrano; Rubén Alfredo Toscano; Susana Madrigal-Ortiz; Omar Cortezano-Arellano; Itzi Fragoso-Martínez; Martha Juana Martínez-Gordillo; Rogelio Pereda‐Miranda; Elihú Bautista
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.fitote.2026.107357
+     🆔 OpenAlex: https://openalex.org/W7166525793
+     📝 Resumen: Chemical investigation of the aerial parts of Salvia ozolotepecensis J.G. González & Fragoso led to the isolation of two undescribed neo-clerodane-type diterpenoids, ozolotepensin A (1) and ozolotepen...
+
+📖 Journal of Applied Research and Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Topology Optimized Lattice Design and Mechanical Evaluation of 3D Printed PLA Specimens under Tensile and Compressive Conditions
+     📅 Fecha: 2026-06-30
+     👥 Autores: R.S. Monzamodeth; Jürgen Alejandro Figueroa; Osvaldo Flores; E. Hernández-Mecinas; Fermín Castillo; B. Morales; Bernardo Campillo; G. González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/icat.24486736e.2026.24.3.3887
+     🆔 OpenAlex: https://openalex.org/W7203480578
+     📝 Resumen: The lightweight design of 3D-printed polylactic acid (PLA) components requires optimization strategies that reduce material usage while preserving mechanical performance under loading conditions. In t...
+
+📖 RIIIT Revista Internacional de Investigación e Innovación Tecnológica (1 artículo(s))
+------------------------------------------------------------
+
+  1. Analysis of anticorrosive behavior of Ni-Nb binary eutectic metallic glasses in a basic medium using electrochemical techniques
+     📅 Fecha: 2026-06-15
+     👥 Autores: Andrés G. Soriano Carranza; Araceli Espinoza-Vázquez; Ignacio Alejandro Figueroa; Francisco Javier Rodríguez‐Gómez
+     🌐 Fuente: OpenAlex
+     🆔 OpenAlex: https://openalex.org/W7220285034
+     📝 Resumen: Los vidrios metálicos han emergido como materiales innovadores en la fabricación de dispositivos electrónicos de uso cotidiano como teléfonos móviles, relojes inteligentes, tarjetas de memoria y disco...
+
+📖 Metals (1 artículo(s))
+------------------------------------------------------------
+
+  1. Mg and Cu Addition Effect on the As-Cast Hypoperitectic Zn-Ag-Based Bioabsorbable Alloy
+     📅 Fecha: 2026-06-26
+     👥 Autores: Ana Laura Ramirez-Ledesma; Paola Roncagliolo-Barrera; Y. Sánchez-de Jesús; E. Aburto – Perdomo; Adolfo Pérez-García; Julio Alberto Juarez-Islas
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/met16070706
+     🆔 OpenAlex: https://openalex.org/W7166733817
+     📝 Resumen: Due to fractures in young and mature people, combined with aging and other factors increasing year by year, there is a demand for new materials to efficiently address fracture-healing-related issues. ...
+
+📖 Human Immunology (1 artículo(s))
+------------------------------------------------------------
+
+  1. An integrated immunogenetic network architecture linking antigen processing and innate immune activation in Ankylosing Spondylitis
+     📅 Fecha: 2026-06-10
+     👥 Autores: Karina Martínez‐Flores; Yessica Eduviges Zamudio-Cuevas; Ámbar López-Macay; Javier Fernández‐Torres
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.humimm.2026.111771
+     🆔 OpenAlex: https://openalex.org/W7164144573
+
+📖 Materials Performance and Characterization (2 artículo(s))
+------------------------------------------------------------
+
+  1. Microstructural Aging Effect on the Fatigue Life of Low-Carbon Steel Pipes
+     📅 Fecha: 2026-06-08
+     👥 Autores: Manuel Alejandro Beltrán Zúñiga; Jorge Luis González-Velázquez; D. Rivas; Hector Javier Dorantes-Rosales; Carlos Ferreira‐Palma
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1520/mpc20250109
+     🆔 OpenAlex: https://openalex.org/W7163697358
+     📝 Resumen: The effect of microstructural aging on fatigue endurance of an API 5L X70 pipeline steel was evaluated. Results showed that fatigue life is clearly dependent on aging time and, hence, on microstructur...
+
+  2. Crystallographic Texture Effect on the Anisotropic Behavior of the Fatigue Endurance of API 5L X42 Pipeline Steel
+     📅 Fecha: 2026-06-09
+     👥 Autores: Manuel Alejandro Beltrán Zúñiga; Jorge Luis González-Velázquez; D. Rivas; Hector Javier Dorantes-Rosales; Felipe Hernández‐Santiago; Víctor Manuel López-Hirata
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1520/mpc20250108
+     🆔 OpenAlex: https://openalex.org/W7163637514
+     📝 Resumen: The crystallographic texture effect on fatigue endurance anisotropic behavior was evaluated for an API 5L X42 pipeline steel among longitudinal (L-0°), diagonal (D-45°), and circumferential (C-90°) di...
+
+📖 Journal of Chemical Education (1 artículo(s))
+------------------------------------------------------------
+
+  1. A Python-Based Module for Exploring Machine Learning-Inspired Optimization Algorithms Using Quantum Chemistry
+     📅 Fecha: 2026-06-12
+     👥 Autores: Juan Felipe Huan Lew-Yee; Elixabete Rezabal; Xabier López; Mario Piris; Jose Maria Mercero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01470
+     🆔 OpenAlex: https://openalex.org/W7164586518
+     📝 Resumen: This Technology Report describes a Python-based teaching module for introducing function optimization in a chemically meaningful setting. The module combines the open-source PyNOF software with Jupyte...
+
+📖 Expert Systems with Applications (1 artículo(s))
+------------------------------------------------------------
+
+  1. A digital-twin-inspired multimodal framework for protein characterization: integrating spectroscopic techniques, multimodal omics, and explainable AI for protein identification, characterization, and structural prediction
+     📅 Fecha: 2026-06-27
+     👥 Autores: Claudio González-Galeana; Carlos I. Rivas-Vela; Adolfo Castañeda-Salazar; Karla Portilla-Dominguez; Leon R. Bernal-Alvarez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.eswa.2026.133471
+     🆔 OpenAlex: https://openalex.org/W7166301447
+
+📖 International Journal of Refractory Metals and Hard Materials (1 artículo(s))
+------------------------------------------------------------
+
+  1. A novel lightweight single-phase refractory high-entropy alloy with superior yield strength and hardness developed through data-driven design
+     📅 Fecha: 2026-06-12
+     👥 Autores: R.S. Monzamodeth; F.L. Martínez; Elizaveta Klyatskina; Vicente Amigó; Carlos David Ramos; Ignacio Alejandro Figueroa; G. González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ijrmhm.2026.107917
+     🆔 OpenAlex: https://openalex.org/W7164328704
+     📝 Resumen: Refractory high-entropy alloys are emerging materials currently undergoing extensive investigation for engineering applications due to their high mechanical properties and microstructural stability. E...
+
+📖 Journal of Peptide Science (1 artículo(s))
+------------------------------------------------------------
+
+  1. Cementum Attachment Protein‐Derived Peptides Modulate Brushite and Calcium Oxalate Crystallization In Vitro
+     📅 Fecha: 2026-06-24
+     👥 Autores: Alberto Mimila‐Cortes; Jesús Arenas‐Alatorre; Karina Jiménez‐Durán; Martín González‐Andrade; Lía Hoz; Maricela Santana; Luis Fernando Ramírez González; Karen Ivette Castro‐López; Higinio Arzate; Gonzalo Montoya‐Ayala
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/psc.70112
+     🆔 OpenAlex: https://openalex.org/W7165801368
+     📝 Resumen: Pathological mineralization involves the uncontrolled crystallization of calcium phosphate (brushite) and calcium oxalate, leading to renal calculi and ectopic calcifications. Peptides enriched in aci...
+
+📖 Small (1 artículo(s))
+------------------------------------------------------------
+
+  1. Mechanistic Insight into H 2 S‐Induced Fluorescence Quenching in a Robust Metal–Organic Framework
+     📅 Fecha: 2026-06-02
+     👥 Autores: Valeria B. López‐Cervantes; Juan L. Obeso; J. Gabriel Flores; Ricardo A. Peralta; José Antonio de los Reyes; Jiangnan Li; Sihai Yang⧫; Elodie Claire Strupiechonski; Andrés de Luna Bugallo; Aída Gutiérrez‐Alejandre; Yoarhy A. Amador‐Sánchez; Diego Solís-Ibarra; Ilich A. Ibarra
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/smll.74030
+     🆔 OpenAlex: https://openalex.org/W7163157629
+     📝 Resumen: The development of chemically robust sorbents capable of integrating capture and optical sensing of toxic gas remains a major challenge. Herein, the ultramicroporous Zn(II)-based metal-organic framewo...
+
+📖 Nutrition & Metabolism (1 artículo(s))
+------------------------------------------------------------
+
+  1. Purple sweet potato (Ipomoea batatas L. Lam) leaves extract prevents weight gain and lipotoxicity in mice fed a high-fat diet by increasing metabolic flexibility and oxidative metabolism in skeletal muscle and brown adipose tissue
+     📅 Fecha: 2026-06-01
+     👥 Autores: Claudia Delgadillo-Puga; Lilia Guadalupe Noriega; Yonatan Y. Cariño-Cervantes; Claudia Tovar‐Palacio; Luis A. Cisneros-Zevallos; Jorge Barrios‐Payán; Iván Torre-Villalvazo; Yesica R. Cruz-Martínez; Mario Cuchillo-Hilario; Andrea Torres; Arturo Navarro‐Ocaña
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1186/s12986-026-01144-x
+     🆔 OpenAlex: https://openalex.org/W7163061312
+     📝 Resumen: BACKGROUND: Purple sweet potato leaves are a rich source of caffeoylquinic acids (CQA) and related compounds with potential metabolic benefits. Our previous research demonstrated that 5-CQA and 3,4-di...
+
+📖 Sin revista (1 artículo(s))
+------------------------------------------------------------
+
+  1. Nutrimental determinants of chronological aging and competitiveness in the
+                  <i>snf1Δ</i>
+                  Warburg model
+     📅 Fecha: 2026-6-19
+     👥 Autores: Abigail Correa-Olivares; Amanda de la Caridad Lahera Champagne; Alma Delia Bertadillo-Jilote; Karla I. Lira-de Leon; David G. Garcia-Gutierrez; Gerardo M. Nava; Vanessa Sanchez-Quezada; Luis Alberto Madrigal-Perez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.64898/2026.06.18.733183
+     📝 Resumen: Abstract Cancer, one of the world’s leading causes of death, is characterized by a complex metabolic reprogramming that features the Warburg effect as one of its hallmarks. The Warburg effect involves...
+
+📖 Cosmetics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Biopolymeric Delivery Systems Enriched with Melaleuca alternifolia, Mentha piperita, and Polyhydroxy Acids for Acne Management: A Narrative Review
+     📅 Fecha: 2026-6-3
+     👥 Autores: Mireya Suárez-Pérez; Octavio Dublán-García; Ana Gabriela Morachis-Valdez; Karinne Saucedo-Vence; Manuel Reinhart Kirchmayr; Francisco Antonio López-Medina; Guadalupe López-García; Ángel Santillán-Álvarez; Gerardo Heredia-García; Daniel Díaz-Bandera; Roxana Valdés-Ramos
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/cosmetics13030145
+     📝 Resumen: Acne vulgaris is a prevalent inflammatory disorder of the pilosebaceous unit involving follicular hyperkeratinization, altered sebum production, Cutibacterium acnes proliferation, microbiome imbalance...
+
+📖 Ecologies (1 artículo(s))
+------------------------------------------------------------
+
+  1. Biological Activity of Salvia connivens (Lamiaceae) Dichloromethane Extract Against Tenebrio molitor (Tenebrionidae) and its Ecotoxicity on Danio rerio (Cyprinidae)
+     📅 Fecha: 2026-6-10
+     👥 Autores: Manolo Rodríguez-Cervantes; Antonio Flores-Macías; Rodolfo Figueroa-Brito; Amanda Kim Rico-Chávez; María del Carmen Monroy-Dosta; Salvador Alejandro Ventura-Salcedo; Vanessa Fernanda Pérez-Castro; Mariela González-Rentería; Juan Campos-Guillén; José Alberto Rodríguez-Morales; Karla Elizabeth Mariscal-Ureta; Miguel Angel Ramos-López
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/ecologies7020055
+     📝 Resumen: The yellow mealworm (Tenebrio molitor, Linnaeus) is a cosmopolitan pest of stored grains, causing losses up to 15%. Due to the environmental and health risks of synthetic fumigants, botanical alternat...

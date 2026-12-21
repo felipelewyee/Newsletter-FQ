@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-09
-
-🔍 Buscando en PubMed para 2026-09...
-⏭️  Se omitieron 3 artículos de PubMed cuya fecha canónica no corresponde a 2026-09.
-✅ Encontrados 21 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-09...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
+2026-12-20 23:08:21,483 - INFO - Buscando artículos para 2026-09
+2026-12-20 23:08:21,483 - INFO - [PubMed] Buscando artículos para 2026-09...
+2026-12-20 23:08:23,131 - INFO - [PubMed] Omitidos 3 artículos fuera de 2026-09.
+2026-12-20 23:08:23,131 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-20 23:08:23,132 - INFO - [OpenAlex] Buscando artículos para 2026-09...
+2026-12-20 23:08:26,505 - INFO - [OpenAlex] Encontrados 48 artículos.
+2026-12-20 23:08:26,507 - INFO - [CrossRef] Buscando artículos para 2026-09...
+2026-12-20 23:08:32,838 - INFO - [CrossRef] Encontrados 18 artículos.
+2026-12-20 23:08:32,843 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:08:32,883 - INFO - Eliminados 27 duplicados del mismo mes.
+2026-12-20 23:08:32,883 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
+2026-12-20 23:08:32,886 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-09
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 September
 ================================================================================
 
 
@@ -23,6 +25,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/metabo16100734
      🆔 PMID: 42941209
+     📝 Resumen: Background: Maternal obesity has been associated with fetal growth abnormalities and alterations in metabolic programming. ATP-binding cassette transporters, including ABCA1, ABCG1, ABCC1 and ABCG2, p...
 
 📖 Antioxidants (Basel, Switzerland) (1 artículo(s))
 ------------------------------------------------------------
@@ -33,7 +36,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/antiox15101226
      🆔 PMID: 42939800
-     📝 Resumen: Free curcumin has been shown to have a lethal effect on...
+     📝 Resumen: Free curcumin has been shown to have a lethal effect on Taenia crassiceps cysticerci, due to its ability to interfere with the parasite's redox metabolism. Free curcumin is highly unstable, which limi...
 
 📖 Nutrients (1 artículo(s))
 ------------------------------------------------------------
@@ -44,6 +47,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/nu18193139
      🆔 PMID: 42884590
+     📝 Resumen: Background/Objectives: Ethanol-induced gastric injury is a widely used experimental model for evaluating gastroprotective interventions because it reproduces key features of gastric mucosal damage, in...
 
 📖 International journal of molecular sciences (2 artículo(s))
 ------------------------------------------------------------
@@ -84,7 +88,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c02161
      🆔 PMID: 42799015
-     📝 Resumen: Curcumin and 5-bromoindole-3-carboxaldehyde were tested for their ability to inhibit quorum sensing-dependent virulence factors in...
+     📝 Resumen: Curcumin and 5-bromoindole-3-carboxaldehyde were tested for their ability to inhibit quorum sensing-dependent virulence factors in Pseudomonas aeruginosa strains Pa01, Pa14, and ATCC 27853. The compou...
 
   2. Elucidating the Covalent Binding of Ottelione A and Withaferin A at the Colchicine Site of β‑Tubulin.
      📅 Fecha: 2026-Sep-15
@@ -157,79 +161,385 @@
      🆔 PMID: 42679358
      📝 Resumen: Herein, we report the rational design, synthesis, and photophysical characterization of a new family of N-substituted 2,4,5-arylimidazole derivatives that integrate excited-state intramolecular proton...
 
-📖 Journal of computational chemistry (1 artículo(s))
+📖 Sin revista (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Data Compression of the D1200 Suite: Achieving the Optimal Balance Between Size and Accuracy with the Diet-D200 Subset.
-     📅 Fecha: 2026-Sep-05
-     👥 Autores: Luis Soriano-Agueda
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/jcc.70488
-     🆔 PMID: 42634015
-     📝 Resumen: The evaluation of non-covalent interactions remains a cornerstone of density functional theory benchmarking, yet the increasing size of reference datasets like the D1200 presents a significant computa...
+  1. Vitaminas C y E: defensoras invisibles contra el estrés oxidativo
+     📅 Fecha: 2026-09-01
+     👥 Autores: Ángel Gabriel Gómez-Almazo; Mónica Martínez-Lemus; Sarahi América Monroy-Gutiérrez; Valeria Itzel Reyes-Pérez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/fm.medicinaycultura.2026.4.2.21
+     🆔 OpenAlex: https://openalex.org/W7203742168
+     📝 Resumen: Nuestro cuerpo produce energía constantemente gracias a las mitocondrias, pero este proceso genera radicales libres, moléculas inestables que pueden dañar células si no se controlan. Para protegernos,...
 
-📖 Physical chemistry chemical physics : PCCP (1 artículo(s))
+📖 Catalysts (2 artículo(s))
 ------------------------------------------------------------
 
-  1. Conceptual density functional theory for interacting species.
-     📅 Fecha: 2026-Sep-02
-     👥 Autores: José L Gázquez; Maurizio A Pantoja-Hernández; Marco Franco-Pérez; Ramón Alain Miranda-Quintana
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1039/d6cp01381c
-     🆔 PMID: 42592743
-     📝 Resumen: The perspective presented in this work shows explicitly that the first order perturbation based on the changes that occur in the chemical potential and the hardness of each of the interacting species,...
+  1. Influence of Nitrogen Donor Type on Electrocatalytic Performance of Copper Complexes: A Detailed Theoretical Analysis of Experimental Results
+     📅 Fecha: 2026-09-14
+     👥 Autores: Alan Mendieta; Juan Raúl Alvarez-Idaboy; Victor Manuel Ugalde-Saldivar; Laura Gasque
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/catal16090829
+     🆔 OpenAlex: https://openalex.org/W7213060543
+     📝 Resumen: In this work, the electroreduction of molecular oxygen was studied using Cu(II) complexes with two slightly different ligands: one pyridine-based (dpba) and the other imidazole-based (dipa). Cyclic vo...
 
-📖 Free radical research (1 artículo(s))
+  2. Biochemical and Functional Characterization of ANCUT4, an Oxidative Stress-Regulated Cutinase from Aspergillus nidulans with Activity on Synthetic Polyesters
+     📅 Fecha: 2026-09-24
+     👥 Autores: Eva Patricia Bermúdez‐García; Cynthia Bastida-López; José Augusto Castro-Rodríguez; Andrea Llanos; Carolina Peña-Montes; Karina Rosete; Amelia Farrés
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/catal16100860
+     🆔 OpenAlex: https://openalex.org/W7214239357
+     📝 Resumen: Enzymes that efficiently degrade plastics are needed for waste management. Fungal cutinases are promising candidates. Among them, A. nidulans cutinases are differentially regulated, and two of them, A...
+
+📖 The Canadian Journal of Chemical Engineering (3 artículo(s))
 ------------------------------------------------------------
 
-  1. Chemical repair, regeneration, and the role of superoxide in antioxidant activity.
-     📅 Fecha: 2026-Sep-Dec
-     👥 Autores: Juan Raúl Alvarez-Idaboy
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1080/10715762.2026.2712426
-     🆔 PMID: 42535631
-     📝 Resumen: Antioxidant activity is commonly discussed in fields like chemistry, biology, nutrition, and medicine, but it is often viewed in functional terms rather than as a process controlled by basic radical k...
+  1. One hundred years of teaching, research, and innovation in chemical engineering at the Faculty of Chemistry, National Autonomous University of Mexico (UNAM): Birthplace and enduring leadership of the discipline in Mexico
+     📅 Fecha: 2026-09-06
+     👥 Autores: Patricia Pérez‐Salinas; Alberto Rosas‐Aburto; Martín Guillermo Hernández-Luna; Aída Gutiérrez‐Alejandre; Eduardo Vivaldo‐Lima
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/cjce.70548
+     🆔 OpenAlex: https://openalex.org/W7210294255
+     📝 Resumen: The teaching of chemical engineering in Mexico started in 1925 at what is today the Faculty of Chemistry (FQ) of the National Autonomous University of Mexico (UNAM). This contribution provides a histo...
 
-📖 Fitoterapia (1 artículo(s))
-------------------------------------------------------------
+  2. Synthesis and characterization of polymer networks obtained by conventional radical and RAFT copolymerization processes in supercritical carbon dioxide
+     📅 Fecha: 2026-09-10
+     👥 Autores: Patricia Pérez‐Salinas; Karen Mozeltzin Gómez‐Cruz; Alberto Rosas‐Aburto; Maribel Pineda-Herrera; Humberto Vázquez‐Torres; Graeme Moad; Eduardo Vivaldo‐Lima
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/cjce.70568
+     🆔 OpenAlex: https://openalex.org/W7212121124
+     📝 Resumen: The syntheses of net ‐poly((2‐hydroxyethylene methacrylate)‐ co ‐(ethylene glycol dimethacrylate)), abbreviated as net ‐poly(HEMA‐ co ‐EGDMA), by conventional (FRP) and reversible addition‐ fragmentat...
 
-  1. Neo-clerodane diterpenoids with cytotoxic activity from Salvia ozolotepecensis.
-     📅 Fecha: 2026-Sep
-     👥 Autores: Xitlalick García-Nava; Miguel A Fuentes-Figueroa; Jennifer Alexis Rojas-Morales; Mabel Fragoso-Serrano; Rubén A Toscano; Susana Madrigal-Ortiz; Omar Cortezano-Arellano; Itzi Fragoso-Martínez; Martha Martínez-Gordillo; Rogelio Pereda-Miranda; Elihú Bautista
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.fitote.2026.107357
-     🆔 PMID: 42373054
-     📝 Resumen: Chemical investigation of the aerial parts of Salvia ozolotepecensis J.G. González & Fragoso led to the isolation of two undescribed neo-clerodane-type diterpenoids, ozolotepensin A (1) and ozolotepen...
-
-📖 Archives of biochemistry and biophysics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Estimating residence times of type II p38α MAPK inhibitors using τ-RAMD simulations.
-     📅 Fecha: 2026-Sep
-     👥 Autores: M Andrés Velasco-Saavedra; Rodrigo Aguayo-Ortiz
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.abb.2026.110904
-     🆔 PMID: 42276442
-     📝 Resumen: The p38α mitogen-activated protein kinase (MAPK) is a central regulator of cellular responses to stress and inflammation, making it an attractive therapeutic target for a broad range of diseases. Like...
+  3. Coupled heat and mass transfer in reactive parallel‐plate flow: A perturbative G raetz model with modal symmetry and A rrhenius kinetics
+     📅 Fecha: 2026-09-02
+     👥 Autores: Leonardo Damián Soria Rodriguez; Anthony A. Harrup
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/cjce.70550
+     🆔 OpenAlex: https://openalex.org/W7206195481
+     📝 Resumen: We analyze coupled heat and mass transport of a reactive species in Newtonian plane Couette–Poiseuille flow between parallel plates, with a reactive lower wall and a non‐catalytic absorbing upper wall...
 
 📖 Steroids (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Synthesis NMR characterization and X-ray structure of α,β-unsaturated steroid spiroketal lactones. evaluation of cytotoxicity and anti-inflammatory activity.
-     📅 Fecha: 2026-Sep-Oct
-     👥 Autores: Juan E Hernández-Martínez; Nimsi Campos-Xolalpa; Salud Pérez-Gutiérez; Marcos Flores-Álamo; Martín A Iglesias-Arteaga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109818
-     🆔 PMID: 42250668
-     📝 Resumen: Aldol condensation between different steroid sapogenins and pyruvic acid in the presence of BF...
+  1. Synthesis of dimeric steroid-glycylglycine conjugates by Ugi four-component reaction. NMR and X-ray diffraction characterization
+     📅 Fecha: 2026-09-07
+     👥 Autores: Jorge Victoria-Miguel; J. Leonardo Morales-Baez; Eduardo Hernández-Huerta; Leslie Reguera; Marcos Flores-Álamo; Martín A. Iglesias‐Arteaga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.steroids.2026.109852
+     🆔 OpenAlex: https://openalex.org/W7211894330
+     📝 Resumen: Ugi-four component reaction of bile acids, formaldehyde, ethyl isocyanoacetate and 1,4-phenylenediamine produced dimeric steroid-glycylglycine conjugates in low yields. The structure of the new compou...
 
-📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
+📖 Bioscience Reports (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Combined therapy with nebulized and intravenous colistin for the treatment of multidrug resistance pneumonia in burn patients: experience from a third referral burn care center in Mexico City.
-     📅 Fecha: 2026-Sep
-     👥 Autores: Marco Antonio Delaye-Martínez; Bianca Paola Aguilar-Rodea; Alex Francisco Cardona-Ortiz; Claudia Adriana Colín-Castro; Melissa Hernández-Durán; Tatiana Chávez-Heres; María Del Consuelo Martinez-Wbaldo; Marcos Artemio Gómez-López; Luis Esaú López-Jácome; Rafael Franco-Cendejas
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10096-026-05550-0
-     🆔 PMID: 42192043
-     📝 Resumen: Nebulized colistin has shown promise in treating ventilator-associated pneumonia (VAP) due to carbapenem-resistant strains; evidence in burn patients is limited. This study evaluated the efficacy of n...
+  1. Kinetic, computational, and phylogenetic characterisation of PA2125 from Pseudomonas aeruginosa PAO1: a hydroxybenzaldehyde dehydrogenase of the newly defined ALDH33 family
+     📅 Fecha: 2026-09-22
+     👥 Autores: Gustavo A. Valero-Pibaral; Alexey Llopiz; Carlos A. Rueda-Sanabria; Héctor Riveros‐Rosas; Arline Fernández‐Silva; Carlos Mújica‐Jiménez; Rosario A. Muñoz‐Clares
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1042/bsr20260546
+     🆔 OpenAlex: https://openalex.org/W7212036270
+     📝 Resumen: PA2125 from Pseudomonas aeruginosa PAO1 is annotated as an aldehyde dehydrogenase (ALDH), but its substrate specificity, catalytic properties, and phylogenetic family assignment had not been establish...
+
+📖 Journal of Alloys and Compounds (1 artículo(s))
+------------------------------------------------------------
+
+  1. Slow spin-glass dynamics in the geometrically frustrated weberite Dy3−xScxTaO7 investigated by AC susceptibility
+     📅 Fecha: 2026-09-29
+     👥 Autores: Marco Polo Jimenez‑Segura; Jesús Ortega-Guzmán; J. Francisco Gómez-García; Francisco Morales; Gustavo Tavizón
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jallcom.2026.191217
+     🆔 OpenAlex: https://openalex.org/W7214759083
+     📝 Resumen: Among complex oxides with weberite-related structures, the Dy 3-x Sc x TaO 7 ( 0 ≤ x ≤ 0.15 ) solid solution represents a rare-earth tantalate family of compounds. In this system the geometric magneti...
+
+📖 Journal of Drug Delivery Science and Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Microfluidic production of sunflower oil-stearic acid nanostructured lipid carriers: physicochemical evaluation and cytotoxicity
+     📅 Fecha: 2026-09-23
+     👥 Autores: Xelhua Marcos; Camila González-Marrón; Abraham Ochoa; Griselda Rodríguez-Martínez; Víctor M. Luna-Pineda; Luis F. Olguín; María Josefa Bernad‐Bernad
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jddst.2026.108977
+     🆔 OpenAlex: https://openalex.org/W7214125249
+
+📖 International Communications in Heat and Mass Transfer (1 artículo(s))
+------------------------------------------------------------
+
+  1. Modal symmetry in the isothermal reactive Graetz problem between parallel plates: An exact parity-selection rule and reference values for linear and symmetric parabolic flows with first-order homogeneous reaction
+     📅 Fecha: 2026-09-19
+     👥 Autores: Leonardo Damián Soria Rodriguez; Anthony A. Harrup; Ángel Enrique Chávez Castellanos
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.icheatmasstransfer.2026.112534
+     🆔 OpenAlex: https://openalex.org/W7213649526
+     📝 Resumen: We analyse reactive Graetz transport for two canonical plane-plate configurations: pure Couette flow and a symmetric parabolic profile with equal translating-wall velocities. Both involve a Newtonian ...
+
+📖 ChemRxiv (1 artículo(s))
+------------------------------------------------------------
+
+  1. Automatic Text-fishing, Unification, and Normalization Application in Python (aTUNApy): a tool to build molecular databases
+     📅 Fecha: 2026-09-11
+     👥 Autores: Aylin Del Moral‐Morales; José L. Medina‐Franco
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.26434/chemrxiv.15008687/v1
+     🆔 OpenAlex: https://openalex.org/W7212283287
+     📝 Resumen: The construction and maintenance of chemical databases from the scientific literature remain labor-intensive, largely because relevant information is dispersed across thousands of publications and com...
+
+📖 Process Safety and Environmental Protection (1 artículo(s))
+------------------------------------------------------------
+
+  1. Failure-pathway maps for reactive viscoelastic operability loss in stress-driven channel flow: A process-safety reduction of bifurcation surfaces for a Gordon–Schowalter fluid
+     📅 Fecha: 2026-09-15
+     👥 Autores: Leonardo Damián Soria Rodriguez; Anthony A. Harrup
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.psep.2026.109574
+     🆔 OpenAlex: https://openalex.org/W7213338630
+     📝 Resumen: Reactive viscoelastic processing units can lose operability through thermal ignition and can subsequently exhaust the lower homogeneous-branch margin, opening a constitutive route towards shear bandin...
+
+📖 Journal of Applied Crystallography (1 artículo(s))
+------------------------------------------------------------
+
+  1. Application of electrostatic and multi-layer embedding in Hirshfeld atom refinements: a cost-effective approach for approximating bulk effects in crystalline environments
+     📅 Fecha: 2026-09-04
+     👥 Autores: Bruno Landeros‐Rivera; Florian Kleemiss
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1107/s160057672600717x
+     🆔 OpenAlex: https://openalex.org/W7208829165
+     📝 Resumen: One of the main advantages of Hirshfeld atom refinement (HAR), besides improved refinement statistics and reduced uncertainties of all derived parameters, is the possibility of refining anisotropic hy...
+
+📖 Particle & Particle Systems Characterization (1 artículo(s))
+------------------------------------------------------------
+
+  1. Green Synthesis of Gold Nanoparticles Using Hibiscus: Antioxidant, Anticancer and Toxicity Evaluation in Biological Models
+     📅 Fecha: 2026-09-30
+     👥 Autores: Ravichandran Manisekaran; Mario Figueroa; Mariano Jacome‐Rebollo; Manuel Rangel‐Grimaldo; Verónica Campos‐Ibarra; David Masuoka‐Ito; Aruna‐Devi Rasu Chettiar
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/ppsc.70140
+     🆔 OpenAlex: https://openalex.org/W7215081118
+     📝 Resumen: Gold nanoparticles (GNPs) are metallic structures that have been widely studied owing to their outstanding physicochemical properties it can be implemented for biomedical applications. The synthesis p...
+
+📖 Chemical Engineering Research and Design (1 artículo(s))
+------------------------------------------------------------
+
+  1. Reactive operability limits in stress-driven viscoelastic channel flow: Thermal runaway, cooperative erosion and the cold-state admissibility ceiling
+     📅 Fecha: 2026-09-09
+     👥 Autores: Leonardo Damián Soria Rodriguez; Anthony A. Harrup
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.cherd.2026.08.059
+     🆔 OpenAlex: https://openalex.org/W7212024823
+     📝 Resumen: Reactive polymer-processing operations may lose their safe operating window through thermal runaway or loss of homogeneous constitutive admissibility. Objective: We quantify this coupled operability l...
+
+📖 Revista Mexicana de Ingeniería Química (3 artículo(s))
+------------------------------------------------------------
+
+  1. Evaluation of sorption isotherms, thermodynamic analysis and adsorption properties of Ashwagandha (Withania somnifera) root powder
+     📅 Fecha: 2026-09-24
+     👥 Autores: S.K. Velázquez-Gutiérrez; J. Cruz-Olivares; Alejandro Regalado-Méndez; Erik Alpizar-Reyes; S. Cortés-Camargo; I.A. Pérez-Alonso; C. Pérez-Alonso
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.24275/rmiq/alim26898
+     🆔 OpenAlex: https://openalex.org/W7248873712
+     📝 Resumen: Moisture sorption isotherms are valuable tools for predicting the stability and shelf-life of agricultural products. This study evaluated the moisture sorption isotherms and thermodynamic properties o...
+
+  2. Variable-order fractional diffusion-reaction in porous catalyst pellets under progressive deactivation: A numerical comparative study
+     📅 Fecha: 2026-09-01
+     👥 Autores: Raymundo Soto Soto; UNITEC México; L. Vicente; A.E. Rodriguez-Mata
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.24275/rmiq/sim26886
+     🆔 OpenAlex: https://openalex.org/W7208737236
+     📝 Resumen: Classical diffusion-reaction models for porous catalyst pellets usually assume Fickian transport with constant effective diffusivity. However, catalyst deactivation caused by coke deposition, fouling,...
+
+  3. CaO treatment to recover salinized soils at laboratory scale in the Bitzales ecosystem, Tabasco
+     📅 Fecha: 2026-09-24
+     👥 Autores: Y.Y. Solís-Pérez; J.A. González-Garrido; J.T. Alcudia-Arellano; D.S. García-Zaleta; Hermicenda Pérez-Vidal; C.E. Márquez-Herrera; D.L. Montejo-Custodio; M.M. Yzquierdo-Ruíz; C.M. Morales-Bautista
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.24275/rmiq/ia26774
+     🆔 OpenAlex: https://openalex.org/W7248874316
+     📝 Resumen: Tropical wetlands are critical ecosystems for climate regulation, but they suffer severe degradation from anthropogenic salinization. This study evaluated a combined calcium oxide (CaO) amendment and ...
+
+📖 Electrochemistry Communications (1 artículo(s))
+------------------------------------------------------------
+
+  1. Corrosion performance of a Ni-Ti-Nb based metallic glass in simulated body fluids
+     📅 Fecha: 2026-09-02
+     👥 Autores: Andrés G. Soriano Carranza; L Padilla Sanchez; Paola Roncagliolo-Barrera; Araceli Espinoza Vazquez; G.A. Lara Rodríguez; F.J. Rodríguez Gómez; Ignacio Alejandro Figueroa
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.elecom.2026.108253
+     🆔 OpenAlex: https://openalex.org/W7206211058
+     📝 Resumen: The effect of vitrification on the electrochemical behavior of NiTi alloy in simulated physiological media was investigated. A Ni 50 Ti 30 Nb 20 (at.%) metallic glass (MG) was fabricated by melt spinn...
+
+📖 Theoretical Chemistry Accounts (1 artículo(s))
+------------------------------------------------------------
+
+  1. Theoretical elucidation of the reaction mechanisms of 5-fluorouracil-induced oxidative damage to biomolecules
+     📅 Fecha: 2026-09-12
+     👥 Autores: Eleni A. Cruz-Gonzalez; Adriana Pérez‐González; Mirzam Carreón-González; Alberto Rojas-Hernándéz; Dafne Sarahia Guzmán‐Hernández
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s00214-026-03332-7
+     🆔 OpenAlex: https://openalex.org/W7212399029
+     📝 Resumen: 5-Fluorouracil (5-FU) is an antineoplastic drug used in the treatment of cancer and dermatological conditions; however, it has been reported to have adverse effects. This research elucidates the adver...
+
+📖 Surfaces and Interfaces (1 artículo(s))
+------------------------------------------------------------
+
+  1. Selectivity and regeneration performance of natural and formaldehyde-crosslinked Fucus vesiculosus for the single and competitive adsorption of Cr3+, Cd2+, Co2+, and Ni2+
+     📅 Fecha: 2026-09-18
+     👥 Autores: D. M. Polanco-Gamboa; Mohamed Abatal; Eder Claudio Lima; Arlette A. Santiago; Ismeli Alfonso; C.A. Aguilar; J. G. Cerón; F. Anguebes-Franseschi; W.E. Sosa-González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.surfin.2026.110651
+     🆔 OpenAlex: https://openalex.org/W7213579763
+     📝 Resumen: The persistent release of toxic transition metals associated with industrial activities and landfill leachates represents a major concern for water quality, highlighting the need for cost-effective an...
+
+📖 Journal of Molecular Structure (2 artículo(s))
+------------------------------------------------------------
+
+  1. Chiral Copper(II) Schiff Base Complexes Derived from Alanine: Structural Insights and Catalytic Performance in Cyclopropanation and C–S Coupling Reactions
+     📅 Fecha: 2026-09-21
+     👥 Autores: Karla-Alejandra López-Gastélum; Iván F. Chávez-Urías; Juventino J. García; Marcos Flores-Álamo; David Morales‐Morales; Jordi R. Galindo; Francisco Jonathan Pérez Delgado; Daniel Chávez; Rocío Sugich-Miranda; Enrique F. Velázquez-Contreras; Fernando Rocha-Alonzo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.147676
+     🆔 OpenAlex: https://openalex.org/W7213890188
+
+  2. Synthesis and redox characterization of substituted triazenes: A combined cyclic voltammetry and DFT study
+     📅 Fecha: 2026-09-25
+     👥 Autores: Armando Pineda‐Contreras; David Fernando Venegas-Villalvazo; José Manuel Flores-Álvarez; Héctor García-Ortega; Juan Saulo González-González; Kayim Pineda‐Urbina
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.147691
+     🆔 OpenAlex: https://openalex.org/W7214371371
+
+📖 bioRxiv (Cold Spring Harbor Laboratory) (1 artículo(s))
+------------------------------------------------------------
+
+  1. Genome mining of coastal cenote sediment-associated Streptomyces sp. NCA360 strain uncovers novel biosynthetic gene clusters and their regulatory architecture
+     📅 Fecha: 2026-09-10
+     👥 Autores: Perla A. Contreras-de la Rosa; Jorge Humberto Ramírez-Prado; Elsa Góngora‐Castillo; Alejandra Prieto‐Davó
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.64898/2026.09.08.750260
+     🆔 OpenAlex: https://openalex.org/W7212224061
+     📝 Resumen: The rise of antibiotic resistance has intensified the search for novel antimicrobial compounds, and bioprospecting of natural products from underexplored environments remains an effective strategy. Th...
+
+📖 Biofuels (1 artículo(s))
+------------------------------------------------------------
+
+  1. Bioflocculation of microalgal biomass and bioethanol production using wastewater-derived Cyberlindnera jadinii
+     📅 Fecha: 2026-09-26
+     👥 Autores: Jessica K. Suastes-Rivas; María José Romero-Pineda; Ignacio Monje Ramírez; Antonio Peña Díaz; James González; Isaura Yáñez-Noguez; María Teresa Orta Ledesma
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1080/17597269.2026.2739161
+     🆔 OpenAlex: https://openalex.org/W7214467164
+     📝 Resumen: Bioflocculation is a promising and cost-effective strategy for microalgae harvesting within sustainable biorefinery and circular economy frameworks. However, the liquid fraction generated after biomas...
+
+📖 Intermetallics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Transition in coarsening mechanisms of β′(NiAl) precipitates induced by Ti in Fe–Ni–Al alloys
+     📅 Fecha: 2026-09-12
+     👥 Autores: Eduardo Pérez-Badillo; Hector Javier Dorantes-Rosales; Víctor Manuel López-Hirata; Carlos Ferreira‐Palma; Manuel Alejandro Beltrán Zúñiga; Erick Nava-Navarrete
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.intermet.2026.109557
+     🆔 OpenAlex: https://openalex.org/W7212386486
+
+📖 Biology of Reproduction (1 artículo(s))
+------------------------------------------------------------
+
+  1. The acrosome exocytosis as a diagnostic functional test: a narrative review
+     📅 Fecha: 2026-09-17
+     👥 Autores: Jorge Arturo Torres Juárez; Aida Guadalupe Díaz-Martel; Ana Laura Gutiérrez Silva; Esperanza Mata Martínez; Haydé Azeneth Vergara‐Castañeda; Claudia L. Treviño Santacruz; Ana Alicia Sánchez Tusie
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1093/biolre/ioag196
+     🆔 OpenAlex: https://openalex.org/W7213458696
+     📝 Resumen: Infertility affects millions of couples worldwide, and male factors contribute to approximately 20-50% of infertility cases. Male infertility is typically evaluated with a semen analysis, which is a f...
+
+📖 Journal of Food Measurement & Characterization (1 artículo(s))
+------------------------------------------------------------
+
+  1. Structure-function relationships and matrix organization influencing the techno-functional behavior of two Vicia faba flours
+     📅 Fecha: 2026-09-30
+     👥 Autores: Minerva Rentería‐Ortega; Mayra Díaz‐Ramírez; Abraham Colin‐Molina; Nikte Yoliztli Martínez-Palma; Liliana Wallander-Compeán; Erika Berenice León-Espinosa
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s11694-026-05021-2
+     🆔 OpenAlex: https://openalex.org/W7214907811
+
+📖 Computational Toxicology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Glyphosate as an acetylcholinesterase inhibitor: A multiscale computational study
+     📅 Fecha: 2026-09-01
+     👥 Autores: Juan Emanuel López-Cervantes; Carlos Zepactonal Gómez-Castro; Luis Ángel Zárate-Hernández; Rosa Luz Camacho-Mendoza; Simplicio González Montiel; José Manuel Vásquez‐Pérez; Marco Franco‐Pérez; Julián Cruz‐Borbolla
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.comtox.2026.100446
+     🆔 OpenAlex: https://openalex.org/W7204769112
+
+📖 Coordination Chemistry Reviews (1 artículo(s))
+------------------------------------------------------------
+
+  1. ZnO-based nanostructures at the biological interface: a review of bioreceptor coupling for healthcare diagnostics and therapeutics
+     📅 Fecha: 2026-09-25
+     👥 Autores: Shirlley E. Martínez Tolibia; Rafael A. Salinas; Andrés Galdámez‐Martínez; Erika Armenta-Jaime; Francisco Javier Gómez Montaño; Alfredo C. Benítez Rojas; Citlaly Gutiérrez-Rodelo; Ateet Dutt
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ccr.2026.218578
+     🆔 OpenAlex: https://openalex.org/W7214319423
+     📝 Resumen: Zinc oxide (ZnO) nanostructures are a highly versatile class of solid-state materials with functional utility in bio-interfacial architectures, governed by the coordination chemistry of surface Zn(II)...
+
+📖 Shape Memory and Superelasticity (1 artículo(s))
+------------------------------------------------------------
+
+  1. Effect of Rolling at Cryogenic Temperature on the Shape Memory Cu–26.84Zn–5.37Al Alloy
+     📅 Fecha: 2026-09-09
+     👥 Autores: Yessica L. Avila-Avila; Andrés G. Soriano Carranza; Omar Novelo-Peralta; Ignacio Alejandro Figueroa; Ramiro Bazáez; Antonio Enrique Salas Reyes; Tania E. Soto; G.A. Lara-Rodríguez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s40830-026-00642-4
+     🆔 OpenAlex: https://openalex.org/W7212027091
+     📝 Resumen: The Cu–26.84Zn–5.37Al (Wt%) alloy was investigated to determine the effect of rolling temperature on microstructural evolution, dislocation density, and shape memory properties. Following fabrication ...
+
+📖 Clinical Innovations in Health Research – HJM (1 artículo(s))
+------------------------------------------------------------
+
+  1. Implementation of an integrated laboratory workflow for pulmonary histoplasmosis diagnosis in a Mexican tertiary-care hospital
+     📅 Fecha: 2026-09-10
+     👥 Autores: Misael González Ibarra; Clemente Cruz-Cruz; Emilio Mariano Durán-Manuel; Daniela Moreno-Torres; María de Jesús Sánchez-Guzmán; Claudia Vázquez-Zamora; Hugo A. Brito-Arellano; Aída N. Guevara-Cabrera; Benito Hernández-Castellanos; Julio César Castañeda Ortega; Elizabeth González-Terreros; Marina Pérez-Dávila; Magnolia del Carmen Ramírez-Hernández; Mariana Vincenti-Vargas; Miguel Ángel Loyola-Cruz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.24875/cihr.26000009
+     🆔 OpenAlex: https://openalex.org/W7202267286
+     📝 Resumen: Background: Histoplasmosis is a systemic fungal infection caused by the Histoplasma complex, endemic in regions of the Americas, including southern Mexico. Although it is the most common endemic mycos...
+
+📖 Materials Research Letters (1 artículo(s))
+------------------------------------------------------------
+
+  1. Deformable precipitates locally modify fault-mediated plasticity for strength-ductility synergy
+     📅 Fecha: 2026-09-13
+     👥 Autores: Liliana Romero-Resendiz; Jesus Israel S. Palafox; Wei Xiong; Yan Lu; Chenyang Li; Wei Chen; Ziyang Fan; Matthew C. Spink; Mohsen Danaie; Wu Gong; Stefanus Harjo; Xun‐Li Wang; Yuntian Theodore Zhu; Muhammad Naeem
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1080/21663831.2026.2730519
+     🆔 OpenAlex: https://openalex.org/W7212418542
+     📝 Resumen: Precipitates in structural alloys are conventionally understood as passive obstacles to dislocation motion. Here we show that semi-coherent hexagonal close-packed precipitates in a low-stacking-fault-...
+
+📖 City and Environment Interactions (1 artículo(s))
+------------------------------------------------------------
+
+  1. Relationship between PM10 and PM2.5 particle concentrations and competitiveness in the Mexico City metropolitan area (MCMA): A study based on neural networks
+     📅 Fecha: 2026-09-15
+     👥 Autores: Alejandro Barragán-Ocaña; Erick Cecilio-Ayala; M.Á. Olvera-Treviño; Jorge Méndez-Astudillo; M.P. Longar-Blanco; Paz Silva-Borjas; Bernardo Gerardo Juárez Olascoaga; J. Sánchez-Arellano; Samuel Olmos-Peña; Á. López-Galván; J.A. Cortés-Ruiz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.cacint.2026.100468
+     🆔 OpenAlex: https://openalex.org/W7213323054
+     📝 Resumen: Economic activity in cities is linked to ambient concentrations of particulate matter (PM 10 and PM 2.5 ), which impact the environment and human health. Therefore, promoting urban competitiveness und...
+
+📖 Main Group Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Photocatalytic degradation of Congo Red dye using Na and K doped ZnO nanoparticles obtained via sour orange (
+                    <i>Citrus aurantium</i>
+                    L.) extracts
+     📅 Fecha: 2026-9-17
+     👥 Autores: Jazmín María Gamboa Sosa; Irving Josué González Chan; Durcy Verenice Ruiz Ciau; Miguel Arcadio Rosado Mendoza
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1177/10241221261484709
+     📝 Resumen: This work addresses the environmental issue generated by the discharge of industrial effluents containing the azo dye Congo Red. With the objective of proposing an alternative treatment, zinc oxide na...
+
+📖 Foods (1 artículo(s))
+------------------------------------------------------------
+
+  1. Survival of Salmonella Typhimurium in Vacuum-Sealed Maize Tortillas During Refrigerated and Ambient Storage
+     📅 Fecha: 2026-9-1
+     👥 Autores: Jesús Andrés Torres-Vélez; Anai Zavala-Franco; Beatriz L. Álvarez-Mayorga; Marcela Gaytán-Martínez; Eduardo Morales-Sanchez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/foods15173103
+     📝 Resumen: As dietary habits evolve, cereal-based foods, such as maize tortillas, are increasingly consumed as ready-to-eat products, yet their physicochemical properties may influence microbial stability during...

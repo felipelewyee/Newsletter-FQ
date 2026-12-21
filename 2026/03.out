@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-03
-
-🔍 Buscando en PubMed para 2026-03...
-⏭️  Se omitieron 4 artículos de PubMed cuya fecha canónica no corresponde a 2026-03.
-✅ Encontrados 15 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-03...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
+2026-12-20 23:07:27,856 - INFO - Buscando artículos para 2026-03
+2026-12-20 23:07:27,856 - INFO - [PubMed] Buscando artículos para 2026-03...
+2026-12-20 23:07:29,351 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-03.
+2026-12-20 23:07:29,351 - INFO - [PubMed] Encontrados 15 artículos.
+2026-12-20 23:07:29,351 - INFO - [OpenAlex] Buscando artículos para 2026-03...
+2026-12-20 23:07:30,854 - INFO - [OpenAlex] Encontrados 38 artículos.
+2026-12-20 23:07:30,856 - INFO - [CrossRef] Buscando artículos para 2026-03...
+2026-12-20 23:07:36,266 - INFO - [CrossRef] Encontrados 17 artículos.
+2026-12-20 23:07:36,270 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:07:36,275 - INFO - Eliminados 23 duplicados del mismo mes.
+2026-12-20 23:07:36,275 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
+2026-12-20 23:07:36,277 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-03
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 March
 ================================================================================
 
 
@@ -91,28 +93,6 @@
      🆔 PMID: 41787782
      📝 Resumen: The Global Natural Orbital Functional (GNOF) provides a straightforward approach to capture most electron correlation effects without needing perturbative corrections or limited active spaces selectio...
 
-📖 Hormones and behavior (1 artículo(s))
-------------------------------------------------------------
-
-  1. Hormonal regulation of androgen, estrogen receptor-α, and progesterone receptor expression in the adult male rabbit brain.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Beatriz Molina; Karina Hernández-Ortega; Laura Noemi Hernández-Lúa; Gabriela González-Mariscal; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.yhbeh.2026.105903
-     🆔 PMID: 41747668
-     📝 Resumen: Sex hormones regulate a broad range of brain functions beyond reproduction via specific receptors, whose expression can be modulated by hormones. However, the regulation of sex hormone receptors acros...
-
-📖 Accounts of chemical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Thermodynamic Principles Behind Mechanisms and Reactivities: Hydrogen Atom Abstraction and Related Radical Reactions.
-     📅 Fecha: 2026-Mar-03
-     👥 Autores: Martin Srnec; Daniel Bím; Mauricio Maldonado-Domínguez; Zuzanna Wojdyla; Radek Fučík
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1021/acs.accounts.5c00879
-     🆔 PMID: 41701952
-     📝 Resumen: ConspectusHydrogen atom abstraction (HAA) is one of the most pervasive radical reactions in biology and chemistry. It is central to enzymatic catalysis, respiration, and photosynthesis, and underpins ...
-
 📖 Nanoscale (1 artículo(s))
 ------------------------------------------------------------
 
@@ -123,39 +103,6 @@
      🔗 DOI: https://doi.org/10.1039/d5nr04745e
      🆔 PMID: 41701483
      📝 Resumen: In the pursuit of a sustainable transition toward green synthesis, the biological production of nanomaterials emerges as an attractive alternative for generating nanomaterials with controlled physicoc...
-
-📖 Journal of contaminant hydrology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Multivariate assessment of groundwater contamination levels associated with saline intrusion processes in Mediterranean coastal aquifers.
-     📅 Fecha: 2026-Mar
-     👥 Autores: R Álvarez-Alonso; P A Robledo Ardila; S Deudero; C A Melo-Aguilar; C Alomar; F Micheo; J J Durán; S Pérez; F Árcega Cabrera; S Martínez Pérez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jconhyd.2026.104877
-     🆔 PMID: 41678906
-     📝 Resumen: Groundwater in Mediterranean coastal aquifers supplies a large part of the demand for freshwater but is increasingly threatened by seawater intrusion and anthropogenic pollution. During the springs of...
-
-📖 Biopolymers (1 artículo(s))
-------------------------------------------------------------
-
-  1. Prolonged Release of IL-10 From Enzyme-Mediated Poly-l-(Tyrosine-co-Phenylalanine) Nanocrystals Enhances Stability and Modulates Inflammatory Responses.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Fátima Landa-Tencle; Carmen G Hernández-Valencia; Fernando Guzmán-Lagunes; Carmina Montiel; Yoan Cuellar-Entenza; Carlos Guerrero-Sánchez; Steffi Stumpf; Stephanie Hoeppener; Ulrich S Schubert; Yessica Zamudio-Cuevas; Roberto Sánchez-Sánchez; Miquel Gimeno
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/bip.70083
-     🆔 PMID: 41631664
-     📝 Resumen: Protease-catalyzed synthesis of a peptide composed of l-tyrosine and l-phenylalanine (2.2:1 M ratio) was achieved in a natural deep eutectic solvent (NADES) medium and subsequently employed to encapsu...
-
-📖 Fitoterapia (1 artículo(s))
-------------------------------------------------------------
-
-  1. Metabolomic and cheminformatic study of Sida hyssopifolia: A first record of potential multi-target antidiabetic compounds and chemotaxonomic comparison with Sida glabra and Sida rhombifolia.
-     📅 Fecha: 2026-Mar
-     👥 Autores: Cecilia I Mayo-Montor; Juan F Avellaneda-Tamayo; Abraham Vidal-Limon; Oscar Carmona-Hernández; José Martín Barreda-Castillo; Víctor Manuel Loyola-Vargas; José L Medina-Franco; Juan L Monribot-Villanueva; José A Guerrero-Analco
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.fitote.2026.107100
-     🆔 PMID: 41565124
-     📝 Resumen: The Mexican cloud forest harbors an exceptional diversity of vascular plants, most of which remain unexplored. Sida hyssopifolia C.Presl (Malvaceae) is reported for the first time in this ecosystem an...
 
 📖 Plant biology (Stuttgart, Germany) (1 artículo(s))
 ------------------------------------------------------------
@@ -178,3 +125,329 @@
      🔗 DOI: https://doi.org/10.1093/biolre/ioaf261
      🆔 PMID: 41324426
      📝 Resumen: Maternal obesity (MO) predisposes male offspring to impaired fertility and premature aging of reproductive function. We hypothesized that postnatal high-fat diet (HF) from early childhood to adulthood...
+
+📖 Synthesis (1 artículo(s))
+------------------------------------------------------------
+
+  1. A Straightforward Methodology for Construction of [5,6] and [6,6] Spiroketal Moieties Around the A-ring of 5α- and 5β-Steroids: NMR and X-ray Characterization
+     📅 Fecha: 2026-03-24
+     👥 Autores: Naidelyn M. Orozco-Monzalvo; William H. García‐Santos; Mauricio Maldonado‐Domínguez; Marcos Flores-Álamo; Martín A. Iglesias‐Arteaga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1055/a-2842-0530
+     🆔 OpenAlex: https://openalex.org/W7140228889
+     📝 Resumen: The construction of 1,6-dioxaspiro[4.5] decane and 1,7-dioxaspiro[5.5]undecane moieties around the A ring of 5α- and 5β-steroids is described. The addition of lithium acetylides derived from 3-benzylo...
+
+📖 Biocatalysis and Biotransformation (1 artículo(s))
+------------------------------------------------------------
+
+  1. Choline chloride–glycerol–buffer eutectic mixtures as sustainable solvents for enhanced protease-catalysed peptide synthesis
+     📅 Fecha: 2026-03-17
+     👥 Autores: Ricardo López-Cabrera; Juvencio López-Jiménez; Andrea Salinas-Martínez; Monica Olvera; Manuel Gutiérrez‐Aguilar; Mariana Ramírez-Gilly; Alberto Tecante; Miquel Gimeno
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1080/10242422.2026.2645241
+     🆔 OpenAlex: https://openalex.org/W7138381569
+     📝 Resumen: Protease-catalysed peptide synthesis provides a sustainable alternative for peptide production, yet its application is frequently limited by low yields in aqueous media. Here, choline chloride–glycero...
+
+📖 Electroanalysis (1 artículo(s))
+------------------------------------------------------------
+
+  1. Lectin‐Modified Screen‐Printed Carbon Electrodes (SPE) for the Electrochemical Detection of Transferrin
+     📅 Fecha: 2026-03-30
+     👥 Autores: A. Hernández Martínez; V. Gómez García; Julio César Aguilar
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/elan.70131
+     🆔 OpenAlex: https://openalex.org/W7143481120
+     📝 Resumen: Transferrin (Tf) is a key protein in iron metabolism and an important biomarker for various health conditions. However, conventional immunoassay methods for Tf detection are often complex and costly. ...
+
+📖 Journal of Chemical Education (1 artículo(s))
+------------------------------------------------------------
+
+  1. Advanced Chemibold: A Ludic Approach to Identify Functional Groups in Organic Chemistry
+     📅 Fecha: 2026-03-07
+     👥 Autores: Gabriel Isidro; Adriana Islas; Andrea Santiago; J.M. Mendez-Stivalet; Benjamín Ruiz-Loyola; Héctor García-Ortega; Antonio Reina; Miguel Reina
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01195
+     🆔 OpenAlex: https://openalex.org/W7134977867
+     📝 Resumen: Understanding functional groups is essential for mastering organic chemistry, particularly at advanced levels, where students must recognize less common chemical moieties. While organic chemistry text...
+
+📖 Planta Medica (1 artículo(s))
+------------------------------------------------------------
+
+  1. Chemistry and antinociceptive activity of the traditional preparation and compounds from Ageratina grandifolia (Regel) King & H. Rob. (Asteraceae)
+     📅 Fecha: 2026-03-01
+     👥 Autores: Rachel Mata; J A Gutiérrez; Isabel Rivero; J.L. Villasenor; Gabriela García-Marín; AL Martínez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1055/s-0045-1814884
+     🆔 OpenAlex: https://openalex.org/W7133830265
+     📝 Resumen: The traditional preparation and major compounds [3,5-diprenyl-4-hydroxyacetophenone ( 1 ), O -methylencecalinol ( 2 ), encecalin ( 3 ), and encecalinol ( 4 )] of Ageratina grandifolia [ 1 ], tested at...
+
+📖 Structural Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Local spin of atoms in molecules: relation to electron localization and delocalization
+     📅 Fecha: 2026-03-18
+     👥 Autores: Ángel Martín Pendás; Evelio Francisco; Aldo J. Mortera-Carbonell; Jesús Jara‐Cortés; Jesús Hernández‐Trujillo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s11224-026-02732-6
+     🆔 OpenAlex: https://openalex.org/W7138965697
+     📝 Resumen: Following the approach of Clark and Davidson, we partition the total squared spin of a molecule, $$\langle \hat{\varvec{S}}^{\varvec{2}}\rangle $$ , into atomic, $$\langle \hat{\varvec{S}}_{\varvec{A}...
+
+📖 Journal of Food Measurement & Characterization (2 artículo(s))
+------------------------------------------------------------
+
+  1. Development and validation of a UV–Vis spectrophotometric method for the quantification of affinin in ethanolic extracts of Heliopsis longipes and commercial herbal products
+     📅 Fecha: 2026-03-26
+     👥 Autores: Carlos Daniel Martínez-Hernández; César Ibarra‐Alvarado; Francisco Javier Luna-Vázquez; Gabriela Victoria Ruiz Castillo; Luis Alfonso Jiménez‐Ortega; Alejandra Rojas‐Molina; Dailenys Marrero-Morfa; Josue David Mota-Morales
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s11694-026-04182-4
+     🆔 OpenAlex: https://openalex.org/W7140618396
+     📝 Resumen: Affinin, the main bioactive compound of Heliopsis longipes root, is an alkamide known for its multiple pharmacological effects, including anti-inflammatory, antihypertensive, and analgesic. Accurate q...
+
+  2. Recent developments of multiple functionalization of starches: A review of physical, chemical, and enzymatic modifications and their industrial applications
+     📅 Fecha: 2026-03-21
+     👥 Autores: Lucila Concepción Núñez-Bretón; Bárbara Leslie Cooper-Bribiesca; Luis Medina Torres; Walfred Rosas‐Flores; Francisco Erik González-Jiménez; Alfredo Cruz-Orea; Octavio Manero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s11694-026-04300-2
+     🆔 OpenAlex: https://openalex.org/W7139976596
+     📝 Resumen: This review evaluates recent advances in dual and multiple starch modification strategies, with an emphasis on how process design influences the resulting structural and functional performance. Rather...
+
+📖 Biophysica (1 artículo(s))
+------------------------------------------------------------
+
+  1. Structure Activity Relationships of Multitarget Coumarins on Inhibitory Aggregation of Platelets: An Integrated In Vitro and In Silico Study
+     📅 Fecha: 2026-03-31
+     👥 Autores: Ixchel Ramírez-Camacho; Fernando León Cedeño; José Germán Vázquez Vázquez Cuevas; Eva Florencia Lejarazo Gómez; Ulises Martínez‐Ortega; Mirthala Flores-García; Ana María Mejía-Domínguez; Aurora de la Peña-Díaz; Fausto Alejandro Jiménez-Orozco
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/biophysica6020026
+     🆔 OpenAlex: https://openalex.org/W7147666140
+     📝 Resumen: Novel pharmacological approaches advocate developing multitarget drugs, that is, molecules capable of simultaneously acting on two or more pharmacological targets to produce synergistic effects from a...
+
+📖 International Journal of Exact Sciences (1 artículo(s))
+------------------------------------------------------------
+
+  1. 29th Ibero-American Chemistry Olympiad, Mexico, 2025. Organic Chemistry Experiment
+     📅 Fecha: 2026-03-16
+     👥 Autores: Manuel Gudiño Negrete; Eva Florencia Lejarazo Gómez; Patricia Elizalde Galván; Juan C. Chacon; Fernando León Cedeño
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22533/at.ed.1153312611032
+     🆔 OpenAlex: https://openalex.org/W7147737956
+     📝 Resumen: Within the framework of the Science Olympiads Program, organized by the Mexican Academy of Sciences, the Faculty of Chemistry, National Autonomous University of Mexico (UNAM), and the Faculty of Chemi...
+
+📖 Food Frontiers (1 artículo(s))
+------------------------------------------------------------
+
+  1. Curcumin Nanoformulations for Dermatological Applications: From Nutraceuticals to Nanocarriers
+     📅 Fecha: 2026-03-30
+     👥 Autores: Stephany Celeste Gutiérrez-Ruíz; Alejandra Romero‐Montero; Héctor Hernández‐Parra; Sheila I. Peña‐Corona; Héctor Adrián García‐Gasca; Katya Carbone; F. Gervasi; Mangalpady Shivaprasad Shetty; Rajesh Kaverikana; Mariia Shanaida; Volodymyr Shanaida; Daniela Cornelia Călina; Javad Sharifi‐Rad; Gerardo Leyva‐Gómez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/fft2.70265
+     🆔 OpenAlex: https://openalex.org/W7144182436
+     📝 Resumen: Curcumin is a natural polyphenol derived from Curcuma longa with well‐documented anti‐inflammatory, antioxidant, antimicrobial, and wound‐healing properties. However, its clinical application in derma...
+
+📖 Theoretical and Computational Fluid Dynamics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Rheological fingerprints for a Bautista-Manero-Puig model-variant with Elasto-Visco-Plastic features under a true yield-stress approach
+     📅 Fecha: 2026-03-21
+     👥 Autores: Michelle Figueroa-Landeta; Miguel A. Moyers-Gonzalez; Octavio Manero; Jose Esteban López-Aguilar
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s00162-026-00781-5
+     🆔 OpenAlex: https://openalex.org/W7139975915
+     📝 Resumen: In this work, a new model-variant in the Bautista-Manero-Puig (BMP) model is proposed, with the peculiarity of providing true yield-stress features under vanishing deformation rates. This proposed mod...
+
+📖 Energies (2 artículo(s))
+------------------------------------------------------------
+
+  1. Bridging Interfaces and Morphology: A Mesoscale Dynamics Framework for Predicting Percolation in Organic Solar Cells
+     📅 Fecha: 2026-03-25
+     👥 Autores: Estela Mayoral-Villa; Alfonso García Márquez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/en19071624
+     🆔 OpenAlex: https://openalex.org/W7140791301
+     📝 Resumen: The dynamic self-assembly and phase separation of donor–acceptor blends are processes that dictate the nanoscale morphology in organic solar cells. Here, we employ a fluidics-inspired framework, integ...
+
+  2. Experimental Evaluation of an Energy Generation and Storage System Based on a Concentration Redox Flow Battery Coupled to Solar Power
+     📅 Fecha: 2026-03-20
+     👥 Autores: Elier Sandoval-Sánchez; Ziomara De la Cruz-Barragán; David García-Bassoco; Paola Roncagliolo-Barrera; David Morillón; Edgar Mendoza
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/en19061532
+     🆔 OpenAlex: https://openalex.org/W7139020131
+     📝 Resumen: The increasing integration of renewable energy sources, such as solar photovoltaics, requires low-cost, scalable energy storage solutions suitable for decentralized systems. This work experimentally e...
+
+📖 MRS Advances (1 artículo(s))
+------------------------------------------------------------
+
+  1. Tuning the mesostructure of P3HT-based block copolymers for bulk heterojunction solar cells via mesoscopic modeling
+     📅 Fecha: 2026-03-25
+     👥 Autores: Estela Mayoral-Villa; Alfonso García Márquez; Jaime Klapp
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1557/s43580-026-01624-5
+     🆔 OpenAlex: https://openalex.org/W7140299376
+
+📖 Fluids (1 artículo(s))
+------------------------------------------------------------
+
+  1. Rational Design of High-Performance Viscosifying Polymers in Confined Systems via a Machine-Learning-Accelerated Multiscale Framework for Enhanced Hydrocarbon Recovery
+     📅 Fecha: 2026-03-26
+     👥 Autores: Arturo Alvarez-Cruz; Estela Mayoral-Villa; Alfonso García Márquez; Jaime Klapp
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/fluids11040086
+     🆔 OpenAlex: https://openalex.org/W7141045928
+     📝 Resumen: Rational design of high-performance viscosifying polymers is critical for enhancing supercritical CO2 flooding efficiency in enhanced oil recovery (EOR). Traditional experimental and simulation approa...
+
+📖 Inorganica Chimica Acta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Preliminary catalytic evaluation of zinc(II) and palladium(II) complexes obtained from fluorinated derivatives of 4-(1-benzyl-1H-benzo[d]imidazol-2-yl)thiazole
+     📅 Fecha: 2026-03-27
+     👥 Autores: Monserrath I. Rodríguez-Mora; Raúl Colorado‐Peralta; Viviana Reyes‐Márquez; José Vicente-Martínez; Marco Antonio García-Eleno; Erick Cuevas‐Yáñez; Simón Hernández‐Ortega; David Morales‐Morales
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ica.2026.123183
+     🆔 OpenAlex: https://openalex.org/W7141424031
+     📝 Resumen: Carbon‑carbon bond-forming reactions are very important in contemporary organic chemistry, and two of the most widely used protocols are the Knoevenagel–Michael and Suzuki–Miyaura protocols. Therefore...
+
+📖 Colloid & Polymer Science (1 artículo(s))
+------------------------------------------------------------
+
+  1. Wetting properties of bio-colloidal suspension droplets of lipid, protein, and copolymers
+     📅 Fecha: 2026-03-07
+     👥 Autores: Ruth Hernandez-Perez; Carolina Ventura‐Hunter; Alma Jessica Díaz-Salazar; Carlos Guerrero‐Sánchez; Ulrich S. Schubert; Enrique Saldívar‐Guerra; Rosendo Pérez-Isidoro
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s00396-026-05585-x
+     🆔 OpenAlex: https://openalex.org/W7134109111
+
+📖 ACS Food Science & Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Valorization of requesón Cheese Whey through Synthesis of Galactooligosaccharides with Fungal and Recombinant β-Galactosidases
+     📅 Fecha: 2026-03-10
+     👥 Autores: M. Granados-Martínez; Francisco Guzmán‐Rodríguez; Alma Elizabeth Cruz-Guerrero; Sergio Alatorre‐Santamaría
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acsfoodscitech.5c01120
+     🆔 OpenAlex: https://openalex.org/W7134916553
+     📝 Resumen: Requesón is a traditional Mexican whey cheese produced by protein precipitation from the whey remaining after cheese manufacturing. This process generates a byproduct called requesón whey (RW), which ...
+
+📖 International Journal of Biological Macromolecules (1 artículo(s))
+------------------------------------------------------------
+
+  1. Characterization and application of two novel environmental DyP-type peroxidases as sustainable biocatalysts for textile dye treatment
+     📅 Fecha: 2026-03-15
+     👥 Autores: Jesus Alberto Segovia-Cruz; Andrés Zárate‐Romero; Martha Mariana Herrera-Hernández; Herminia Loza‐Tavera; Martín Vargas‐Suárez; Marcela Ayala; Alma Delia Paz-González; Gildardo Rivera; Nallely Magaña-Montiel; Denhí Schnabel; Ayixón Sánchez‐Reyes
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.151457
+     🆔 OpenAlex: https://openalex.org/W7136066742
+     📝 Resumen: The environmental impact of synthetic textile dyes highlights the urgent need for sustainable wastewater treatment solutions. Here, we report the cloning, heterologous expression, purification, and ch...
+
+📖 EGU General Assembly Conference Abstracts (2 artículo(s))
+------------------------------------------------------------
+
+  1. Quasi - Continuous growth of speleothems on the Yucatan Peninsula and possible drought modulated hiatuses
+     📅 Fecha: 2026-03-14
+     👥 Autores: Norbert Frank; Sophie Warken; Nils Schorndorf; Aaron S. Mielke; Fernanda Lases-Hernández; Jerónimo Avilés Olguín
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5194/egusphere-egu26-17289
+     🆔 OpenAlex: https://openalex.org/W7135226832
+     📝 Resumen: The timing of drought occurrence on the Yucatán Peninsula has been a central focus of research linking Maya cultural evolution to regional hydroclimatic variability over the past several millennia. Cl...
+
+  2. Exploring sub-annual to decadal hydroclimate variability and tropical cyclone activity on the northeastern Yucatán peninsula
+     📅 Fecha: 2026-03-14
+     👥 Autores: Sophie Warken; Antonia Wantzen; Aaron S. Mielke; Nils Schorndorf; Fernanda Lases-Hernández; Jerónimo Avilés Olguín; Norbert Frank
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5194/egusphere-egu26-10573
+     🆔 OpenAlex: https://openalex.org/W7135182489
+     📝 Resumen: Disentangling dominant patterns and underlying drivers of hydroclimate variability and tropical cyclone activity in the tropical Americas remains a challenge of paleoclimatology. To explore the potent...
+
+📖 Current Developments in Nutrition (1 artículo(s))
+------------------------------------------------------------
+
+  1. Pilot Trial of Vachellia farnesiana Pod Polyphenol Extract: Feasibility, Acute Postprandial Glycemic Response, and Incretin Hormone Modulation in Healthy Adults
+     📅 Fecha: 2026-03-13
+     👥 Autores: Yonatan Y. Cariño-Cervantes; Martha Guevara‐Cruz; Omar Noel Medina‐Campos; José Pedraza‐Chaverrí; Lilia Castillo‐Martínez; Victoria Ramírez; Sara Montaño Benavides; Alexandro J. Martagón; Paloma Almeda‐Valdés; Luis A. Cisneros-Zevallos; Carlos A Aguilar-Salinas; Claudia Delgadillo-Puga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.cdnut.2026.107670
+     🆔 OpenAlex: https://openalex.org/W7135100488
+     📝 Resumen: Background: Medicinal plants contain bioactive compounds with potential benefits for metabolic regulation, including glucose homeostasis. Vachellia farnesiana (VF) pods are rich in polyphenols, includ...
+
+📖 Minerals Engineering (1 artículo(s))
+------------------------------------------------------------
+
+  1. Microencapsulation of Pseudomonas fluorescens for cyanide biodegradation in mineral waste
+     📅 Fecha: 2026-03-05
+     👥 Autores: Diola Marina Núñez Ramírez; Kassandra América Vásquez Quiñones; Luis Medina Torres; Miguel A. Escobedo-Bretado; Francisco Javier Ríos-Fránquez; A. López-Martínez; María Angélica Martell-Nevárez; Octavio Manero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.mineng.2026.110202
+     🆔 OpenAlex: https://openalex.org/W7133647564
+     📝 Resumen: Cyanide residues represent a critical environmental concern, particularly in mining and metallurgical industries. This study introduces a novel approach for cyanide bioremediation through the microenc...
+
+📖 Crystal Growth & Design (1 artículo(s))
+------------------------------------------------------------
+
+  1. Study of Calcite Crystallite Size as a Marker of Age in Stucco from the Archeological Site “El Cerrito,” Querétaro
+     📅 Fecha: 2026-03-12
+     👥 Autores: Leon R. Bernal-Alvarez; Porfirio E. Martinez-Muñoz; Omar M. Gómez-Vázquez; Brandon A. Correa‐Piña; Mario E. Rodriguez‐Juarez; Luis F. Zubieta‐Otero; Nancy L. Morales-Villamizar; Maria M. Garcia-Espino; Mario Enrique Rodríguez-García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.cgd.5c01196
+     🆔 OpenAlex: https://openalex.org/W7135077161
+     📝 Resumen: This study examines calcite crystallite size variation as a potential chronological marker in ancient stucco from the “El Cerrito” archeological site in Querétaro, México. The pyramid, built in three ...
+
+📖 Catalysts (1 artículo(s))
+------------------------------------------------------------
+
+  1. Molecular Catalysis of CO2 Reduction by [Zn(TPA)(H2O)]SO4: Electrochemical and Mechanistic Characterization
+     📅 Fecha: 2026-03-02
+     👥 Autores: Marisela Cruz-Ramírez; Luis Gabriel Talavera-Contreras; Omar Monsalvo Zúñiga; Fernando Cortés‐Guzmán; Ángel Mendoza; Lillian G. Ramírez‐Palma; Juan Pablo F. Rebolledo‐Chávez; Gilberto Rocha Ortiz; Luís Ortiz-Frade
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/catal16030229
+     🆔 OpenAlex: https://openalex.org/W7133320627
+     📝 Resumen: In this work, the coordination compound sulfate of aqua{tris(2-pyridylmethyl) amine}zinc(II) ([Zn(TPA)(H2O)]SO4) is investigated as a catalyst for the molecular reduction of CO2. The complex was synth...
+
+📖 Tissue and Cell (1 artículo(s))
+------------------------------------------------------------
+
+  1. Obesity impacts the histological features and modifies the apelin levels in different skeletal muscles of aging female wistar rat
+     📅 Fecha: 2026-03-11
+     👥 Autores: Mirna Guadalupe Martínez-Damas; Luis A. Reyes‐Castro; Francisca Fernández‐Valverde; Ramón Mauricio Coral‐Vázquez; Luis Javier Cano-Martínez; Sara H Vélez-Caballero; Vidblain Prieto-Ibañez; Diego García-Mata; Elena Zambrano; Patricia Canto
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.tice.2026.103455
+     🆔 OpenAlex: https://openalex.org/W7135091098
+     📝 Resumen: The aim was to evaluate the apelinergic system (Apln/Aplnr) levels, and the TEAD1-YAP intracellular signalling via, as well as the histological parameters of three muscles (soleus [Sol], gastrocnemius...
+
+📖 European Journal of Clinical Microbiology & Infectious Diseases (1 artículo(s))
+------------------------------------------------------------
+
+  1. Species-specific antifungal resistance trends in yeast bloodstream isolates causing candidemia before, during, and after the COVID-19 pandemic: insights from the INVIFAR Mexican multicenter network
+     📅 Fecha: 2026-03-04
+     👥 Autores: Rogelio de J. Treviño‐Rangel; Hiram Villanueva‐Lozano; María Fernanda González-Lara; Paula Alejandra Castaño-Jiménez; Reyna Edith Corte-Rojas; María Angelina Quevedo-Ramos; Laura Karina Avilés-Benítez; Eduardo López-Gutiérrez; José Manuel Feliciano-Guzmán; Martha Dorado-del Río; Zaira Lucero Clemente-Callejas; Aarón Molina-Jaimes; Isabel Cristina Márquez-Avalos; Mariana Gil-Veloz; Fabián Rojas‐Larios; Christian Daniel Mireles-Dávalos; Domingo Sánchez-Francia; Elena Victoria Choy-Chang; Cecilia Padilla-Ibarra; Maribel López-García; Juan Luis Jaime-Sánchez; Cecilia Teresita Morales-de-la-Peña; Katia C. García-Estrada; Joaquín Rincón-Zuno; Laura Isabel López-Moreno; Filiberto Alejandro Martínez-Lazo; Iván Ramón Pérez-Méndez; Carlos A. Couoh May; Armando Mandujano-Ortíz; Jesús E. Solís-Hernández; Daniel Aguilar-Zapata; Enrique Bolado-Martínez; Luis Esaú López-Jácome; Elvira Garza‐González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s10096-026-05452-1
+     🆔 OpenAlex: https://openalex.org/W7133299329
+     📝 Resumen: Yeast pathogens represent a major cause of bloodstream infections, with a rising prevalence of non-albicans Candida species displaying variable antifungal resistance patterns that complicate clinical ...
+
+📖 Carbohydrate Polymer Technologies and Applications (1 artículo(s))
+------------------------------------------------------------
+
+  1. Naturally-derived cellulose-chitosan soft-hydrogel for sustained local docetaxel micelles delivery: from in silico modeling to preclinical validation in ovarian and glioblastoma models
+     📅 Fecha: 2026-03-11
+     👥 Autores: Magalí Sureda; Giacomoluciano Vitelli; Sofia Campos-Moreno; Ogechi Dike Manica Malachy; Júlia German-Cortés; Sergio José Peresson; Guillermo Goode‐Romero; Fabián Ávila‐Salas; Narine Fischer-Albiol; Vincenzo Montanarella; Marc Moltó‐Abad; Àngels Alcina-Milà; Sandra Mancilla; Belen Garcia Prats; Zamira V. Díaz‐Riascos; Antonella Accardo; Roser Ferrer; Simó Schwartz; Esteban F. Durán‐Lara; Joana Marques Marto; Rodrigo Aguayo‐Ortiz; Fernanda Andrade; Diana Fernandes de Sousa Rafael
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.carpta.2026.101120
+     🆔 OpenAlex: https://openalex.org/W7135068937
+     📝 Resumen: Natural biopolymer-based hydrogels represent a promising strategy for localized drug delivery in cancer therapy, helping to overcome the systemic toxicity, limited specificity, and drug resistance ass...
+
+📖 Sin revista (2 artículo(s))
+------------------------------------------------------------
+
+  1. Chemical Space Exploration of a Database of Covalent Binders in the PDB
+     📅 Fecha: 2026-3-16
+     👥 Autores: M Andrés Velasco-Saavedra; Efrén Mar-Antonio; Luis Fernando Colorado-Pablo; Miguel Á Santos-Contreras; Carlos D Flores-León; Mario Carreón-Escalante; Samuel Sánchez-Maza; Armando Ambrosio-Huerta; Guillermo Goode-Romero; José L Medina-Franco; Rodrigo Aguayo-Ortiz
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.26434/chemrxiv.15000969/v1
+
+  2. Azelaic Acid as a Novel Antivirulence Agent Against
+                  <i>Pseudomonas aeruginosa</i>
+                  : In silico, In vitro and In vivo Efficacy and Biocompatibility
+     📅 Fecha: 2026-3-19
+     👥 Autores: Maciel Espinosa Arriaga; Ana Paula Palacios Rodriguez; Rodolfo García Contreras; Geovany Esther Hu Oxte; Maricruz Sánchez Magaña; Gabriel Martínez González; Alejandra Ramírez Villalva; Jorge Almeida
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.64898/2026.03.18.712801
+     📝 Resumen: Abstract Pseudomonas aeruginosa is an opportunistic pathogen whose virulence is largely regulated by quorum sensing (QS), making this system an attractive target for anti-virulence therapies. Azelaic ...

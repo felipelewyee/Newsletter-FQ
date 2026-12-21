@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-10
-
-🔍 Buscando en PubMed para 2026-10...
-⏭️  Se omitieron 5 artículos de PubMed cuya fecha canónica no corresponde a 2026-10.
-✅ Encontrados 16 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-10...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
+2026-12-20 23:08:33,058 - INFO - Buscando artículos para 2026-10
+2026-12-20 23:08:33,059 - INFO - [PubMed] Buscando artículos para 2026-10...
+2026-12-20 23:08:34,767 - INFO - [PubMed] Omitidos 5 artículos fuera de 2026-10.
+2026-12-20 23:08:34,767 - INFO - [PubMed] Encontrados 16 artículos.
+2026-12-20 23:08:34,768 - INFO - [OpenAlex] Buscando artículos para 2026-10...
+2026-12-20 23:08:36,390 - INFO - [OpenAlex] Encontrados 38 artículos.
+2026-12-20 23:08:36,394 - INFO - [CrossRef] Buscando artículos para 2026-10...
+2026-12-20 23:08:42,093 - INFO - [CrossRef] Encontrados 22 artículos.
+2026-12-20 23:08:42,098 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:08:42,107 - INFO - Eliminados 24 duplicados del mismo mes.
+2026-12-20 23:08:42,107 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
+2026-12-20 23:08:42,108 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-10
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 October
 ================================================================================
 
 
@@ -56,6 +58,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/nu18203321
      🆔 PMID: 42942894
+     📝 Resumen: Background/Objectives: Estrogen deficiency is associated with impaired bone mineralization and deterioration of bone quality. Protein-polysaccharide nanostructures have attracted interest as food-grad...
 
 📖 International journal of molecular sciences (2 artículo(s))
 ------------------------------------------------------------
@@ -107,29 +110,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/nano16191243
      🆔 PMID: 42873027
-     📝 Resumen: Silica nanostructures are attractive platforms for hybrid nanomaterials because of their chemical stability and versatile surface functionalization. Here, spherical SiO...
-
-📖 Journal of applied crystallography (1 artículo(s))
-------------------------------------------------------------
-
-  1. Application of electrostatic and multi-layer embedding in Hirshfeld atom refinements: a cost-effective approach for approximating bulk effects in crystalline environments.
-     📅 Fecha: 2026-Oct-01
-     👥 Autores: Bruno Landeros-Rivera; Florian Kleemiss
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1107/S160057672600717X
-     🆔 PMID: 42835909
-     📝 Resumen: One of the main advantages of Hirshfeld atom refinement (HAR), besides improved refinement statistics and reduced uncertainties of all derived parameters, is the possibility of refining anisotropic hy...
-
-📖 Bioscience reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. Kinetic, computational, and phylogenetic characterisation of PA2125 from Pseudomonas aeruginosa PAO1: a hydroxybenzaldehyde dehydrogenase of the newly defined ALDH33 family.
-     📅 Fecha: 2026-Oct-21
-     👥 Autores: Gustavo A Valero-Pibaral; Alexey Llopiz; Carlos A Rueda-Sanabria; Héctor Riveros-Rosas; Arline Fernández-Silva; Carlos Mújica-Jiménez; Rosario A Muñoz-Clares
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1042/BSR20260546
-     🆔 PMID: 42713819
-     📝 Resumen: PA2125 from Pseudomonas aeruginosa PAO1 is annotated as an aldehyde dehydrogenase (ALDH), but its substrate specificity, catalytic properties, and phylogenetic family assignment had not been establish...
+     📝 Resumen: Silica nanostructures are attractive platforms for hybrid nanomaterials because of their chemical stability and versatile surface functionalization. Here, spherical SiO2 nanoparticles were synthesized...
 
 📖 Expert opinion on drug discovery (1 artículo(s))
 ------------------------------------------------------------
@@ -142,46 +123,389 @@
      🆔 PMID: 42670235
      📝 Resumen: Epigenetic drug discovery remains a promising drug discovery strategy that has long been driven by advances in computational approaches. The subfield of epi-informatics, established more than a decade...
 
-📖 Journal of plant physiology (1 artículo(s))
+📖 Structural Chemistry (1 artículo(s))
 ------------------------------------------------------------
 
-  1. The cell cycle machinery regulates glucose-6-phosphate dehydrogenase activity in maize.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Aurora Lara-Núñez; Estefany Damaris Guerrero-Molina; Roberto Labastida-Cuevas; Rogelio Rodríguez-Sotres; Jorge Manuel Vázquez-Ramos
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jplph.2026.154843
-     🆔 PMID: 42456620
-     📝 Resumen: Glucose-6-phosphate dehydrogenase (G6PDH), a key regulatory enzyme of the oxidative pentose phosphate pathway, plays a central role during seed germination through the generation of NADPH and metaboli...
+  1. Atomic Ehrenfest forces
+     📅 Fecha: 2026-10-13
+     👥 Autores: Aldo J. Mortera-Carbonell; Samuel García-García; Evelio Francisco; Jesús Hernández‐Trujillo; Ángel Martín Pendás
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s11224-026-02925-z
+     🆔 OpenAlex: https://openalex.org/W7171681865
+     📝 Resumen: The Ehrenfest force acting on the electrons within an atom of a molecule provides a force-based complement to the energy-centered description of chemical bonding. When integrated over the atomic basin...
 
-📖 The Journal of steroid biochemistry and molecular biology (1 artículo(s))
+📖 Educación Química (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Testosterone increases clonogenicity and self-renewal capacity of human glioblastoma cells.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Juan Carlos Quintero; Omar Rafael Alemán; Laura Noemi Hernández-Lúa; Martha Robles-Flores; Néstor Fabián Díaz; Ignacio Camacho-Arroyo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.jsbmb.2026.107057
-     🆔 PMID: 42264401
-     📝 Resumen: Glioblastoma is the most common and aggressive malignant brain tumor in adults, characterized by rapid progression and limited therapeutic response. The presence of glioma stem cells contributes to hi...
+  1. Enseñar química: entre la lista de conceptos y las herramientas para pensar
+     📅 Fecha: 2026-10-09
+     👥 Autores: Aurora Ramos Mejía
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/fq.18708404e.2026.4.97224
+     🆔 OpenAlex: https://openalex.org/W7221313235
 
-📖 Talanta (1 artículo(s))
+📖 Botanical Sciences (1 artículo(s))
 ------------------------------------------------------------
 
-  1. A novel approach for determining organochlorine pesticides in atmospheric samples collected on polyurethane foam based on thermal desorption and resorption processes: design, validation, and application.
-     📅 Fecha: 2026-Oct-01
-     👥 Autores: Alejandro Nuñez-Vilchis; León Manuel García Y Espinosa-de Los Reyes; Omar Amador-Muñoz
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.talanta.2026.129863
-     🆔 PMID: 42019288
-     📝 Resumen: Organochlorine pesticides (OCPs) in the air represent a risk to human health and other organisms. Their determination must involve methodologies that do not generate additional pollutants. This study ...
+  1. Ovule and anther development in Sphaeralcea angustifolia (Cav.) G. Don (Malvaceae)
+     📅 Fecha: 2026-10-01
+     👥 Autores: Patricio Haen Escalona-Rodríguez; Karina Jiménez‐Durán
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.17129/botsci.3902
+     🆔 OpenAlex: https://openalex.org/W7214062124
+     📝 Resumen: Background: Sphaeralcea angustifolia is a species native to temperate and arid regions of the Southern United States, Mexico, and parts of Central America. Although its aerial structures have been stu...
 
-📖 American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics (1 artículo(s))
+📖 Minerals (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Genetic Risk and High Burden of Depression and Suicide in the Maya-Mestizo Population of Yucatán, México.
-     📅 Fecha: 2026-Oct
-     👥 Autores: Marta Menjivar; Erandi Bravo; Margarita Rivera-Balancan; Barbara Itzel Pena Espinoza
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/ajmg.b.70017
-     🆔 PMID: 41968289
-     📝 Resumen: Major depression and suicide are critical public health concerns, particularly in underrepresented populations with unique genetic and sociocultural contexts. The Maya-mestizo population presents the ...
+  1. Geochemical Behavior of Potentially Toxic Elements in Historic Mine Tailings in Taxco, Mexico: A Comprehensive Review of Environmental Transfer and Human Exposure
+     📅 Fecha: 2026-10-20
+     👥 Autores: Laura C. Palacios-Sánchez; Margarita Eugenia Gutiérrez-Ruiz; Francisco Martin Romero; Daniel E. Amaro-Ramírez; Agueda E. Ceniceros‐Gómez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/min16101083
+     🆔 OpenAlex: https://openalex.org/W7223005064
+     📝 Resumen: Taxco, Mexico, has centuries of polymetallic Ag–Zn–Pb mining. This review synthesized published information on potentially toxic element (PTE) geochemistry, environmental distribution, biological expo...
+
+📖 Korea-Australia Rheology Journal (1 artículo(s))
+------------------------------------------------------------
+
+  1. Convective-derivative control of viscous heating in Gordon–Schowalter plane Poiseuille flow: thermal equivalence of the Maxwell limits and constitutive sensitivity
+     📅 Fecha: 2026-10-02
+     👥 Autores: Leonardo Damián Soria Rodriguez; Anthony A. Harrup; Ángel Enrique Chávez Castellanos
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s13367-026-00180-6
+     🆔 OpenAlex: https://openalex.org/W7215953975
+     📝 Resumen: We analyse viscous heating in steady plane Poiseuille flow of a Gordon–Schowalter fluid between isothermal walls and determine how the convective-derivative parameter $$a\in [-1,1]$$ controls the ther...
+
+📖 Food Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Miniaturized UAE–SPE-d-SPE–HPLC–UV method for trace determination of triazine herbicides in corn tortillas
+     📅 Fecha: 2026-10-31
+     👥 Autores: Martha Patricia García de Llasera; Carlos Martínez Rodríguez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.foodchem.2026.151876
+     🆔 OpenAlex: https://openalex.org/W7224869847
+     📝 Resumen: An analytical methodology was developed for simultaneous extraction and determination of triazine herbicides atrazine and simazine in maize tortillas. This method combined ultrasound-assisted extracti...
+
+📖 Journal of Solid State Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Analysis of structural, morphological, and electrical transport properties resulting from Ca-doping in barium zirconate
+     📅 Fecha: 2026-10-06
+     👥 Autores: J. Gabriel Ventura-Beltrán; J. Francisco Gómez-García; Juan Arturo Mendoza-Nieto
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jssc.2026.126377
+     🆔 OpenAlex: https://openalex.org/W7220703823
+     📝 Resumen: Barium zirconate (BaZrO 3 ) is a promising material for high-temperature electrochemical applications such as protonic ceramic fuel cells and steam electrolyzers because of its high proton conductivit...
+
+📖 Research Square (1 artículo(s))
+------------------------------------------------------------
+
+  1. Quantum Chemical Topology and Energetic Analysis of Psychedelic and Non-Psychedelic Ligands in Coordination-Sphere Models of the Human 5-HT2A Receptor
+     📅 Fecha: 2026-10-28
+     👥 Autores: Anaid Flores; Imelda Lizeth Lazcano Carrasco; Mayra Lozano-Espinosa; Luis Antonio Soriano-Agueda; Carlos Zepactonal Gómez-Castro; Marco Franco‐Pérez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.21203/rs.3.rs-11502694/v1
+     🆔 OpenAlex: https://openalex.org/W7224133674
+     📝 Resumen: Psychedelic compounds have shown promising efficacy in the treatment of psychiatric disorders, yet the electronic features of their recognition by the serotonin 2A receptor (5-HT 2A) remain poorly cha...
+
+📖 Theoretical Chemistry Accounts (1 artículo(s))
+------------------------------------------------------------
+
+  1. Spectral signatures of electron correlation: a denominator-based perspective on excitation complexity
+     📅 Fecha: 2026-10-23
+     👥 Autores: Luis Antonio Soriano-Agueda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s00214-026-03339-0
+     🆔 OpenAlex: https://openalex.org/W7223307653
+     📝 Resumen: Understanding and quantifying electronic structure complexity remains a central challenge in quantum chemistry. In this work, we introduce a spectral framework based on the distribution of second-orde...
+
+📖 Current Protocols (1 artículo(s))
+------------------------------------------------------------
+
+  1. Genome‐Wide Analysis of Protein Binding to DNA in Plastids by ptChIP‐seq
+     📅 Fecha: 2026-10-31
+     👥 Autores: V. Miguel Palomar; J. Jair López‐Morales; Sho Fujii; Andrzej T. Wierzbicki
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/cpz1.70490
+     🆔 OpenAlex: https://openalex.org/W7225009171
+     📝 Resumen: Plastids contain their own genomes encoding essential components of the photosynthetic apparatus and gene expression machinery. Transcription in plastids is mediated by two RNA polymerases, nuclear-en...
+
+📖 Catalysts (1 artículo(s))
+------------------------------------------------------------
+
+  1. The Role of Titanium Species in Ti-SBA-15 Materials for the UV–Photocatalytic Degradation of Acetaminophen in Water
+     📅 Fecha: 2026-10-08
+     👥 Autores: Juan Pablo Chávez-León; Mariana Lizeth López-García; Uriel Caudillo‐Flores; Dora Alicia Solís-Casados; Jaime Espino Valencia; Deysi Amado-Piña; Horacio González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/catal16100892
+     🆔 OpenAlex: https://openalex.org/W7221197397
+     📝 Resumen: Water contamination by acetaminophen, a compound difficult to remove via conventional treatments, has become a growing environmental concern due to its excessive consumption in recent years. Among eme...
+
+📖 REVISTA DIGITAL DE CIENCIA FORENSE (1 artículo(s))
+------------------------------------------------------------
+
+  1. Farmacoeconomía de adicciones
+     📅 Fecha: 2026-10-30
+     👥 Autores: Alejandra Quijano-Mateos; Luis Fernando Rosiles Tapia; Luz Alejandra Castillo-Alanís; María Elena Bravo Gómez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/enacif.30617588e.2026.5.2.192
+     🆔 OpenAlex: https://openalex.org/W7225177509
+     📝 Resumen: Este artículo presenta una revisión bibliográfica sobre la farmacoeconomía aplicada al tratamiento de adicciones. La investigación incluyó el análisis de conceptos clave en farmacoeconomía, la adicció...
+
+📖 Ethnobotany and Economic Botany (1 artículo(s))
+------------------------------------------------------------
+
+  1. DNA Barcoding Validation of Medicinal Ipomoea Species from the Morning Glory Family
+     📅 Fecha: 2026-10-14
+     👥 Autores: Reinier Gesto-Borroto; Adriana Hernández‐Rojas; María Crystal Columba‐Palomares; Karina Medina‐Jiménez; Rogelio Pereda‐Miranda; Argelia Lorence
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s12231-026-09704-1
+     🆔 OpenAlex: https://openalex.org/W7221894147
+     📝 Resumen: The growing consumption of herbal products has been accompanied by a concerning increase in the use of adulterants during production, which could affect the quality of traditional herbal medicine. DNA...
+
+📖 Journal of Molecular Structure (1 artículo(s))
+------------------------------------------------------------
+
+  1. Substituent Effects on the Electronic Structure and Redox Properties of Coumarin-3-Carboxamides: Insights from Spectroscopy and DFT
+     📅 Fecha: 2026-10-19
+     👥 Autores: David Vega-Zavala; Geraldyne Castro; Violeta Álvarez-Venicio; María del Pilar Carreón-Castro; Mauricio Maldonado‐Domínguez; Rafael O. Arcos-Ramos
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.147884
+     🆔 OpenAlex: https://openalex.org/W7222954979
+
+📖 Sin revista (1 artículo(s))
+------------------------------------------------------------
+
+  1. Direct meso-Amidation of Biellmann BODIPY
+     📅 Fecha: 2026-10-21
+     👥 Autores: Alexis S. Zamora-Vázquez; Miguel Angel Vazquez; José L. Belmonte‐Vázquez; Eduardo Peña‐Cabrera
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/chemproc2026022038
+     🆔 OpenAlex: https://openalex.org/W7223342503
+     📝 Resumen: This work represents the first-ever meso-direct incorporation of borodipirromethenes to amide-containing molecules throughout Biellmann BODIPY by meso-functionalization. The present study employs the ...
+
+📖 ChemRxiv (1 artículo(s))
+------------------------------------------------------------
+
+  1. Adsorption–Absorption Polymer Purification (AAPP): A Mass Transfer Strategy for Removing Residual Monomer from Synthetic Polymers
+     📅 Fecha: 2026-10-22
+     👥 Autores: Fairuz Z. Tasmeen; E Rodríguez; Jens Ulbrich; Juan Carlos Vázquez; Paulina Coria Estrada; Ulrich S. Schubert; Carlos Guerrero‐Sánchez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.26434/chemrxiv.15010859/v1
+     🆔 OpenAlex: https://openalex.org/W7223169984
+     📝 Resumen: After polymerization, synthetic polymers frequently contain residual monomers, solvents, and other low molar mass compounds that can adversely affect material properties and subsequent applications. T...
+
+📖 Chemistry - A European Journal (1 artículo(s))
+------------------------------------------------------------
+
+  1. Azoimidazolium Salts as a Platform for Persistent Neutral Aminyl Radicals and Mesoionic Carbene Au(I) Complexes as Cell‐Permeable Fluorophores
+     📅 Fecha: 2026-10-14
+     👥 Autores: Diego Dusso; Osvaldo F. López‐Saladino; Ixsoyen F. Vázquez-Sandoval; Arturo Jiménez‐Sánchez; Virginia Gómez‐Vidales; Marcos Flores-Álamo; Susana Porcel
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/chem.71809
+     🆔 OpenAlex: https://openalex.org/W7222252528
+     📝 Resumen: Strategic electronic matching between imidazolium precursors and aryldiazonium salts enables the synthesis of azoimidazolium derivatives via an operationally simple, base-promoted protocol that circum...
+
+📖 International Journal of Pharmaceutics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Monoammonium glycyrrhizinate micellar systems loaded with curcuminoids: composition-dependent self-assembly, release, and ex vivo skin permeation
+     📅 Fecha: 2026-10-12
+     👥 Autores: Ileana Reyes-Hernández; José L. López-Cervantes; Arturo A. García-Figueroa; Héctor Domínguez; Estefany I. Medina‐Reyes; Yolanda Irasema Chirino; María Guadalupe Nava-Arzaluz; Yogeshvar N. Kalia; María Josefa Bernad‐Bernad; Adriana Ganem‐Rondero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ijpharm.2026.127549
+     🆔 OpenAlex: https://openalex.org/W7221541931
+
+📖 European Journal of Organic Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Click Bioconjugation of Aza‐BODIPY Fluorophores to LfcinB Peptides for Improved Biocompatibility
+     📅 Fecha: 2026-10-05
+     👥 Autores: Andrea Verónica Rodríguez-Mayor; Maricela Morales‐Chamorro; Héctor Manuel Pineda‐Castañeda; Zuly Jenny Rivera Monroy; Javier Eduardo García‐Castañeda; Norberto Farfán; Rosa Luisa Santillan
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/ejoc.70857
+     🆔 OpenAlex: https://openalex.org/W7220366382
+     📝 Resumen: Near‐infrared (NIR) organic fluorophores have emerged as promising for biomedical imaging and theragnostics, offering deep‐tissue penetration and reduced background interference. However, poor aqueous...
+
+📖 Discover Plants (1 artículo(s))
+------------------------------------------------------------
+
+  1. Accession-associated metabolomic variation in wild type Arabidopsis thaliana under control and heat shock conditions
+     📅 Fecha: 2026-10-08
+     👥 Autores: José Carlos Páez-Franco; Hilda Sánchez‐Vidal; Imelda Cecilia Zarzoza-Mendoza; Manuel Gutiérrez‐Aguilar
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s44372-026-00931-3
+     🆔 OpenAlex: https://openalex.org/W7220902580
+     📝 Resumen: Arabidopsis thaliana exhibits extensive natural variation, raising questions about the generalization of stress-response studies performed in single accessions. This issue is particularly relevant for...
+
+📖 Zenodo (CERN European Organization for Nuclear Research) (1 artículo(s))
+------------------------------------------------------------
+
+  1. positional-layers: code for 'Common cis-regulatory inputs shape local gene co-expression across human tissues'
+     📅 Fecha: 2026-10-05
+     👥 Autores: Daniel Pérez‐Calixto; Sandra Michelle Torres-Pantoja; Yalith Mejía-Arratia; Mitzi Pérez‐Calixto; Lidia Escutia-Guadarrama; Genaro Vázquez‐Victorio; Alejandra Cervera; Hugo Tovar
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5281/zenodo.23165503
+     🆔 OpenAlex: https://openalex.org/W7220390368
+     📝 Resumen: Reference implementation (Python package poslayers) of the decomposition of positional expression signals into a tissue mean profile, GC-associated variation, copy-number dosage and residual local cov...
+
+📖 Chemical Physics Letters (1 artículo(s))
+------------------------------------------------------------
+
+  1. Removal of metal and metalloid ions from aqueous environments via thermoresponsive polymericdendritic micelles functionalised with dithizone molecules
+     📅 Fecha: 2026-10-17
+     👥 Autores: César Soto‐Figueroa; Miriam Gabriela Flores-Granados; Julio César Robles-Venzor; Tomás Galicia‐García; María del Rosario Rodríguez‐Hidalgo; Luís Vicente
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.cplett.2026.143090
+     🆔 OpenAlex: https://openalex.org/W7222820388
+
+📖 Fermentation (1 artículo(s))
+------------------------------------------------------------
+
+  1. Whey Fermentation with Exopolysaccharide-Producing Lactic Acid Bacteria Modifies the Technological and Sensory Properties and Enhances the In Vitro Bioactivities of Requeson
+     📅 Fecha: 2026-10-04
+     👥 Autores: Ángel González-Amador; Luis-Fernando Patlan-Velázquez; Gabriela Mariana Rodríguez-Serrano; Lorena Gómez‐Ruiz; Francisco Guzmán‐Rodríguez; Sergio Alatorre‐Santamaría; Aurora Pintor‐Jardines; Alma Elizabeth Cruz-Guerrero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/fermentation12100471
+     🆔 OpenAlex: https://openalex.org/W7220359749
+     📝 Resumen: Sweet whey can be valorized through fermentation and subsequent production of Requeson, a fresh whey cheese obtained by heat-induced protein precipitation. This study evaluated the physicochemical (mo...
+
+📖 Applied Radiation and Isotopes (1 artículo(s))
+------------------------------------------------------------
+
+  1. Analysis of the effects of gamma and beta radiation on amaranth polyminerals and seeds using EPR, TL and germination performance
+     📅 Fecha: 2026-10-07
+     👥 Autores: EA Chavez Camacho; J. Roman; José Antonio Pedroza‐García; Miguel Ángel Aguilar‐Méndez; I.B. Lozano
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.apradiso.2026.112981
+     🆔 OpenAlex: https://openalex.org/W7220866672
+
+📖 Results in Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Physicochemical and photoluminescent properties of Eu3+-doped hydroxyapatite nanostructures and preliminary quercetin adsorption study
+     📅 Fecha: 2026-10-09
+     👥 Autores: Carolina Lazaro-Vidal; Nestor Mendez-Lozano; José Rafael Alanís-Gómez; Fabiola Hernández-Rosas; Eric Mauricio Rivera-Muñoz; Rodrigo Velazquez Castillo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.rechem.2026.103956
+     🆔 OpenAlex: https://openalex.org/W7221075126
+     📝 Resumen: Hydroxyapatite (HAp) is widely investigated for biomedical applications due to its biocompatibility, osteoconductivity, and structural similarity to bone. In addition, its lattice allows ionic substit...
+
+📖 Biochimica et Biophysica Acta (BBA) - Reviews on Cancer (1 artículo(s))
+------------------------------------------------------------
+
+  1. Neoantigen evolution in cancer: immunoediting, immune escape, and future vaccine strategies
+     📅 Fecha: 2026-10-31
+     👥 Autores: Fernando Martínez‐Cortés; Jesus Guzman Valle; Jorge Maruri; Braulio A Martínez-Zarco; Allan Noé Domínguez‐Romero; Goar Gevorkian; Karen Manoutcharian
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.bbcan.2026.189741
+     🆔 OpenAlex: https://openalex.org/W7224797069
+
+📖 Materials Today Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. UNAM-3: A soft hybrid inorganic-organic material with self-healing properties, solvent adaptability and electrical conductivity
+     📅 Fecha: 2026-10-13
+     👥 Autores: Daniela Cardona-González; Daniel Bravo-González; Miriam De J. Velásquez-Hernández; Nicolas Chanut; Yoarhy A. Amador‐Sánchez; Eva Martínez‐Ahumada; Elí Sánchez‐González; Diego Solís-Ibarra; Rob Ameloot; Vojtěch Jančík
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.mtchem.2026.104089
+     🆔 OpenAlex: https://openalex.org/W7221610025
+     📝 Resumen: The structural adaptability of porous materials provides a versatile platform for designing systems for multifaceted applications, such as adsorption and sensing. In hybrid materials, integrating this...
+
+📖 arXiv (1 artículo(s))
+------------------------------------------------------------
+
+  1. Impact of organic spacer cations on the light and thermal stability of two-dimensional lead halide perovskites
+     📅 Fecha: 2026-10-26
+     👥 Autores: Mahesh Eledath Changarath; Jesús Ortiga-Fibla; Andrés F. Gualdrón‐Reyes; Jesús Rodríguez‐Romero; Iván Mora‐Seró; A. Cros; Núria Garro; Rodolfo Canet-Albiach; Juan P. Martínez‐Pastor; Andrii Boichuk; Tetiana Boichuk; Juan F. Sánchez‐Royo; Marie Kreĉmarová
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.48550/arxiv.2610.35247
+     🆔 OpenAlex: https://openalex.org/W7223993781
+     📝 Resumen: Long-term stability remains a critical challenge limiting the photovoltaic and optoelectronic applications of two-dimensional lead halide perovskites. In these materials, the choice of the organic spa...
+
+📖 ChemistrySelect (1 artículo(s))
+------------------------------------------------------------
+
+  1. Comparative Antifungal Performance of Pristine 2D Graphene Oxide and Titanium Carbide Nanosheets on Fusarium oxysporum
+     📅 Fecha: 2026-10-01
+     👥 Autores: Andrea Melissa Páez Iribas; Aruna‐Devi Rasu Chettiar; José Antonio Pérez Tavares; Yalpi Karthik; Verónica Campos‐Ibarra; Laura Susana Acosta‐Torres; Pablo Eduardo Cardoso-Ávila; Manoj‐Kumar Arthikala; Ravichandran Manisekaran
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/slct.74820
+     🆔 OpenAlex: https://openalex.org/W7222205543
+     📝 Resumen: Fusarium oxysporum is a phytopathogenic fungus that is detrimental to the agricultural sector. With increasing restrictions on the use of chemical fungicides, there has been growing interest in findin...
+
+📖 Yeast (1 artículo(s))
+------------------------------------------------------------
+
+  1. Nutrimental Determinants of Chronological Aging and Competitiveness in the
+                    <i>snf1</i>
+                    Δ Warburg Model
+     📅 Fecha: 2026-10-26
+     👥 Autores: Abigail Correa‐Olivares; Amanda de la Caridad Lahera Champagne; Alma Delia Bertadillo‐Jilote; Karla I. Lira‐de Leon; David G. Garcia‐Gutierrez; Gerardo M. Nava; Vanessa Sanchez‐Quezada; Luis Alberto Madrigal‐Perez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/yea.70056
+     📝 Resumen: ABSTRACT Cancer, one of the world's leading causes of death, is characterized by a complex metabolic reprogramming that features the Warburg effect as one of its hallmarks. The Warburg effect involves...
+
+📖 Ecohydrology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Spatial Contaminant Mixtures and Biological Hotspots in a Drinking‐Water Reservoir
+     📅 Fecha: 2026-10
+     👥 Autores: Paulina Tenorio‐Chávez; Livier Mireya Sánchez‐Aceves; Verónica Margarita Gutiérrez‐Noya; Diana Belén Onofre‐Camarena; Marcela Galar‐Martínez; Sandra García‐Medina; Hariz Islas‐Flores; María Dolores Hernández‐Navarro; Leobardo Manuel Gómez‐Oliván
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/eco.70280
+     📝 Resumen: ABSTRACT Reservoirs integrate catchment, tributary, wastewater and shoreline inputs, yet chemical concentrations alone may not capture spatial biological pressure. We evaluated six zones of the Villa ...
+
+📖 Current Issues in Molecular Biology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Plant Molecular Farming for Cancer Immunotherapy: Production, Glycoengineering, and Structural Insights into Therapeutic Monoclonal Antibodies
+     📅 Fecha: 2026-10-4
+     👥 Autores: Maria Concepción Tamayo-Ordoñez; María José García-Castillo; Francisco Alberto Tamayo-Ordoñez; Víctor de Jesús Suárez-Valencia; Atl Víctor Córdova-Quiroz; Víctor Hugo Ramos-García; Benjamín Abraham Ayil-Gutiérrez; Angel Virgilio Domínguez-May; Sara Luz Nahuat-Dzib; Juan Carlos Robles-Heredia; Marta Guadalupe Lizama-Gasca; Daniel Lozano-Venegas; Víctor Manuel Velasco-Rodríguez; Esmeralda Cazares-Sánchez; Grethel Díaz-Palafox; Yahaira de Jesús Tamayo-Ordoñez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/cimb48101028
+     📝 Resumen: Cancer is one of the leading causes of mortality worldwide, creating an urgent need for innovative, scalable, and cost-effective therapeutic strategies. Monoclonal antibodies have transformed modern o...
+
+📖 Crystal Research and Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Effect of Eu
+                    <sup>3+</sup>
+                    Addition on the Structural, Morphological, and Luminescent Properties of Hydroxyapatite Nanostructures Synthesized by Microwave‐Assisted Hydrothermal Method
+     📅 Fecha: 2026-10
+     👥 Autores: Néstor Méndez‐Lozano; José Rafael Alanis‐Gómez; Fabiola Hernández‐Rosas; Eric M. Rivera‐Muñoz; Rodrigo Velazquez‐Castillo
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/crat.70181
+     📝 Resumen: ABSTRACT Hydroxyapatite (HAp) nanostructures doped with different concentrations of europium (HApEuX%) were synthesized using microwave‐assisted hydrothermal methods. Their structural, vibrational, mo...
+
+📖 CienciAcierta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Redes metalorgánicas luminiscentes de Zn(II) como agentes quimiosensores en la detección de pesticidas en recursos hídricos
+     📅 Fecha: 2026-10-10
+     👥 Autores: Luis David Rosales Vázquez; Raúl Alberto Morales Luckie; Víctor Sánchez Mendieta; Antonio Téllez López
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.68038/0xwcay34
+     📝 Resumen: La aplicación extensa de pesticidas y herbicidas en los sectores agrícola y doméstico exige un avance continuo en las tecnologías de su detección y monitoreo. Dada la amenaza ambiental y sanitaria que...
+
+📖 Phycology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Microalgal Molecular Farming for Next-Generation Biopharmaceuticals: Integrating Chloroplast Engineering, Synthetic Biology, Structural Bioinformatics, and Artificial Intelligence
+     📅 Fecha: 2026-10-22
+     👥 Autores: Víctor Hugo Ramos-García; Yahaira de Jesús Tamayo-Ordoñez; Maria José García-Castillo; Francisco Alberto Tamayo-Ordoñez; José Antonio Rodríguez-de la Garza; Alma Idalia Soria-Ortiz; Mónica Margarita Rodríguez Garza; Sara Luz Nahuat-Dzib; Angel Virgilio Domínguez-May; Karina Janett Juárez-Rendón; Jorge Alberto Torres-Ortega; Sanjuana Hernández-Delgado; Erika Alicia De la Cruz-Arguijo; Ramsés Orlando Lara-Medina; Maria Concepción Tamayo-Ordoñez; Benjamín Abraham Ayil-Gutiérrez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/phycology6040112
+     📝 Resumen: Microalgal molecular farming represents a promising platform for sustainable recombinant biopharmaceutical production. This review integrates advances in chloroplast engineering, synthetic biology, an...
+
+📖 Compounds (1 artículo(s))
+------------------------------------------------------------
+
+  1. Asteraceae Extracts Against Spodoptera frugiperda (Lepidoptera: Noctuidae): A Comprehensive Review of Biological Activity, Phytochemical Profiles and Acute Oral Toxicity in Mammals
+     📅 Fecha: 2026-10-10
+     👥 Autores: Manolo Rodríguez-Cervantes; Antonio Flores-Macías; Rodolfo Figueroa-Brito; José Alberto Rodríguez-Morales; Juan Campos-Guillén; Karla Elizabeth Mariscal-Ureta; Carlos Eduardo Zavala-Gómez; Gilberto Vela-Correa; Mariela González-Rentería; Miguel Ángel Zavala-Sánchez; Miguel Angel Ramos-López
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/compounds6040058
+     📝 Resumen: Spodoptera frugiperda is a polyphagous pest of global significance, causing substantial yield losses in maize and other staple crops, which has intensified the search for sustainable alternatives to s...

@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-08
-
-🔍 Buscando en PubMed para 2026-08...
-⏭️  Se omitieron 7 artículos de PubMed cuya fecha canónica no corresponde a 2026-08.
-✅ Encontrados 17 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-08...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
+2026-12-20 23:08:07,730 - INFO - Buscando artículos para 2026-08
+2026-12-20 23:08:07,730 - INFO - [PubMed] Buscando artículos para 2026-08...
+2026-12-20 23:08:09,416 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-08.
+2026-12-20 23:08:09,416 - INFO - [PubMed] Encontrados 17 artículos.
+2026-12-20 23:08:09,417 - INFO - [OpenAlex] Buscando artículos para 2026-08...
+2026-12-20 23:08:11,470 - INFO - [OpenAlex] Encontrados 27 artículos.
+2026-12-20 23:08:11,471 - INFO - [CrossRef] Buscando artículos para 2026-08...
+2026-12-20 23:08:21,303 - INFO - [CrossRef] Encontrados 8 artículos.
+2026-12-20 23:08:21,307 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:08:21,312 - INFO - Eliminados 13 duplicados del mismo mes.
+2026-12-20 23:08:21,312 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-20 23:08:21,313 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-08
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 August
 ================================================================================
 
 
@@ -53,7 +55,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3389/fcimb.2026.1891757
      🆔 PMID: 42682849
-     📝 Resumen: Bacterial lysates have been associated with improved host defense against respiratory infections; however, their mechanisms of action remain incompletely understood. Based on our previous...
+     📝 Resumen: Bacterial lysates have been associated with improved host defense against respiratory infections; however, their mechanisms of action remain incompletely understood. Based on our previous in vitro wor...
 
 📖 World journal of microbiology & biotechnology (1 artículo(s))
 ------------------------------------------------------------
@@ -110,17 +112,6 @@
      🆔 PMID: 42554854
      📝 Resumen: BODIPY and aza-BODIPY fluorophores have attracted considerable attention in theragnostic research because of their excellent photophysical properties, high photostability, structural versatility, and ...
 
-📖 Microbiology resource announcements (1 artículo(s))
-------------------------------------------------------------
-
-  1. Draft genome of a deep-sea
-     📅 Fecha: 2026-Aug-11
-     👥 Autores: Abril Hernandez-Monroy; Jaime Gasca-Pineda; Marcos Paolinelli; Tzvetanka D Dinkova; Píndaro Díaz Jaimes; Patricia Velez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1128/mra.00158-26
-     🆔 PMID: 42474427
-     📝 Resumen: We report a draft genome of...
-
 📖 Journal of chemical theory and computation (1 artículo(s))
 ------------------------------------------------------------
 
@@ -132,68 +123,222 @@
      🆔 PMID: 42473137
      📝 Resumen: A systematic calibration methodology of the theoretically estimated Pourbaix diagrams (PD) of organic molecules is presented. This methodology considers the availability of experimental data and can b...
 
-📖 Current opinion in biotechnology (1 artículo(s))
+📖 Journal of Heterocyclic Chemistry (1 artículo(s))
 ------------------------------------------------------------
 
-  1. From ancestral fermentations to engineered food consortia.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Martha Giles-Gómez; Agustín López Munguía; Adelfo Escalante
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.copbio.2026.103554
-     🆔 PMID: 42462296
-     📝 Resumen: Fermented foods exemplify self-organized microbial ecosystems shaped by ecological filtering, domestication, and sustained human selection. This review explores how ecological insights from traditiona...
+  1. A pd‐Catalyzed Three‐Component Approach for the Synthesis of Monomeric and Dimeric Tetrahydro‐ 4H ‐Furo[2,3‐b]Chromene Steroids
+     📅 Fecha: 2026-08-31
+     👥 Autores: Juan E. Hernández-Martínez; William H. García‐Santos; Margarita Romero‐Ávila; Marcos Flores-Álamo; Karen M. Ruíz-Pérez; Martín A. Iglesias‐Arteaga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/jhet.70246
+     🆔 OpenAlex: https://openalex.org/W7204814432
+     📝 Resumen: The three‐component reaction of a steroid bearing a dihydrofuran ring, with methyl orthoformate and salicylaldehyde produced chromanketals through a [4 + 2] inverse electron demand cycloaddition. Subs...
 
-📖 JAC-antimicrobial resistance (1 artículo(s))
+📖 Sin revista (2 artículo(s))
 ------------------------------------------------------------
 
-  1. Shift of antibiotic resistance after the COVID-19 pandemic: results from the INVIFAR Network.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Elvira Garza-González; Fabian Rojas-Larios; María Del Rosario Vázquez-Larios; Melissa Hernández-Durán; José Manuel Feliciano-Guzman; Christian Daniel Mireles-Davalos; Bernardo Alfonso Martínez-Guerra; Adolfo Gomez-Quiroz; Jesus Alfonso Aguirre-Torres; Juan Pablo Mena-Ramírez; Nicolás Rogelio Eric Barlandas-Rendón; Rogelio de J Treviño-Rangel; Elena Victoria Choy-Chang; Juan Luis Jaime-Sánchez; Enrique Bolado-Martínez; Laura Karina Avilés-Benítez; Carlos Antonio Couoh-May; Eduardo López-Gutiérrez; Juana Hernandez-Martinez; Iris Yazmin Hernandez-Cordova; Aldo Rafael Silva-Gamiño; Katia Cecilia Garcia-Estrada; Joaquín Rincón-Zuno; Mariana Gil-Veloz; Ismelda López-Ovilla; Cecilia Teresita Morales-de-la-Peña; Lilian de Jesús Tirado-Morales; Jonathan Isaac Arauz-Cabrera; Laura Isabel López-Moreno; Guillermo Jacobo-Baca; Carla Rocio Huerta-Baltazar; Lorena Rodríguez-Muñoz; Ana Elizabeth Ortiz-Porcayo; Cecilia Padilla-Ibarra; Alma Denia López-Vázquez; Maricruz Gutiérrez-Brito; Anabel Valenzuela-Oroz; Maria Angelina Quevedo-Ramos; Maribel López-García; Carolina Elizabeth Torres-Barajas; Elizabeth Hernández-Guillén; Filiberto Alejandro Martínez-Lazo; Vanessa Azenet Abigail García-Ortega; Martha Dorado-Del-Rio; Alondra Castillo-Jacome; Jesus Eduardo Solis-Hernandez; Manuel G Ballesteros-Monrreal; Zaira Lucero Clemente-Callejas; Rafael Franco-Cendejas; Luis Esaú López-Jácome
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1093/jacamr/dlag129
-     🆔 PMID: 42453300
-     📝 Resumen: In this study, we evaluated temporal changes in antimicrobial resistance (AMR) before, during and after the COVID-19 pandemic in Mexico....
+  1. Calorimetría de reacción de la polimerización de acrilamida en un reactor de laboratorio
+     📅 Fecha: 2026-08-17
+     👥 Autores: José Antonio Tapia Godinez; Francisco López‐Serrano; Benoît Fouconnier
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/iim.rma.2026.9.177
+     🆔 OpenAlex: https://openalex.org/W7203827715
+     📝 Resumen: Se desarrolló una metodología que transformó un reactor de laboratorio convencional en un sistema calorimétrico funcional para monitorear reacciones químicas. La técnica permitió determinar el progres...
 
-📖 Journal of peptide science : an official publication of the European Peptide Society (1 artículo(s))
+  2. Membranas Poliméricas. Una tecnología limpia para la separación selectiva de gases
+     📅 Fecha: 2026-08-17
+     👥 Autores: Bárbaro Miguel Pescoso-Torres; Jorge A. Cruz‐Morales; Carina Gutiérrez Flores; Selena Gutiérrez Flores
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/iim.rma.2026.9.121
+     🆔 OpenAlex: https://openalex.org/W7203828006
+     📝 Resumen: Las membranas poliméricas permiten la separación selectiva de gases a temperaturas y presiones más bajas que otras tecnologías existentes, favoreciendo la sostenibilidad. En el presente estudio se sin...
+
+📖 ChemistrySelect (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Cementum Attachment Protein-Derived Peptides Modulate Brushite and Calcium Oxalate Crystallization In Vitro.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Alberto Mimila-Cortes; Jesús Arenas-Alatorre; Karina Jiménez-Duran; Martin González-Andrade; Lia Hoz-Rodríguez; Maricela Santana-Vázquez; Luis Fernando Ramírez-González; Karen Ivette Castro-López; Higinio Arzate; Gonzalo Montoya-Ayala
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/psc.70112
-     🆔 PMID: 42340069
-     📝 Resumen: Pathological mineralization involves the uncontrolled crystallization of calcium phosphate (brushite) and calcium oxalate, leading to renal calculi and ectopic calcifications. Peptides enriched in aci...
+  1. Highly Sensitive and Selective Recognition of Chromium Ion by Carbon Dots Derived From Dexamethasone Hybrided With Ag/Au NPs
+     📅 Fecha: 2026-08-01
+     👥 Autores: Sofia Quintana Gamboa; Jessica Marlene Muro Hidalgo; Iván J. Bazany‐Rodríguez; Iván Alejandro Reyes; Pandiyan Thangarasu
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/slct.202506532
+     🆔 OpenAlex: https://openalex.org/W7201833823
+     📝 Resumen: Water resources, vital to life, are increasingly contaminated by organic and inorganic residues, with chromium particularly concerning due to its solubility and mobility. Thus, in this work, an optica...
 
-📖 Human immunology (1 artículo(s))
+📖 Journal of Chromatography B (1 artículo(s))
 ------------------------------------------------------------
 
-  1. An integrated immunogenetic network architecture linking antigen processing and innate immune activation in Ankylosing Spondylitis.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Karina Martínez-Flores; Yessica Zamudio-Cuevas; Ambar López-Macay; Javier Fernández-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.humimm.2026.111771
-     🆔 PMID: 42269371
-     📝 Resumen: Ankylosing spondylitis (AS) is a polygenic inflammatory disease in which antigen presentation and innate immune activation converge. While HLA-B27 is the strongest genetic determinant, other loci, suc...
+  1. New insight on the identification of benzo(a)pyrene and benzo(a)anthracene metabolites in different components of microalgal culture using HPLC-ESI-QqQ-MS/MS
+     📅 Fecha: 2026-08-10
+     👥 Autores: Manuel Méndez García; Martha Patricia García de Llasera; Francisco Rojo Callejas
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jchromb.2026.125248
+     🆔 OpenAlex: https://openalex.org/W7202152108
+     📝 Resumen: Benzo(a)pyrene (BaP) and benzo(a)anthracene (BaA) are environmental pollutants with a well-known toxicity; however, documented information is not enough to fully understand their biodegradation pathwa...
 
-📖 Marine environmental research (1 artículo(s))
+📖 Journal of Food Science and Technology (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Assessment of the metabolic potential and transformation of aliphatic and polycyclic aromatic hydrocarbons by marine fungi from Mexican coastal and deep-sea environments.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Julio Olguin; Vivianne Solís-Weiss; Guadalupe Ponce-Vélez; Alfonso V Botello; Mario Figueroa; Allison K Walker; Patricia Velez
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.marenvres.2026.108161
-     🆔 PMID: 42229192
-     📝 Resumen: The oil industry represents an environmental threat to marine ecosystems due to the risks of associated pollution. Crude oil is composed of various fractions, including saturated aliphatic and polycyc...
+  1. Comparison of mesquite and arabic gum with three different starch derivatives for microencapsulation of lemon essential oil by spray-drying
+     📅 Fecha: 2026-08-20
+     👥 Autores: Martín R. Porras-Godínez; Ruth Pedroza‐Islas; José L. López-Cervantes; Jesús Gracia Fadrique
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s13197-026-06853-y
+     🆔 OpenAlex: https://openalex.org/W7203830276
+     📝 Resumen: Among the most relevant advances in new encapsulating materials are modified starch derivatives, which exhibit emulsifying capacity and form low-viscosity solutions, competing with the properties of a...
 
-📖 Tissue & cell (1 artículo(s))
+📖 Free Radical Research (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Obesity impacts the histological features and modifies the apelin levels in different skeletal muscles of aging female wistar rat.
-     📅 Fecha: 2026-Aug
-     👥 Autores: Mirna Guadalupe Martínez-Damas; Luis Antonio Reyes-Castro; Francisca Fernández-Valverde; Ramón Mauricio Coral-Vázquez; Luis Javier Cano-Martínez; Sara Vélez-Caballero; Vidblain Prieto-Ibañez; Diego García-Mata; Elena Zambrano; Patricia Canto
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.tice.2026.103455
-     🆔 PMID: 41830843
-     📝 Resumen: The aim was to evaluate the apelinergic system (Apln/Aplnr) levels, and the TEAD1-YAP intracellular signalling via, as well as the histological parameters of three muscles (soleus [Sol], gastrocnemius...
+  1. Chemical repair, regeneration, and the role of superoxide in antioxidant activity
+     📅 Fecha: 2026-08-07
+     👥 Autores: Juan Raúl Alvarez-Idaboy
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1080/10715762.2026.2712426
+     🆔 OpenAlex: https://openalex.org/W7172001702
+     📝 Resumen: Antioxidant activity is commonly discussed in fields like chemistry, biology, nutrition, and medicine, but it is often viewed in functional terms rather than as a process controlled by basic radical k...
+
+📖 Elsevier eBooks (1 artículo(s))
+------------------------------------------------------------
+
+  1. Whey protein foams: Preparation, types, and rheology
+     📅 Fecha: 2026-08-28
+     👥 Autores: Alberto Tecante; Ricky Frank López-Santiago
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/b978-0-443-27648-4.00018-9
+     🆔 OpenAlex: https://openalex.org/W7204528162
+
+📖 Journal of Computational Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Data Compression of the D1200 Suite: Achieving the Optimal Balance Between Size and Accuracy with the Diet‐ D200 Subset
+     📅 Fecha: 2026-08-23
+     👥 Autores: Luis Antonio Soriano-Agueda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/jcc.70488
+     🆔 OpenAlex: https://openalex.org/W7204055324
+     📝 Resumen: The evaluation of non-covalent interactions remains a cornerstone of density functional theory benchmarking, yet the increasing size of reference datasets like the D1200 presents a significant computa...
+
+📖 Urban Science (1 artículo(s))
+------------------------------------------------------------
+
+  1. Impact of the New Sustainable Urban Mobility Plan on the Quality of Urban Dust: The Case of the City of Murcia (SE Spain)
+     📅 Fecha: 2026-08-24
+     👥 Autores: María José Delgado-Iniesta; Purificación Marín Sanleandro; Ángeles Gallegos; Francisco Bautista; Henry Paul López Bayas; Elvira Díaz‐Pereira; Antonio Sánchez Navarro
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/urbansci10090490
+     🆔 OpenAlex: https://openalex.org/W7204097618
+     📝 Resumen: In 2023, Murcia implemented a new sustainable urban Mobility Plan emphasizing pedestrianization, segregated public transportation, and the reduction of private vehicle traffic within the city. Consequ...
+
+📖 International Journal of Environmental Science and Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Solar/visible lights assisted photocatalyst TiO2/ZnO/CQD: detection and degradation of levofloxacin
+     📅 Fecha: 2026-08-25
+     👥 Autores: Cristian Brayan Palacios Cabrera; Alan-Javier Santiago-Cuevas; Eduardo Daniel Tecuapa-Flores; Jayanthi Narayanan; Itzia Irene Padilla Martínez; Frank Güell; Iván Moreno‐Andrade; Carlos Alberto Huerta‐Aguilar; Pandiyan Thangarasu
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s13762-026-07362-3
+     🆔 OpenAlex: https://openalex.org/W7204185869
+     📝 Resumen: Effective remediation of pollutants is challenging; although TiO 2 and ZnO have unique photocatalytic properties, large band gaps/high recombination of electron–hole pairs limit the practical use. ZnO...
+
+📖 Neuroscience & Biobehavioral Reviews (1 artículo(s))
+------------------------------------------------------------
+
+  1. From metabolism to reproduction: The emerging roles of adipokines in neuroendocrine regulation, gonadal function, and sexual behavior
+     📅 Fecha: 2026-08-31
+     👥 Autores: Karina Hernández‐Ortega; Claudia Bello‐Alvarez; Raymundo Domínguez‐Ordóñez; Marcos García‐Juárez; Oscar González‐Flores; Ignacio Camacho‐Arroyo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.neubiorev.2026.106940
+     🆔 OpenAlex: https://openalex.org/W7204828676
+     📝 Resumen: Adipokines are proteins synthesized and secreted by several tissues, predominantly adipose tissue, which regulate multiple physiological functions. Historically, they have been mainly associated with ...
+
+📖 Archives of Medical Research (2 artículo(s))
+------------------------------------------------------------
+
+  1. Maternal Obesity Prolongs the Adolescent Growth Spurt in Rat Offspring and Increases Weight Gain in a Sex-Specific Manner
+     📅 Fecha: 2026-08-24
+     👥 Autores: Vidblain Prieto-Ibañez; Carlos A. Ibáñez; Luis A. Reyes‐Castro; Guadalupe Leticia Rodríguez-González; Gimena Juárez-Pilares; Elena Zambrano
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103500
+     🆔 OpenAlex: https://openalex.org/W7204070768
+
+  2. High-polyphenol Pre-Hispanic Diet from Pre-Gestation to Lactation Modulates Maternal Physiology, Milk Composition, and Offspring Outcomes in Wistar Rats
+     📅 Fecha: 2026-08-24
+     👥 Autores: Claudia Janet Bautista; C. Paulina Salazar-Del Pino; Yesica R. Cruz-Martínez; Sara Montaño Benavides; Iván Torre-Villalvazo; Omar Granados‐Portillo; Axel López-Guzmán; Acacia G. Saavedra-Cruz; Claudia Delgadillo-Puga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103494
+     🆔 OpenAlex: https://openalex.org/W7204087768
+
+📖 Plant Biotechnology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Specific DNA-binding sites of bacterial-type chloroplast RNA polymerase in young Arabidopsis seedlings
+     📅 Fecha: 2026-08-30
+     👥 Autores: Sho Fujii; Yushi Kurotaki; Kosei Noto; V. Miguel Palomar; Andrzej T. Wierzbicki
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.5511/plantbiotechnology.26.0729a
+     🆔 OpenAlex: https://openalex.org/W7204724892
+     📝 Resumen: Photosynthesis-associated genes encoded in the plastid genome are mainly transcribed by plastid-encoded plastid RNA polymerase (PEP) in chloroplasts. PEP is a prokaryotic-type RNA polymerase and its D...
+
+📖 Renewable Energy (1 artículo(s))
+------------------------------------------------------------
+
+  1. Decarbonization of a sugarcane refinery in Mexico through bioethanol production and CHP generation with carbon capture and storage (BECCS)
+     📅 Fecha: 2026-08-26
+     👥 Autores: Pablo René Díaz-Herrera; Myriam A. Amezcua‐Allieri; Elizabeth Vega; Elías Martínez-Hernández; Jorge Aburto
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.renene.2026.126358
+     🆔 OpenAlex: https://openalex.org/W7204272704
+     📝 Resumen: This study presents a comprehensive strategy for the decarbonization of an existing sugarcane refinery through the integration of bioethanol production, combined heat and power (CHP) generation using ...
+
+📖 Fluid Phase Equilibria (1 artículo(s))
+------------------------------------------------------------
+
+  1. Development of a non-polarizable force field for N-methylacetamide: Non-bonding interactions and dielectric properties in aqueous and organic mixtures
+     📅 Fecha: 2026-08-06
+     👥 Autores: Alexander Pérez de la Luz; Catalina Soriano‐Correa; J.C. Alva-Ensastegui; Annik Vivier‐Bunge
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.fluid.2026.114839
+     🆔 OpenAlex: https://openalex.org/W7197000944
+     📝 Resumen: In this study, a new non-polarizable force field for N-methylacetamide (NMA), termed UAMI-FF, was developed using the 3SSPP procedure by combining cluster-derived Hirshfeld charges with systematic opt...
+
+📖 European Journal of Lipid Science and Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Nonpolar and Polar Lipids Composition in Recombinant Chinese Hamster Ovary Cells by Nile Red Staining Flow Cytometry
+     📅 Fecha: 2026-08-31
+     👥 Autores: Francisco E. López-Salas; Enrique García‐Hernández; Francisco Gasteazoro; Emiliano Balderas‐Ramírez; Octavio T. Ramírez; Georgina I. López-Cortés; Helgi Helene Jung-Cook; Emilio Rojas; Mauricio A. Trujillo‐Roldán; Norma A. Valdez‐Cruz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/ejlt.70144
+     🆔 OpenAlex: https://openalex.org/W7204817817
+     📝 Resumen: Chinese hamster ovary (CHO) cells are the preferred system for producing recombinant proteins (RPs), and many have been used effectively in therapies. Specific productivity is related to the intrinsic...
+
+📖 Journal of Alloys and Compounds (1 artículo(s))
+------------------------------------------------------------
+
+  1. Effect of MnO addition on the microstructure, Co-Mn-O intergranular chemistry, and nonlinear electrical response of SnO2-based ceramic varistors
+     📅 Fecha: 2026-08-18
+     👥 Autores: Erik Padilla-Zarate; M.B. Hernández; Alberto Toxqui-Terán; L. García-Ortiz; Lázaro Abdiel Falcón Franco; S. García-Villarreal; J.A. Aguilar-Martínez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jallcom.2026.190539
+     🆔 OpenAlex: https://openalex.org/W7203661711
+
+📖 Tetrahedron Letters (1 artículo(s))
+------------------------------------------------------------
+
+  1. Synthesis of hydroquinone dihydroisocoumarins: Application of the contrasteric aromatic Claisen rearrangement
+     📅 Fecha: 2026-08-29
+     👥 Autores: David K. Tanas; Albert D. Patiño; Elizabeth N. Kaweesa; Alejandra Cavazos Saldana; Michael Richard Probert; Joanna E. Burdette; Nicholas H. Oberlies; Mitchell P. Croatt
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.tetlet.2026.156251
+     🆔 OpenAlex: https://openalex.org/W7204658939
+     📝 Resumen: Natural products based on a dihydroisocoumarin scaffold typically possess a resorcinol motif due to their biosynthesis. Utilizing the contrasteric aromatic Claisen rearrangement, the total syntheses o...
+
+📖 Cienciacierta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Geles metal-orgánicos: hacia nuevos materiales multifuncionales
+     📅 Fecha: 2026-8-3
+     👥 Autores: Jonathan Jaramillo García; Raúl Alberto Morales Luckie; Víctor Sánchez Mendieta; Antonio Téllez López
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.68038/56djwc29
+     📝 Resumen: Con el creciente interés en la búsqueda de nuevos materiales avanzados que muestren una amplia variedad de aplicaciones, han surgido investigaciones sobre geles metal-orgánicos (GMO). Esto debido a su...

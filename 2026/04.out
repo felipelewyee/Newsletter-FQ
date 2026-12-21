@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-04
-
-🔍 Buscando en PubMed para 2026-04...
-⏭️  Se omitieron 6 artículos de PubMed cuya fecha canónica no corresponde a 2026-04.
-✅ Encontrados 17 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-04...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_04.csv
+2026-12-20 23:07:36,440 - INFO - Buscando artículos para 2026-04
+2026-12-20 23:07:36,441 - INFO - [PubMed] Buscando artículos para 2026-04...
+2026-12-20 23:07:37,551 - INFO - [PubMed] Omitidos 6 artículos fuera de 2026-04.
+2026-12-20 23:07:37,551 - INFO - [PubMed] Encontrados 17 artículos.
+2026-12-20 23:07:37,552 - INFO - [OpenAlex] Buscando artículos para 2026-04...
+2026-12-20 23:07:38,738 - INFO - [OpenAlex] Encontrados 35 artículos.
+2026-12-20 23:07:38,741 - INFO - [CrossRef] Buscando artículos para 2026-04...
+2026-12-20 23:07:43,020 - INFO - [CrossRef] Encontrados 16 artículos.
+2026-12-20 23:07:43,025 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:07:43,030 - INFO - Eliminados 21 duplicados del mismo mes.
+2026-12-20 23:07:43,031 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-20 23:07:43,033 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_04.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-04
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 April
 ================================================================================
 
 
@@ -45,6 +47,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c01037
      🆔 PMID: 42040478
+     📝 Resumen: Hofmeisteria schaffneri (Asteraceae) is a medicinal plant used in Central Mexico for pain relief. Although thymol- and northymol-derived metabolites contribute to its antinociceptive activity, the low...
 
 📖 Chemistry & biodiversity (1 artículo(s))
 ------------------------------------------------------------
@@ -68,17 +71,6 @@
      🆔 PMID: 42008380
      📝 Resumen: Hydrogen is a promising energy carrier for achieving net-zero greenhouse gas emissions; however, its storage and distribution remain a challenge. This study shows a reproducible closed-loop protocol f...
 
-📖 Current developments in nutrition (1 artículo(s))
-------------------------------------------------------------
-
-  1. Pilot Trial of
-     📅 Fecha: 2026-Apr
-     👥 Autores: Yonatan Y Cariño-Cervantes; Martha Guevara-Cruz; Omar Noel Medina-Campos; José Pedraza-Chaverri; Lilia Castillo-Martínez; Victoria Ramírez; Sara Montaño-Benavidez; Alexandro J Martagón; Paloma Almeda-Valdes; Luis Cisneros-Zevallos; Carlos A Aguilar-Salinas; Claudia Delgadillo-Puga
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.cdnut.2026.107670
-     🆔 PMID: 42005782
-     📝 Resumen: Medicinal plants contain bioactive compounds with potential benefits for metabolic regulation, including glucose homeostasis....
-
 📖 Journal of medicinal chemistry (1 artículo(s))
 ------------------------------------------------------------
 
@@ -101,83 +93,6 @@
      🆔 PMID: 41940950
      📝 Resumen: The origin of life through prebiotic chemistry and molecular evolution processes is a significant and unresolved issue in science. A key part of this process is how simple molecules, such as amino aci...
 
-📖 International journal of biological macromolecules (1 artículo(s))
-------------------------------------------------------------
-
-  1. Characterization and application of two novel environmental DyP-type peroxidases as sustainable biocatalysts for textile dye treatment.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Jesús Alberto Segovia-Cruz; Andrés Zárate-Romero; Martha Mariana Herrera-Hernández; Herminia Loza-Tavera; Martín Vargas-Suárez; Marcela Ayala; Alma D Paz-González; Gildardo Rivera; Nallely Magaña-Montiel; Denhi Schnabel; Ayixon Sánchez-Reyes
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.151457
-     🆔 PMID: 41846023
-     📝 Resumen: The environmental impact of synthetic textile dyes highlights the urgent need for sustainable wastewater treatment solutions. Here, we report the cloning, heterologous expression, purification, and ch...
-
-📖 G3 (Bethesda, Md.) (1 artículo(s))
-------------------------------------------------------------
-
-  1. Chromosome-level assembly and phylophenetic insights of Cladosporium oxysporum A3.I.1, a fungus with the ability to degrade polyurethane polymers.
-     📅 Fecha: 2026-Apr-01
-     👥 Autores: Ayixon Sánchez-Reyes; Itzayana Chavarría-Quintanilla; Martín Vargas-Suárez; Miguel A Cevallos; Itzel Gaytán; Herminia Loza-Tavera
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1093/g3journal/jkag025
-     🆔 PMID: 41742723
-     📝 Resumen: Notwithstanding the ecological significance of the Cladosporium genus, which includes several cosmopolitan fungi reported as saprobes, plant pathogens, and causes of allergic and cutaneous diseases in...
-
-📖 Clinical rheumatology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Exploring the relationship between XDH gene variants and serum urate and xanthine dehydrogenase levels in gout.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Juan Alan Román-Olmos; Yessica Zamudio-Cuevas; Karina Martínez-Flores; Rolando Espinosa-Morales; Javier Fernández-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10067-026-08002-4
-     🆔 PMID: 41729472
-     📝 Resumen: Gout is a type of arthritis caused by high levels of urate in the body, leading to inflammation and joint pain. Xanthine dehydrogenase (XDH) is a key enzyme in urate biosynthesis, and genetic variatio...
-
-📖 Journal of chromatography. A (1 artículo(s))
-------------------------------------------------------------
-
-  1. Advances in sample preparation techniques for chromatographic analysis of personal care products and their metabolites in human biological matrices: A critical review.
-     📅 Fecha: 2026-Apr-12
-     👥 Autores: José de Jesús Olmos-Espejel; Jerónimo Cabrera-Peralta; Araceli Peña-Alvarez; Iran Ocaña-Rios
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.chroma.2026.466763
-     🆔 PMID: 41671805
-     📝 Resumen: The extensive use of personal care products (PCPs) - including preservatives, UV filters, insect repellents, antimicrobials, and synthetic musks - has led to widespread human exposure, making them con...
-
-📖 Archives of medical research (1 artículo(s))
-------------------------------------------------------------
-
-  1. Role of Bisphenol A and its Analogues on Epigenetics and their Impact on the Developmental Origins of Female and Male Reproductive Disorders.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Alejandra Martínez-Ibarra; Luis Daniel Martínez-Razo; Miguel Morales-Pacheco; Ignacio González-Sánchez; Mauricio Rodríguez-Dorantes; Marco Cerbón
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103380
-     🆔 PMID: 41650704
-     📝 Resumen: Reproductive disorders may originate from many factors including exposure to environmental chemicals in the womb or during the early stages of postnatal life. Throughout these stages, the exposure to ...
-
-📖 Stem cell reviews and reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. The Impact of Large-Scale Expansion on the Functional Properties of Mesenchymal Stem Cells.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Guadalupe Antonio-Ríos; Rosa María Ribas-Aparicio; Gerardo Leyva-Gómez; Gloria Soldevila; Karla Alejandra Espinoza Dueñas; Cynthia Georgina Trejo-Iriarte; Maykel González-Torres
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s12015-026-11068-x
-     🆔 PMID: 41644937
-     📝 Resumen: Mesenchymal stem cells (MSCs) are highly valuable for their potential in cell therapy and tissue engineering because of their self-renewal, multilineage differentiation, and immunomodulatory capabilit...
-
-📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
-------------------------------------------------------------
-
-  1. The threat of multidrug-resistant microorganisms: active surveillance of key antimicrobial resistant pathogens in 2025 - a report from the INVIFAR network.
-     📅 Fecha: 2026-Apr
-     👥 Autores: Adrián Martínez-Meléndez; Elvira Garza-González; María Del Rosario Vázquez-Larios; Melissa Garibaldi-Rojas; Bernardo Alfonso Martinez-Guerra; Christian Daniel Mireles-Davalos; Samuel Pavel Escalante-Armenta; José Manuel Feliciano-Guzmán; Daniel Romero-Romero; Maria Del Consuelo Velazquez-Acosta; Sandra Quintana-Ponce; Shaúl Ariel Navarro-Lara; Jesús Alfonso Aguirre-Torres; María Guadalupe Martínez-Zavaleta; Ana Karina Castillo-Perez; Juan Pablo Mena-Ramírez; Elena Victoria Choy-Chang; Laura Karina Avilés-Benítez; María Guadalupe Fong-Camargo; Carlos Antonio Couoh-May; Eduardo López-Gutiérrez; Talia Pérez-Vicelis; Aldo Rafael Silva-Gamiño; Joaquín Rincón-Zuno; Mariana Gil-Veloz; Héctor Miguel Zubiate-Tejeda; Eloisa Ramirez-Alanis; Maricruz Gutierrez-Brito; Josue Gomez-Espinosa; Ricardo García-Romo; Juan Manuel Barajas-Magallón; Cecilia Teresita Morales-de-la-Peña; Guillermo Jacobo-Baca; María Bertha Ballesteros-Silva; Paola Alejandra Preciado-Jiménez; Luis David Chora-Hernández; Isabel Cristina Márquez-Avalos; Hiram Villanueva-Lozano; Enrique Bolado-Martínez; Juan de Dios Castañeda-Duarte; Cecilia Padilla-Ibarra; Victor Hugo Peralta-Peñuñuri; Lizbeth Soraya Duarte-Miranda; Anabel Valenzuela-Oroz; Angela Cecilia Valtierra-Diosdado; Paulina Fabiola González-Melgoza; Jorge Arturo Salazar-Mares; Diana Eugenia Perales-Martínez; Marliz Andrea Vazquez-Diaz; Guadalupe Soledad Huirache-Villalobos; Filiberto Alejandro Martínez-Lazo; Margarita Alcaraz-Espejel; Rodrigo E Vázquez-Olvera; Martha Dorado-Del-Rio; Iván Ramón Pérez-Méndez; Zaira Lucero Clemente-Callejas; Juana Narmy Cardona-Olguin; Elisa Sánchez-García; Paola Bocanegra-Ibarias; Rafael Franco-Cendejas; Luis Esaú López-Jácome
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1007/s10096-025-05330-2
-     🆔 PMID: 41493746
-     📝 Resumen: Systematic collection and analysis of antimicrobial resistance data from key bacterial pathogens is essential to contribute to control antimicrobial resistance (AMR). The aim of this work was to surve...
-
 📖 Journal of aquatic animal health (1 artículo(s))
 ------------------------------------------------------------
 
@@ -199,3 +114,311 @@
      🔗 DOI: https://doi.org/10.1002/tox.24570
      🆔 PMID: 41001692
      📝 Resumen: Exposure to mono(2-ethylhexyl) phthalate (MEHP) during pregnancy has been associated with adverse pregnancy and birth outcomes characterized by extravillous trophoblast (EVT) abnormal function. Previo...
+
+📖 Revista chilena de nutrición (1 artículo(s))
+------------------------------------------------------------
+
+  1. Consumo concomitante de edulcorantes y benzoato de sodio y su efecto sobre la ganancia de masa corporal y parámetros fisiológicos
+     📅 Fecha: 2026-04-30
+     👥 Autores: Samuel Mendoza-Pérez; Rolando Salvador García-Gómez; María del Carmen Durán-Domínguez-de-Bazúa
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.64159/rchnut-53-2-5
+     🆔 OpenAlex: https://openalex.org/W7160820641
+     📝 Resumen: El incremento global en la prevalencia de obesidad y factores económicos han impulsado el uso cada vez más frecuente de edulcorantes no nutritivos combinados con benzoato de sodio en la formulación de...
+
+📖 Chemistry & Biodiversity (1 artículo(s))
+------------------------------------------------------------
+
+  1. Phytochemical and Nutritional Characterization of Porophyllum linaria: Novel Cyclopropane‐Containing Waxes and Comparative Analysis With P. macrocephalum
+     📅 Fecha: 2026-04-30
+     👥 Autores: Sebastián Martínez‐Flores; María Guadalupe Martínez-Villarreal; Fernando Domínguez-Martínez; Mariana Lozano González; Isabel Rivero‐Cruz; Laura Flores‐Bocanegra; Paulina del Valle-Pérez; Martha Lydia Macías-Rubalcava; Robert A. Bye Jr.; Edelmira Linares; Omar Emiliano Aparicio‐Trejo; Rachel Mata
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/cbdv.71245
+     🆔 OpenAlex: https://openalex.org/W7158905263
+     📝 Resumen: An integrative phytochemical investigation of Porophyllum linaria was conducted in comparison with Porophyllum macrocephalum, combining structural elucidation, volatilome profiling, analytical method ...
+
+📖 bioRxiv (Cold Spring Harbor Laboratory) (2 artículo(s))
+------------------------------------------------------------
+
+  1. The eIF4E-homologous protein 4EHP (nCBP) regulates thermotolerance by modulating heat-responsive mRNAs and the HSP repertoire in Arabidopsis thaliana
+     📅 Fecha: 2026-04-12
+     👥 Autores: Marlon A. Pulido-Torres; Karen Quiroz; Eduardo M. Dorado-Cruz; Susana De la Torre-Diaz; Abraham Leon-Dominguez; Jorge Herrera‐Díaz; Oliver Herzog; Héctor Quezada; Manuela Nájera-Martínez; Magdalena Weingartner; Tzvetanka D. Dinkova
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.64898/2026.04.09.717490
+     🆔 OpenAlex: https://openalex.org/W7153998984
+     📝 Resumen: Translation initiation factors of the eIF4E family play a crucial role in regulating translation and the cellular metabolism of mRNAs. Research has addressed the role of canonical 4E family isoforms i...
+
+  2. A molecular grammar for environmental sensitivity in intrinsically disordered protein regions
+     📅 Fecha: 2026-04-22
+     👥 Autores: Constanza Enriquez-Toledo; Cesar A. Ponce-Diego; Gala R. Lopez-Herrera; Kenny Nguyen; Esaú E. Rodríguez; Sourav Biswas; Samantha Barron-Huerta; Thomas C. Boothby; Cesar L. Cuevas‐Velazquez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.64898/2026.04.20.719774
+     🆔 OpenAlex: https://openalex.org/W7155396955
+     📝 Resumen: Cells must continuously sense and respond to changes in their physicochemical environment, yet the molecular mechanisms underlying this process remain incompletely understood. Intrinsically disordered...
+
+📖 Chemical Thermodynamics and Thermal Analysis (1 artículo(s))
+------------------------------------------------------------
+
+  1. Corrigendum to “CMC range determination by the second derivative of the Gibbs adsorption equation” [Chemical Thermodynamics and Thermal Analysis 21 (2026) 100281]
+     📅 Fecha: 2026-04-06
+     👥 Autores: Miguel Gonzalo Arenas-Quevedo; Jesús Gracia Fadrique; José L. López-Cervantes
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ctta.2026.100301
+     🆔 OpenAlex: https://openalex.org/W7150984372
+
+📖 Water Practice & Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Nutrient removal from anaerobically treated pig farming wastewater by microalgae-bacteria consortia in outdoor raceway ponds
+     📅 Fecha: 2026-04-01
+     👥 Autores: Manuel Sacristán de Alva; Ismael Oceguera‐Vargas; Elizabeth Lamas‐Cosío; Flor Árcega-Cabrera
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.2166/wpt.2026.264
+     🆔 OpenAlex: https://openalex.org/W7153972380
+     📝 Resumen: Anaerobic digested pig-farming wastewater was treated in 100 L raceway ponds by microalgae-bacteria consortia under uncontrolled outdoor conditions. Removal of ammonia, nitrate, nitrite, phosphate and...
+
+📖 Computational and Theoretical Chemistry (2 artículo(s))
+------------------------------------------------------------
+
+  1. The mechanism and kinetics of 2,2-diphenyl-1-picrylhydrazyl (DPPH) reactions in damaging protein and lipid models, and its suitability as a model for oxidative stress damage.
+     📅 Fecha: 2026-04-07
+     👥 Autores: Juan Raúl Alvarez-Idaboy
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.comptc.2026.115802
+     🆔 OpenAlex: https://openalex.org/W7151394026
+     📝 Resumen: Antioxidant assays based on 2,2-diphenyl-1-picrylhydrazyl (DPPH•) are widely used, yet their relevance to biologically relevant oxidants is often assumed rather than tested. Here, we evaluate DPPH• as...
+
+  2. Neutral and charged Fe130, Fe13+, and Fe13− magnetic clusters as activator species for carbon monoxide. A density functional theory analysis
+     📅 Fecha: 2026-04-03
+     👥 Autores: Patricio Limon; Alan Miralrio; Rodolfo Gómez‐Balderas; Miguel Castro
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.comptc.2026.115801
+     🆔 OpenAlex: https://openalex.org/W7148249316
+
+📖 ACS Omega (1 artículo(s))
+------------------------------------------------------------
+
+  1. Sustainable Biocontrol of Agave Vascular Wilt Using an Inactivated Mycelial Formulation from the Mangrove Endophyte Talaromyces islandicus M31
+     📅 Fecha: 2026-04-21
+     👥 Autores: Albert D. Patiño; Javier Plasencia; Sandip Kumar Das; Shabnam Hematian; Tania Raymundo; Carmina Montiel; Ricardo Valenzuela; Mario Figueroa
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acsomega.6c01311
+     🆔 OpenAlex: https://openalex.org/W7155061553
+     📝 Resumen: The genus Fusarium comprises several plant pathogenic species, some of which are etiological agents of vascular wilt in agave plants, inducing systemic necrosis across the roots, caudex (cone), and fo...
+
+📖 Journal of Molecular Structure (3 artículo(s))
+------------------------------------------------------------
+
+  1. Designing polypharmacological CuII-salal complexes (First generation´s casiopeinas): The role of substituent-driven electronic modulation in cancer cell activity
+     📅 Fecha: 2026-04-17
+     👥 Autores: Adrián Espinoza-Guillén; Alejandro Nava Sierra; Andrea Beléndez; Eduardo Gabriel Guzmán‐López; Diego Martínez-Otero; Luis Felipe Hernández‐Ayala; Miguel Reina; Lena Ruíz-Azuara
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.146298
+     🆔 OpenAlex: https://openalex.org/W7154687525
+
+  2. Improved corrosion inhibition through electrical double-layer adducts at the interface of aluminum-silicon alloy using tetracycline: DFT and experiment
+     📅 Fecha: 2026-04-08
+     👥 Autores: Aldo Hernández Ramírez; Eduardo Daniel Tecuapa-Flores; Hernández J. Guadalupe; Jayanthi Narayanan; David Turcio-Ortega; José Federico Chávez Alcalá; Alfredo Hernández Herrera
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.146195
+     🆔 OpenAlex: https://openalex.org/W7151925594
+
+  3. Synthesis and multi-technique characterization of a new bis-indole and its erbium-promoted derivatization: Theoretical and experimental approaches
+     📅 Fecha: 2026-04-09
+     👥 Autores: Cristhian Eduardo Maciel-Flores; Jaime Gustavo Rodríguez-Zavala; Marcos Flores-Álamo; José J. N. Segoviano-Garfias; María de los Ángeles Mendoza; Egla Yareth Bivián-Castro
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.146215
+     🆔 OpenAlex: https://openalex.org/W7152641447
+
+📖 American Journal of Medical Genetics Part B: Neuropsychiatric Genetics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Genetic Risk and High Burden of Depression and Suicide in the Maya‐Mestizo Population of Yucatán, México
+     📅 Fecha: 2026-04-12
+     👥 Autores: Marta Menjívar; Erandi Bravo; Margarita Rivera‐Balancan; Barbara Itzel Peña‐Espinoza
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/ajmg.b.70017
+     🆔 OpenAlex: https://openalex.org/W7153876940
+     📝 Resumen: Major depression and suicide are critical public health concerns, particularly in underrepresented populations with unique genetic and sociocultural contexts. The Maya-mestizo population presents the ...
+
+📖 Applied Biosciences (1 artículo(s))
+------------------------------------------------------------
+
+  1. Effect of Feeding Lactic Acid Bacteria from Agave in Caenorhabditis elegans Lifespan, Heat Shock and Acute Oxidative Stress
+     📅 Fecha: 2026-04-02
+     👥 Autores: Vania Lizett Lucas-Hernández; Liliana Lugo‐Zarate; Diana Patricia Olivo-Ramírez; Estefani Yaquelin Hernández Cruz; José Pedraza‐Chaverrí; Angélica Saraí Jiménez‐Osorio
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/applbiosci5020027
+     🆔 OpenAlex: https://openalex.org/W7148451030
+     📝 Resumen: The food industry has a strong interest in lactic acid bacteria (LAB) because of their probiotic potential and health advantages. LAB have been previously isolated from pulque and agave sap, showing a...
+
+📖 Molbank (1 artículo(s))
+------------------------------------------------------------
+
+  1. 1-Phenyl-4-p-tolyl-[1,2,3]triazole
+     📅 Fecha: 2026-04-08
+     👥 Autores: Eder Y. Nolasco-Terrón; David Gómez–Colín; Nelly González‐Rivas; Diego Martínez-Otero; Erick Cuevas‐Yáñez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/m2160
+     🆔 OpenAlex: https://openalex.org/W7151785175
+     📝 Resumen: 1-Phenyl-4-p-tolyl-[1,2,3]triazole was obtained via a CuAAC reaction involving phenyl azide and 1-ethynyl-4-methylbenzene. The NMR spectra of the compound are discussed, and its crystal structure was ...
+
+📖 Polyhedron (1 artículo(s))
+------------------------------------------------------------
+
+  1. A visible-light photocatalyst for removal of dyes from water based on a Cu(II) coordination polymer built with 1,1′-cyclobutanedicarboxylate and 1,2-bis-(4-pyridylethane)
+     📅 Fecha: 2026-04-08
+     👥 Autores: Gustavo M. Sifuentes-Pérez; Víctor Sánchez‐Mendieta; Alan Peñaloza‐Garduño; Diego Martínez-Otero; Dora Alicia Solís-Casados; Jonathan Jaramillo‐García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.poly.2026.118145
+     🆔 OpenAlex: https://openalex.org/W7151765401
+
+📖 Gut Microbes (1 artículo(s))
+------------------------------------------------------------
+
+  1. Human fecal transplantation from stunted children promotes metabolic dysfunction in mice fed with a high-fat and high-fructose corn syrup diet
+     📅 Fecha: 2026-04-02
+     👥 Autores: Fernanda Valdez-Palomares; Lilia Guadalupe Noriega; Dana Reyes-Romo; Samuel Canizales‐Quinteros; Rafael Nambo‐Venegas; Citlaltepetl Salinas‐Lara; Armando R Tovar-Palacio; Marta Menjívar; Barbara Itzel Peña‐Espinoza; Guadalupe Ortiz; Berenice Palacios‐González
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1080/19490976.2026.2651984
+     🆔 OpenAlex: https://openalex.org/W7148629595
+     📝 Resumen: Stunting, or impaired child growth due to poor nutrition and infections, is characterized by a low height-for-age and affects 48%-56% of school-aged children worldwide. It is associated with later wei...
+
+📖 Atmosphere (1 artículo(s))
+------------------------------------------------------------
+
+  1. Comparative Assessment of PM2.5-Bound PAHs in Two Port Areas: Preliminary Identification of Possible Sources and Health Risk Analysis
+     📅 Fecha: 2026-04-22
+     👥 Autores: Martha Leyte‐Lugo; Erick Beristain-Montiel; Salvador Reynoso-Cruces; Harry Álvarez‐Ospina
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/atmos17050427
+     🆔 OpenAlex: https://openalex.org/W7155180696
+     📝 Resumen: Particulate matter is a significant component of air pollutants, especially PM2.5-bound polycyclic aromatic hydrocarbons (PAHs), due to multiple toxicological effects on organisms. In this study, the ...
+
+📖 Ciencia Nicolaita (1 artículo(s))
+------------------------------------------------------------
+
+  1. Transcriptional interplay between gibberellic acid and jasmonic acid modulates root growth in Arabidopsis thaliana
+     📅 Fecha: 2026-04-15
+     👥 Autores: Ernesto Vázquez-Chimalhua; Pedro Iván Huerta‐Venegas; Tzvetanka D. Dinkova; León Francisco Ruíz‐Herrera; Javier Raya‐González; José López‐Bucio
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.35830/cn.vi96.865
+     🆔 OpenAlex: https://openalex.org/W7154454816
+     📝 Resumen: Phytohormones integrate environmental cues to fine-tuning growth and developmental processes. Positive and negative feedbacks enable signal transduction responses to every signaling molecule and their...
+
+📖 The minerals, metals & materials series (1 artículo(s))
+------------------------------------------------------------
+
+  1. Implementation of Tempering to Obtain an Experimental Dual-Phase Steel
+     📅 Fecha: 2026-04-01
+     👥 Autores: J. Tapia-Juárez; Octavio Vázquez–Gómez; P. Garnica-González; Héctor Javier Vergara–Hernández; I. Reyes-Chaparro; Monserrat Sofía López-Cornejo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/978-3-032-13828-6_138
+     🆔 OpenAlex: https://openalex.org/W7133214758
+
+📖 Inorganica Chimica Acta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Copper-muconate-1,10-phenanthroline coordination polymers as capable visible-light catalysts for the removal of organic dyes from water
+     📅 Fecha: 2026-04-16
+     👥 Autores: Marlen L. González-Garibay; Víctor Sánchez‐Mendieta; Alan Peñaloza‐Garduño; Itzel Dionisio-de la Rosa; Diego Martínez-Otero; Luis D. Rosales‐Vázquez; Antonio Téllez‐López; Jonathan Jaramillo‐García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ica.2026.123227
+     🆔 OpenAlex: https://openalex.org/W7154574092
+
+📖 Reactions (1 artículo(s))
+------------------------------------------------------------
+
+  1. Effect of Partial Co and Fe Substitution on LaFeO3@C, LaCoO3@C Catalysts in the Oxidation of Furfural
+     📅 Fecha: 2026-04-09
+     👥 Autores: Diego Luis Cornejo Díaz; Dana Arias; J.N. Díaz de León; Ana Belén Dongil; Laura Martínez Quintana; Néstor Escalona; Gina A. Pecchi; Carla Herrera; Catherine Sepúlveda
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/reactions7020028
+     🆔 OpenAlex: https://openalex.org/W7153296428
+     📝 Resumen: Pure LaFeO3@C and LaCoO3@C and substituted LaFe1-xCoxO3 and LaCo1-xFexO3 perovskites (x = 0.10; 0.30) were used as catalysts for the liquid-phase oxidation of furfural at 150 °C and 30 bar of O2 press...
+
+📖 Talanta (1 artículo(s))
+------------------------------------------------------------
+
+  1. A novel approach for determining organochlorine pesticides in atmospheric samples collected on polyurethane foam based on thermal desorption and resorption processes: design, validation, and application
+     📅 Fecha: 2026-04-18
+     👥 Autores: Alejandro NÚÑEZ VILCHIS; León Manuel García y Espinosa de los Reyes; Omar Amador-Muñóz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.talanta.2026.129863
+     🆔 OpenAlex: https://openalex.org/W7154838197
+     📝 Resumen: Organochlorine pesticides (OCPs) in the air represent a risk to human health and other organisms. Their determination must involve methodologies that do not generate additional pollutants. This study ...
+
+📖 Hydrogen (1 artículo(s))
+------------------------------------------------------------
+
+  1. An Empirical Model of the Kinetics of Hydrogen-Induced Cracking in API 5L Steel: Part 1
+     📅 Fecha: 2026-04-27
+     👥 Autores: D. Rivas; Manuel Alejandro Beltrán Zúñiga; Jorge Luis González-Velázquez; Gabriel Sepúlveda-Cervantes; Hector Javier Dorantes-Rosales; Dario A. Sigala-Garcia; Suset Santana-Hernández
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/hydrogen7020057
+     🆔 OpenAlex: https://openalex.org/W7160130357
+     📝 Resumen: An empirical model of the kinetics of Hydrogen-Induced Cracking (HIC) in API 5L steels was derived using the best-fit equation for experimental data obtained from cathodic charging tests. The model re...
+
+📖 Journal of South American Earth Sciences (1 artículo(s))
+------------------------------------------------------------
+
+  1. An early Classic evaporite layer in northern Maya Lowlands: Stratigraphic evidence for extreme aridity and hydrological isolation
+     📅 Fecha: 2026-04-30
+     👥 Autores: Haydar B Martinez-Dyrzo; Priyadarsi Debajyoti Roy; Benjamin Keenan; Irma Gabriela Vargas-Martínez; Patricia Girón-García; Alan U. Loredo-Jasso; J. Francisco Gómez-García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jsames.2026.106093
+     🆔 OpenAlex: https://openalex.org/W7160118430
+     📝 Resumen: An evaporite layer in sedimentary archive of Lake Kaná (ca. 1715 -1601 cal yr BP) suggested hydroclimatic stress in eastern Yucatán Peninsula (Mexico) during the early Classic Period. Environmental co...
+
+📖 International Journal of Biological Macromolecules (1 artículo(s))
+------------------------------------------------------------
+
+  1. Radiation-grafted poly(acrylic acid) on bacterial nanocellulose scaffolds modulates human adipose-derived stem cell morphology, proliferation, and extracellular matrix expression
+     📅 Fecha: 2026-04-15
+     👥 Autores: Aurora Rodríguez-Martínez; Alejandro Elizalde-Cárdenas; Aleida Núñez Ruiz; Roxana Olguín‐Alor; Gloria Soldevila; Gerardo Leyva Gómez; Israel Alfonso Núñez Tapia; Alfredo Maciel Cerda; Rosa María Ribas‐Aparicio; Maykel González‐Torres
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.152031
+     🆔 OpenAlex: https://openalex.org/W7154460977
+     📝 Resumen: Bacterial nanocellulose (BNC) is a promising biomaterial for wound healing due to its nanofibrillar architecture and high biocompatibility. In this study, BNC was produced using mango pulp waste as an...
+
+📖 Sustainability (1 artículo(s))
+------------------------------------------------------------
+
+  1. Recent Advances in the Use of Botanical Extracts from Jatropha Species for the Sustainable Control of Insect Pests: A Systematic Review and Meta-Analysis
+     📅 Fecha: 2026-04-14
+     👥 Autores: Armando Valdez‐Ramírez; María Eugenia de la Torre-Hernández; Antonio Flores Macías; Rodolfo Figueroa‐Brito; Juan Ramírez-Zamora; Joel Daniel Castañeda-Espinoza; Miguel Ángel Ramos-López; Brisceyda Arce-Bojórquez; Marisol Montoya-Moreno; Karla Paola Gutiérrez-Castro; José Natividad Moreno-Zazueta; Sofía Esmeralda Madueña-Angulo; Saul Armando Beltrán-Ontiveros; Daniel Diaz
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/su18083870
+     🆔 OpenAlex: https://openalex.org/W7154319858
+     📝 Resumen: The use of botanical extracts derived from Jatropha spp. offers a sustainable alternative for controlling insect pests, thereby reducing reliance on synthetic chemical insecticides. A systematic revie...
+
+📖 Clinical Nutrition (1 artículo(s))
+------------------------------------------------------------
+
+  1. Omics-based molecular signatures of adrenal, kidney, and lung development in male rat offspring exposed to maternal protein restriction
+     📅 Fecha: 2026-04-10
+     👥 Autores: Matheus Naia Fioretto; Marcel Rodrigues Ferreira; Gabriel Henrique Caxali; Patrick Vieira de Souza; Flávia Alessandra Maciel; Isabelle Tenori Ribeiro; Luísa Annibal Barata; Ana Lívia V. Silvério; Marina Pereira Pires; Lucas Sobrinho Lemos; Renato Mattos; Flávia Karina Delella; Wellerson Rodrigo Scarano; Elena Zambrano; Luís Antônio Justulin
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.clnu.2026.106656
+     🆔 OpenAlex: https://openalex.org/W7153040059
+     📝 Resumen: BACKGROUND AND AIMS: Maternal malnutrition remains a global social and public health challenge, with long-lasting effects on offspring's health, as proposed by the Developmental Origins of Health and ...
+
+📖 Polysaccharides (1 artículo(s))
+------------------------------------------------------------
+
+  1. Optimization of the Mechanical Isolation Process of Mucilage from Chia Seeds (Salvia hispanica L.): Physicochemical, Morphological, and Rheological Characterization
+     📅 Fecha: 2026-4-11
+     👥 Autores: Frida R. Cornejo-García; Ricardo M. González-Reza; Isela Rojas-Molina; Adriana Rojas-Molina; José L. Sánchez-Millán; Carlos T. Quirino-Barreda; Elsa Gutiérrez-Cortez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/polysaccharides7020045
+     📝 Resumen: This study aimed to evaluate how hydration temperature, rotational speed, and screw restriction influence the extraction efficiency, physicochemical characteristics, and monosaccharide composition of ...
+
+📖 Latin american journal of clinical sciences and medical technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Systematization of Experiences in the Approach to Care in Type 2 Diabetes in the Mayan Population
+     📅 Fecha: 2026-4-30
+     👥 Autores: Julio César Lara-Riegos; Antonio Vicente Yam-Sosa; Mario Alberto Ramírez-Camacho; Miguel Güémez-Pineda; Gloria Uicab-Pool; Margarita Zarco-Salgado; Ligia Vera-Gamboa
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.34141/ljcs2404497
+     📝 Resumen: Introduction. Type 2 diabetes (T2D) is a multi-causal disease that requires approaches from various dimensions: biological, psychological, social, and cultural. Health is not only a bionatural process...

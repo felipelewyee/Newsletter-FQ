@@ -1,16 +1,18 @@
-
-🔎 Buscando artículos para 2026-02
-
-🔍 Buscando en PubMed para 2026-02...
-⏭️  Se omitieron 9 artículos de PubMed cuya fecha canónica no corresponde a 2026-02.
-✅ Encontrados 18 artículos en PubMed.
-🔍 Buscando en OpenAlex para 2026-02...
-❌ Error en OpenAlex: 429 Client Error: Too Many Requests for url: https://api.openalex.org/institutions?filter=display_name.search%3AUniversidad+Nacional+Aut%C3%B3noma+de+M%C3%A9xico&per-page=10
-📚 Revisa manualmente: https://repositorio.unam.mx
-✅ Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_02.csv
+2026-12-20 23:19:40,997 - INFO - Buscando artículos para 2026-02
+2026-12-20 23:19:40,998 - INFO - [PubMed] Buscando artículos para 2026-02...
+2026-12-20 23:19:44,229 - INFO - [PubMed] Omitidos 9 artículos fuera de 2026-02.
+2026-12-20 23:19:44,229 - INFO - [PubMed] Encontrados 18 artículos.
+2026-12-20 23:19:44,231 - INFO - [OpenAlex] Buscando artículos para 2026-02...
+2026-12-20 23:19:45,647 - INFO - [OpenAlex] Encontrados 37 artículos.
+2026-12-20 23:19:45,650 - INFO - [CrossRef] Buscando artículos para 2026-02...
+2026-12-20 23:19:50,666 - INFO - [CrossRef] Encontrados 21 artículos.
+2026-12-20 23:19:50,670 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-20 23:19:50,673 - INFO - Eliminados 25 duplicados del mismo mes.
+2026-12-20 23:19:50,673 - INFO - Omitidos 4 artículos ya registrados en meses anteriores.
+2026-12-20 23:19:50,676 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_02.csv
 
 ================================================================================
-📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026-02
+📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 February
 ================================================================================
 
 
@@ -45,6 +47,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.3390/pharmaceutics18020249
      🆔 PMID: 41754990
+     📝 Resumen: Background: Nanoparticles are a promise for wound-healing therapies. However, its lack of efficacy/safety represents a real challenge for therapeutic use. Objectives: To overcome these problems, the e...
 
 📖 Marine drugs (1 artículo(s))
 ------------------------------------------------------------
@@ -56,17 +59,6 @@
      🔗 DOI: https://doi.org/10.3390/md24020068
      🆔 PMID: 41745471
      📝 Resumen: This study explores the taxonomic diversity, metabolic profile, and bioactivity of marine-derived actinomycetes isolated from sediments collected off the coast of Lisbon and Setúbal Peninsula, Portuga...
-
-📖 Conservation physiology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Osmoregulation and hypoxia tolerance in the cenote isopod
-     📅 Fecha: 2026-02-17
-     👥 Autores: Jorge Arturo Vargas-Abúndez; Carlos Rosas; Kurt Paschke; Claudia Caamal-Monsreal; Gabriela Rodríguez Fuentes; Fernando Diaz; Ana Denisse Re Araujo; Maite Mascaró; Efraín M Chávez Solís
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1093/conphys/coag009
-     🆔 PMID: 41710799
-     📝 Resumen: Groundwater systems of the Yucatan Peninsula form one of the world's most intricate aquifer systems, supporting a unique and ecologically essential subterranean fauna. The physiological capacities of ...
 
 📖 The Journal of chemical physics (1 artículo(s))
 ------------------------------------------------------------
@@ -88,7 +80,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1099/mgen.0.001645
      🆔 PMID: 41697755
-     📝 Resumen: Global dissemination of emergent multidrug-resistant (MDR)...
+     📝 Resumen: Global dissemination of emergent multidrug-resistant (MDR) Salmonella Infantis (ESI) is of great public health concern. ESI exhibits increased virulence and MDR phenotypes, features conferred by a con...
 
   2. Phylogenomic and phenotypic profiling of carbapenem-resistant
      📅 Fecha: 2026-Feb
@@ -96,7 +88,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1099/mgen.0.001639
      🆔 PMID: 41661184
-     📝 Resumen: Carbapenem resistance in...
+     📝 Resumen: Carbapenem resistance in Pseudomonas aeruginosa is a growing public health concern. Multiple mechanisms of antimicrobial resistance have been described. While surveillance often focuses on carbapenema...
 
 📖 Communications biology (1 artículo(s))
 ------------------------------------------------------------
@@ -118,7 +110,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1002/fsn3.71486
      🆔 PMID: 41648642
-     📝 Resumen: Ginsenoside Rg1 (GRg1), a major bioactive component of...
+     📝 Resumen: Ginsenoside Rg1 (GRg1), a major bioactive component of Panax ginseng, exhibits potent antioxidant, anti-inflammatory, and neuroprotective properties, positioning it as a promising therapeutic agent in...
 
 📖 Analytical chemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -130,28 +122,6 @@
      🔗 DOI: https://doi.org/10.1021/acs.analchem.5c05489
      🆔 PMID: 41637651
      📝 Resumen: An innovative method, termed FRAP/ABTS-SIA, was developed to simultaneously integrate the FRAP and ABTS antioxidant assays within a single sequential injection analysis (SIA) system with spectrophotom...
-
-📖 Health science reports (1 artículo(s))
-------------------------------------------------------------
-
-  1. Peripheral Blood Skin-Homing T Cells Define Immunological Endotypes in Atopic Dermatitis: A Case-Control Study in a Mexican Population.
-     📅 Fecha: 2026-Feb
-     👥 Autores: Zumaya-Pérez Luis Carlos; Velázquez-Sámano Guillermo; Velasco-Medina Andrea Aida; Garza-Velasco Raúl; Rangel-Castañeda Itzia Azucena; Moreno-Eutimio Mario Adán; Pastelin-Palacios Rodolfo
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1002/hsr2.71726
-     🆔 PMID: 41608367
-     📝 Resumen: Atopic dermatitis (AD) is a chronic inflammatory skin disease with marked immunological heterogeneity. T-cell subsets expressing CLA, CCR4, and CCR10 are involved in skin inflammation, but their frequ...
-
-📖 Microbiology resource announcements (1 artículo(s))
-------------------------------------------------------------
-
-  1. Complete genomes of three endophytic
-     📅 Fecha: 2026-Feb-12
-     👥 Autores: Martha Giles-Gómez; Diego Guerrero Corona; Elizabeth Martínez García; Francisco Bolívar; Adelfo Escalante
-     🌐 Fuente: PubMed
-     🔗 DOI: https://doi.org/10.1128/mra.01351-25
-     🆔 PMID: 41589857
-     📝 Resumen: We report the complete genome sequences of three endophytic...
 
 📖 Cell stress & chaperones (1 artículo(s))
 ------------------------------------------------------------
@@ -195,7 +165,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1002/mrc.70065
      🆔 PMID: 41285422
-     📝 Resumen: The hydroethanolic extract obtained from the seeds of Annona diversifolia Saff (Annonaceae) fruits was analyzed to obtain a new cycloheptapeptide, called papaucin (1) or cyclo(-Pro...
+     📝 Resumen: The hydroethanolic extract obtained from the seeds of Annona diversifolia Saff (Annonaceae) fruits was analyzed to obtain a new cycloheptapeptide, called papaucin (1) or cyclo(-Pro1-Val2-Ile3-Thr4-Asn...
 
 📖 Journal of inorganic biochemistry (1 artículo(s))
 ------------------------------------------------------------
@@ -206,4 +176,351 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1016/j.jinorgbio.2025.113113
      🆔 PMID: 41187392
-     📝 Resumen: This study explores the structural, electronic, and biological properties of ten copper(II) complexes with Schiff bases (N,N'-bis(5,5'-R-salicylidene)-1,4-butanediamine)) ([Cu...
+     📝 Resumen: This study explores the structural, electronic, and biological properties of ten copper(II) complexes with Schiff bases (N,N'-bis(5,5'-R-salicylidene)-1,4-butanediamine)) ([Cu2(MeO-L1)2], [Cu2(Me-L2)2...
+
+📖 Journal of Computational Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Chemical Information From the Ehrenfest Force Field Based on Reduced Density Matrix Functional Theory
+     📅 Fecha: 2026-02-13
+     👥 Autores: Aldo J. Mortera-Carbonell; Jesús Hernández‐Trujillo; Evelio Francisco; Ángel Martín Pendás
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/jcc.70331
+     🆔 OpenAlex: https://openalex.org/W7128778500
+     📝 Resumen: The Ehrenfest force (EhF) field, which acts on the electron distribution of molecules, offers a force-based framework to probe chemical bonding beyond conventional energy or orbital perspectives. Howe...
+
+📖 Advanced Synthesis & Catalysis (1 artículo(s))
+------------------------------------------------------------
+
+  1. Copper‐Catalyzed Markovnikov Hydroboration of Alkenes via Hydrogen Atom Transfer (MHAT)
+     📅 Fecha: 2026-02-03
+     👥 Autores: Antonio Torres-Calis; Juventino J. García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/adsc.70286
+     🆔 OpenAlex: https://openalex.org/W7128080013
+     📝 Resumen: The synthesis of organoboron compounds is continually improving due to their relevance as intermediates in the construction of diverse fine chemicals. Among the different strategies used, direct hydro...
+
+📖 Journal of Heterocyclic Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. A Straightforward Synthesis of N‐Substituted Amino Acid Steroid Lactones via Pd‐Catalyzed Three‐Component Reactions of Steroid Enol Ethers, Glyoxylic Acid, and Anilines
+     📅 Fecha: 2026-02-24
+     👥 Autores: William H. García‐Santos; Felix E. Hernandez‐Perez; Martín A. Iglesias‐Arteaga
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/jhet.70179
+     🆔 OpenAlex: https://openalex.org/W7134202136
+     📝 Resumen: The Pd‐catalyzed [3 + 2] inverted demand cycloaddition between in situ‐generated α‐iminocarboxylic acids and steroid enol ethers led to a single diastereomer of amino acid steroid lactones. The combin...
+
+📖 Sin revista (1 artículo(s))
+------------------------------------------------------------
+
+  1. De los aceites vegetales a biocombustibles: Empleo de materiales tipo zeolitas como soportes en catalizadores
+     📅 Fecha: 2026-02-16
+     👥 Autores: Isaac Nava Bravo; Rogelio Cuevas; Luis Enrique Miranda González; Jorge Ramírez Solís
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.22201/iim.rma.2026.8.173
+     🆔 OpenAlex: https://openalex.org/W7131124245
+     📝 Resumen: El hidrotratamiento (HT) de aceites vegetales ha captado gran interés de la comunidad científica como respuesta sostenible ante el desafío de la dependencia mundial de los combustibles fósiles y al in...
+
+📖 Biocatalysis and Agricultural Biotechnology (1 artículo(s))
+------------------------------------------------------------
+
+  1. The light side of Fusarium as an added-value enzymes producer
+     📅 Fecha: 2026-02-06
+     👥 Autores: Esmeralda Martínez-Torres; Javier Plasencia; Carmina Montiel
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.bcab.2026.103956
+     🆔 OpenAlex: https://openalex.org/W7127982336
+     📝 Resumen: The fungal genus Fusarium comprises many pathogenic species responsible for various plant diseases, including agave and tomato wilt, corn rot, and wheat head blight. These maladies have a significant ...
+
+📖 Journal of Molecular Liquids (1 artículo(s))
+------------------------------------------------------------
+
+  1. A novel rheological strategy to determine the critical solution temperature
+     📅 Fecha: 2026-02-14
+     👥 Autores: D. Pitalúa Calleja; A. Rosas-Aburto; Francesco Picchioni; Camiel H. C. Janssen
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.molliq.2026.129380
+     🆔 OpenAlex: https://openalex.org/W7128919972
+     📝 Resumen: This work presents a novel rheological strategy to determine more accurately and precisely the critical solution temperature of a mixture. The strategy uses the ratio between the loss and the elastic ...
+
+📖 Journal of Chromatography A (1 artículo(s))
+------------------------------------------------------------
+
+  1. Advances in sample preparation techniques for chromatographic analysis of personal care products and their metabolites in human biological matrices: A critical review
+     📅 Fecha: 2026-02-01
+     👥 Autores: José de Jesús Olmos-Espejel; Jerónimo Cabrera‐Peralta; Araceli Peña‐Álvarez; Irán Ocaña-Ríos
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.chroma.2026.466763
+     🆔 OpenAlex: https://openalex.org/W7127038432
+     📝 Resumen: The extensive use of personal care products (PCPs) - including preservatives, UV filters, insect repellents, antimicrobials, and synthetic musks - has led to widespread human exposure, making them con...
+
+📖 Journal of Chemical Education (1 artículo(s))
+------------------------------------------------------------
+
+  1. FindLab! A Game of Sharp Eyes and Lab Knowledge
+     📅 Fecha: 2026-02-23
+     👥 Autores: Astrid Pérez-Acosta; Reynaldo Villanueva-Enríquez; Miguel Reina
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01127
+     🆔 OpenAlex: https://openalex.org/W7131118792
+     📝 Resumen: FindLab! is an engaging and competitive educational board game designed to develop observational skills and reinforce laboratory knowledge among chemistry students. The game challenges players to quic...
+
+📖 Metallurgical Research & Technology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Numerical and dimensional analysis of slag emulsification due to bottom gas injection in ladles
+     📅 Fecha: 2026-02-05
+     👥 Autores: Marco Aurelio Ramirez-Argaez; Ana L. Gomez-Rodriguez; Alberto N. Conejo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1051/metal/2025128
+     🆔 OpenAlex: https://openalex.org/W7128045162
+     📝 Resumen: Bottom gas injection in ladle metallurgy is an important method to improve mixing, which in turn promotes more homogeneous chemical composition and heat distribution of the slag/metal system which can...
+
+📖 Chemical Thermodynamics and Thermal Analysis (1 artículo(s))
+------------------------------------------------------------
+
+  1. CMC range determination by the second derivative of the Gibbs adsorption equation
+     📅 Fecha: 2026-02-07
+     👥 Autores: Miguel Gonzalo Arenas-Quevedo; Jesús Gracia Fadrique; José L. López-Cervantes
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ctta.2026.100281
+     🆔 OpenAlex: https://openalex.org/W7128294086
+     📝 Resumen: The purpose of this work is to develop a reproducible method to determine the critical micelle concentration (CMC) interval in surfactant solutions, eliminating the need for observer-dependent data se...
+
+📖 Bioresource Technology Reports (1 artículo(s))
+------------------------------------------------------------
+
+  1. 3D-printed alginate-based biocatalysts enable efficient myrosinase immobilization for sulforaphane production
+     📅 Fecha: 2026-02-27
+     👥 Autores: Emiliano González-Aguilar; Ángel Tlacaelel Ortiz‐Manzano; Iván Hazael Bello-Cortés; Gabriela García‐Cerón; Vanessa Vallejo‐Becerra; Miquel Gimeno; Roeb García‐Arrazola
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.biteb.2026.102660
+     🆔 OpenAlex: https://openalex.org/W7131623823
+     📝 Resumen: Sulforaphane (SFN) is a biologically active isothiocyanate recognized by the U.S. National Cancer Institute as one of the most promising anticancer compounds. This study presents the first direct comp...
+
+📖 Hormones and Behavior (1 artículo(s))
+------------------------------------------------------------
+
+  1. Hormonal regulation of androgen, estrogen receptor-α, and progesterone receptor expression in the adult male rabbit brain
+     📅 Fecha: 2026-02-25
+     👥 Autores: Beatriz Molina; Karina Hernández‐Ortega; Laura Noemi Hernández-Lúa; Gabriela González‐Mariscal; Ignacio Camacho‐Arroyo
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.yhbeh.2026.105903
+     🆔 OpenAlex: https://openalex.org/W7131433904
+     📝 Resumen: Sex hormones regulate a broad range of brain functions beyond reproduction via specific receptors, whose expression can be modulated by hormones. However, the regulation of sex hormone receptors acros...
+
+📖 Archives of Medical Research (1 artículo(s))
+------------------------------------------------------------
+
+  1. Role of Bisphenol A and its Analogues on Epigenetics and their Impact on the Developmental Origins of Female and Male Reproductive Disorders
+     📅 Fecha: 2026-02-05
+     👥 Autores: Alejandra Martínez‐Ibarra; Luis Daniel Martínez‐Razo; Miguel Morales-Pacheco; Ignacio González‐Sánchez; Mauricio Rodríguez‐Dorantes; Marco Antonio Cerbón
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.arcmed.2026.103380
+     🆔 OpenAlex: https://openalex.org/W7127573838
+
+📖 Frontiers in Chemical Biology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Design, synthesis, reactivity, and biological activity of nitroimidazole derivatives and their copper(II) coordination compounds
+     📅 Fecha: 2026-02-05
+     👥 Autores: Walter Fugarolas-Gómez; Lorena Reyes-Carmona; Bruno Landeros‐Rivera; Argelia Almaguer‐Flores; Norah Barba Behrens
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3389/fchbi.2025.1736242
+     🆔 OpenAlex: https://openalex.org/W7127908707
+     📝 Resumen: In the last 60 years, the broad spectrum of activity of nitroimidazole derivatives against anaerobic bacteria, parasites, and protozoa has permitted their use as the first choice of treatment for many...
+
+📖 G3 Genes Genomes Genetics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Chromosome-level assembly and phylophenetic insights of Cladosporium oxysporum A3.I.1, a fungus with the ability to degrade polyurethane polymers
+     📅 Fecha: 2026-02-26
+     👥 Autores: Ayixón Sánchez‐Reyes; Itzayana Chavarría-Quintanilla; Martín Vargas‐Suárez; Miguel A. Cevallos; Itzel Gaytán; Herminia Loza‐Tavera
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1093/g3journal/jkag025
+     🆔 OpenAlex: https://openalex.org/W7131649966
+     📝 Resumen: Notwithstanding the ecological significance of the Cladosporium genus, which includes several cosmopolitan fungi reported as saprobes, plant pathogens, and causes of allergic and cutaneous diseases in...
+
+📖 Archives of Biochemistry and Biophysics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Unlocking ferroptosis: A novel link between triple-negative breast cancer and immune regulation
+     📅 Fecha: 2026-02-07
+     👥 Autores: Laura Montero; Alfredo Cruz‐Gregorio; Estefani Yaquelin Hernández Cruz; Edda Sciutto; Gladis Fragoso; José Pedraza‐Chaverrí
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.abb.2026.110760
+     🆔 OpenAlex: https://openalex.org/W7128402300
+     📝 Resumen: Breast cancer is the most diagnosed malignant tumor worldwide and remains the leading cause of cancer-related death among women. Among its subtypes, triple-negative breast cancer (TNBC) is the most ag...
+
+📖 Biopolymers (1 artículo(s))
+------------------------------------------------------------
+
+  1. Prolonged Release of IL ‐10 From Enzyme‐Mediated Poly‐ l ‐(Tyrosine‐ co ‐Phenylalanine) Nanocrystals Enhances Stability and Modulates Inflammatory Responses
+     📅 Fecha: 2026-02-03
+     👥 Autores: Fátima Landa‐Tencle; Carmen Guadalupe Hernández-Valencia; Fernando Guzmán-Lagunes; Carmina Montiel; Yoan Cuellar‐Entenza; Carlos Guerrero‐Sánchez; Steffi Stumpf; Stephanie Hoeppener; Ulrich S. Schubert; Yessica Eduviges Zamudio-Cuevas; Roberto Sánchez‐Sánchez; Miquel Gimeno
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1002/bip.70083
+     🆔 OpenAlex: https://openalex.org/W7127422834
+     📝 Resumen: Protease-catalyzed synthesis of a peptide composed of l-tyrosine and l-phenylalanine (2.2:1 M ratio) was achieved in a natural deep eutectic solvent (NADES) medium and subsequently employed to encapsu...
+
+📖 Food Chemistry Advances (1 artículo(s))
+------------------------------------------------------------
+
+  1. “Novel functional bar formulated with Amaranthus spp. and partially hydrolyzed guar gum improves metabolic and neurobehavioral alterations in a high-fat diet–induced obesity mouse model”
+     📅 Fecha: 2026-02-02
+     👥 Autores: Ehekatzin Garcia-Valdés; Verónica Edith Gallegos-Hernández; Maria‐del‐Carmen Silva‐Lucero; Ruth Bustamante‐García; Atonatiu Edmundo Gómez-Martínez; Ana María Vázquez-Alvarado; Mónica Rosalía Jaime-Fonseca; Patricia Vergara Aragón
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.focha.2026.101237
+     🆔 OpenAlex: https://openalex.org/W7127093277
+     📝 Resumen: • A novel amaranth–guar gum bar was developed as a functional food prototype. • The bar improved glucose and lipid profiles in high-fat diets–induced obese rats. • Demonstrated synergistic effects bet...
+
+📖 Materials Today Communications (1 artículo(s))
+------------------------------------------------------------
+
+  1. Modeling pitting corrosion in stainless steels: A comprehensive review
+     📅 Fecha: 2026-02-01
+     👥 Autores: J. Escobedo; FA Godínez; L.E. Muro; Rodrigo Montoya
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.mtcomm.2026.114806
+     🆔 OpenAlex: https://openalex.org/W7128693537
+     📝 Resumen: Pitting corrosion is a highly localized and aggressive degradation process that threatens the long-term reliability of stainless steels in service. Although pitting corrosion modeling has been reviewe...
+
+📖 Energy Conversion and Management (1 artículo(s))
+------------------------------------------------------------
+
+  1. Micro-combustion for thermophotovoltaic and thermoelectric systems: A review on stabilization and non-premixed modes
+     📅 Fecha: 2026-02-02
+     👥 Autores: L.E. Muro; Francisco A. Godínez; J. Escobedo; R Montoya
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.enconman.2026.121080
+     🆔 OpenAlex: https://openalex.org/W7127054144
+     📝 Resumen: Micro-thermophotovoltaic and micro-thermoelectric systems are miniature devices for portable power generation, proposed as alternatives to lithium batteries in applications requiring long-lasting ener...
+
+📖 Journal of Marine Science and Engineering (1 artículo(s))
+------------------------------------------------------------
+
+  1. Analyzing Land Use and Hydrological Influences on Metals and Nutrients Recorded in an Unconfined Coastal Karstic Aquifer, Yucatán Peninsula, México
+     📅 Fecha: 2026-02-28
+     👥 Autores: Raquel Iturria-Dawn; Flor Árcega-Cabrera; Elizabeth Lamas‐Cosío; Annie Tamalavage; Ismael Oceguera‐Vargas; José Quintero-Pérez; Herrera-Silveira Jorge
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.3390/jmse14050466
+     🆔 OpenAlex: https://openalex.org/W7132839323
+     📝 Resumen: Unconfined coastal karst aquifers are highly susceptible to contamination from anthropogenic activities, particularly in regions lacking adequate wastewater treatment. Their open hydrological structur...
+
+📖 Accounts of Chemical Research (1 artículo(s))
+------------------------------------------------------------
+
+  1. Thermodynamic Principles Behind Mechanisms and Reactivities: Hydrogen Atom Abstraction and Related Radical Reactions
+     📅 Fecha: 2026-02-17
+     👥 Autores: Martin Srnec; Daniel Bím; Mauricio Maldonado‐Domínguez; Zuzanna Wojdyła; Radek Fučík
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.accounts.5c00879
+     🆔 OpenAlex: https://openalex.org/W7129744688
+     📝 Resumen: ConspectusHydrogen atom abstraction (HAA) is one of the most pervasive radical reactions in biology and chemistry. It is central to enzymatic catalysis, respiration, and photosynthesis, and underpins ...
+
+📖 Clinical Rheumatology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Exploring the relationship between XDH gene variants and serum urate and xanthine dehydrogenase levels in gout
+     📅 Fecha: 2026-02-23
+     👥 Autores: Juan Alan Román-Olmos; Yessica Eduviges Zamudio-Cuevas; Karina Martínez‐Flores; Rolando Espinosa-Morales; Javier Fernández‐Torres
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s10067-026-08002-4
+     🆔 OpenAlex: https://openalex.org/W7131092923
+
+📖 Inorganica Chimica Acta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Molecular electrocatalysis of hydrogen peroxide reduction by copper(II) polyamine complexes: Electrochemical and DFT–QTAIM insights
+     📅 Fecha: 2026-02-07
+     👥 Autores: Janet Ocampo-Hernández; Ángel Mendoza; Gilberto Rocha Ortiz; Juan Pablo F. Rebolledo‐Chávez; Lillian G. Ramírez‐Palma; Fernando Cortés‐Guzmán; Marisela Cruz-Ramírez; Luís Ortiz-Frade
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ica.2026.123119
+     🆔 OpenAlex: https://openalex.org/W7128380381
+
+📖 Stem Cell Reviews and Reports (1 artículo(s))
+------------------------------------------------------------
+
+  1. The Impact of Large-Scale Expansion on the Functional Properties of Mesenchymal Stem Cells
+     📅 Fecha: 2026-02-06
+     👥 Autores: Guadalupe Antonio-Ríos; Rosa María Ribas‐Aparicio; Gerardo Leyva‐Gómez; Gloria Soldevila; Karla Alejandra Espinoza Dueñas; Cynthia Georgina Trejo-Iriarte; Maykel González‐Torres
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1007/s12015-026-11068-x
+     🆔 OpenAlex: https://openalex.org/W7127994821
+     📝 Resumen: Mesenchymal stem cells (MSCs) are highly valuable for their potential in cell therapy and tissue engineering because of their self-renewal, multilineage differentiation, and immunomodulatory capabilit...
+
+📖 Journal of Contaminant Hydrology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Multivariate assessment of groundwater contamination levels associated with saline intrusion processes in Mediterranean coastal aquifers
+     📅 Fecha: 2026-02-10
+     👥 Autores: Rebeca Álvarez Alonso; Pedro Agustín Robledo Ardila; Salud Deudero; Camilo Melo‐Aguilar; Carme Alomar; Fus Micheo; J.J. Durán; S. Pérez; Flor Árcega-Cabrera; Silvia Martínez Pérez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.jconhyd.2026.104877
+     🆔 OpenAlex: https://openalex.org/W7128547563
+     📝 Resumen: Groundwater in Mediterranean coastal aquifers supplies a large part of the demand for freshwater but is increasingly threatened by seawater intrusion and anthropogenic pollution. During the springs of...
+
+📖 Biotechnology Reports (1 artículo(s))
+------------------------------------------------------------
+
+  1. Comparative analysis of anti-MICA scFv affinities: Insights from three label-free biophysical methods and biological validation
+     📅 Fecha: 2026-02-28
+     👥 Autores: Karen Toledo‐Stuardo; Nicolás Fehring; Homero Gómez‐Velasco; Rodrigo Sierpe; Daniel Guerra Díaz; Douglas J. Matthies; Yuneisy Guerra; Fabiola González‐Herrera; Mauricio González; Ivo Campos; Samantha Tello; María José Garrido; Gonzalo Vásquez; Jose Rodríguez-Siza; Mauricio Vergara; Carolina Hager Ribeiro; Gerald Zapata‐Torres; Soledad Bollo; Enrique García‐Hernández; Denis Fuentealba; Norma A. Valdez‐Cruz; Claudia Altamirano; María Carmen Molina
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.btre.2026.e00955
+     🆔 OpenAlex: https://openalex.org/W7132832358
+     📝 Resumen: Antibody-antigen affinity is a key factor in the development of therapeutic antibodies, influencing candidate selection and their clinical efficacy. We used a combination of three label-free biophysic...
+
+📖 Journal of Food Process Engineering (1 artículo(s))
+------------------------------------------------------------
+
+  1. Instant Controlled Pressure Drop‐Assisted Extraction of Betalains From Dragon Fruit (
+                    <scp>
+                      <i>Hylocereus undatus</i>
+                    </scp>
+                    ) Peel
+     📅 Fecha: 2026-2-24
+     👥 Autores: Alma R. Martínez‐Ramos; Lucía Abadía‐García; Sandra Mendoza; Maritza Alonzo‐Macías; Anaberta Cardador‐Martínez; Silvia L. Amaya‐Llano
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1111/jfpe.70395
+     📝 Resumen: ABSTRACT The peel of the dragon fruit ( Hylocereus undatus ) is one of the most important sources of betalains, water‐soluble pigments with interesting biological and functional properties. Instant co...
+
+📖 Sensors (1 artículo(s))
+------------------------------------------------------------
+
+  1. Square Split-Ring Resonator as a Sensor for Detection of Nanoparticles in PVDF-Based Nanocomposites at Ultra-High Frequencies: MXenes and MoS2 Concentrations
+     📅 Fecha: 2026-2-4
+     👥 Autores: Jorge Simon; Jacobo Jimenez-Rodriguez; Emmanuel Hernandez-Gonzalez; Jose L. Alvarez-Flores; Walter A. Mata-Lopez; John A. Franco-Villafañe; J. R. Gomez-Rodriguez; Marco Cardenas-Juarez; Oscar F. Olea-Mejia; Ana L. Martinez-Hernandez; Carlos Velasco Santos
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/s26031028
+     📝 Resumen: The performance of a printed square split-ring resonator as a sensor for quantifying nanoparticle concentrations in PVDF-based nanocomposites was evaluated at UHF frequencies. The sensing mechanism wa...
+
+📖 ACS Omega (1 artículo(s))
+------------------------------------------------------------
+
+  1. Modeling and Simulation of a New Proposed System for the Elimination of Nitrogen Contained in Natural Gas
+     📅 Fecha: 2026-2-7
+     👥 Autores: Atl Victor Córdova-Quiroz; Victor Atl Córdova-Prieto; Bryand Javier García-Sigales; Claudia Alejandra Aguilar-Ucan; Miguel Ángel Ramírez-Elías; Mohamed Abatal; Carlos Montalvo Romero; Yuliana del Carmen Chablé-Herrera; Alberto Vázquez Martínez; Francisco Alberto Tamayo-Ordóñez; Alejandro Estrada-Baltazar; Raul Gonzalez-Garcia; Luis Jorge Perez-Reda; Juan Carlos Robles-Heredia
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1021/acsomega.5c11402
+
+📖 Cienciacierta (1 artículo(s))
+------------------------------------------------------------
+
+  1. Polímeros de coordinación y su aplicación en la detección de contaminantes
+     📅 Fecha: 2026-2-23
+     👥 Autores: Antonio Téllez López; Víctor Sánchez Mendieta
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.68038/x46mdn47
+     📝 Resumen: Los polímeros de coordinación (pcs) son compuestos metal-orgánicos que pueden sintetizarse a partir de iones metálicos (átomos centrales) y moléculas orgánicas (ligantes), generando una gran diversida...
+
+📖 ChemistrySelect (1 artículo(s))
+------------------------------------------------------------
+
+  1. Carbon Paste Electrode Developed From Recycled Manganese Oxide From Batteries and Its Application in the Electrochemical Detection of Paracetamol
+     📅 Fecha: 2026-02
+     👥 Autores: Gloria A. Cosco‐Salguero; Edgar Nagles; Jorge Angulo‐Cornejo; Luna C. Hurtado‐Murillo; John J. Hurtado
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/slct.202505822
+     📝 Resumen: ABSTRACT The reuse of used battery components promotes a circular economy and reduces the need to extract compounds from nature and the costs associated with designing new materials. This work reports...
