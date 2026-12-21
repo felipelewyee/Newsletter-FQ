@@ -61,7 +61,7 @@ class Config:
     URL_PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
     URL_OPENALEX = "https://api.openalex.org"
     URL_CROSSREF = "https://api.crossref.org"
-    URL_SCIENCEDIRECT = "https://api.elsevier.com/content/search/scidir"
+    URL_SCIENCEDIRECT = "https://api.elsevier.com/content/search/sciencedirect"
     URL_REPOSITORIO_UNAM = "https://repositorio.unam.mx"
     
     # --- Rutas de archivos ---
@@ -96,7 +96,7 @@ class Config:
     # --- API Key para ScienceDirect (opcional) ---
     # Obtén una API key gratuita en: https://dev.elsevier.com/
     # Descomenta y añade tu key si tienes una
-    SCIENCEDIRECT_API_KEY = None  # "tu_api_key_aqui"
+    SCIENCEDIRECT_API_KEY = "cf02bab29076be787b380b342f8e0e7"  # "tu_api_key_aqui"
     
     # --- Configuración de logging ---
     LOG_FORMAT = "%(asctime)s - %(levelname)s - %(message)s"
@@ -1166,22 +1166,26 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             Dict: Parámetros para la consulta
         """
-        # Formatear la fecha como YYYY-MM
-        fecha_str = f"{año}-{mes:02d}"
+        # Formatear la fecha como YYYY-MM-DD para el rango
+        # ScienceDirect API usa pubDate para filtrar por fecha
+        fecha_desde = f"{año}-{mes:02d}-01"
+        fecha_hasta = f"{año}-{mes:02d}-{calendar.monthrange(año, mes)[1]}"
         
         # Construir la consulta
-        # Buscar por institución y facultad en los campos de afiliación
+        # Buscar por institución y facultad en el texto completo
+        # ScienceDirect API usa búsqueda de texto libre
         query = (
-            f'AFFIL({config.NOMBRE_INSTITUCION}) OR '
-            f'AFFIL({config.NOMBRE_FACULTAD}) OR '
-            f'AFFIL({config.NOMBRE_FACULTAD_ALT})'
+            f'"{config.NOMBRE_INSTITUCION}" OR '
+            f'"{config.NOMBRE_FACULTAD}" OR '
+            f'"{config.NOMBRE_FACULTAD_ALT}"'
         )
         
         return {
             "query": query,
-            "date": fecha_str,
+            "pubDate": f"{fecha_desde},{fecha_hasta}",
             "count": config.MAX_RESULTADOS_SCIENCEDIRECT,
             "start": 0,
+            "field": "title,abstract,authors,affiliations",  # Buscar en estos campos
         }
     
     def _extraer_fecha_publicacion(self, item: Dict) -> Optional[Tuple[int, int]]:
@@ -1193,18 +1197,18 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             Optional[Tuple[int, int]]: Tupla (año, mes) o None
         """
-        # Intentar extraer de coverageStartDate o publicationDate
-        for campo in ["coverageStartDate", "publicationDate"]:
+        # Intentar extraer de diferentes campos de fecha
+        for campo in ["prism:publicationDate", "dc:date", "publicationDate", "coverageStartDate"]:
             if campo in item:
-                fecha_str = item[campo]
+                fecha_str = str(item[campo])
                 try:
-                    # Formato: YYYY-MM-DD o YYYY-MM
+                    # Formato: YYYY-MM-DD, YYYY-MM, o YYYY
                     partes = fecha_str.split("-")
                     if len(partes) >= 2:
                         año = int(partes[0])
                         mes = int(partes[1])
                         return año, mes
-                    elif len(partes) == 1:
+                    elif len(partes) == 1 and partes[0].isdigit():
                         return int(partes[0]), 1
                 except (ValueError, IndexError):
                     continue
@@ -1221,26 +1225,37 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         """
         autores = []
         
-        # Intentar extraer de authors o creators
-        for campo in ["authors", "creators"]:
+        # Intentar extraer de diferentes campos de autores
+        for campo in ["dc:creator", "prism:author", "authors", "creators"]:
             if campo in item:
-                for author in item[campo]:
-                    # Formato: {"name": "Apellido, Nombre"} o {"givenName": ..., "surname": ...}
-                    if isinstance(author, dict):
-                        if "name" in author:
-                            nombre = author["name"]
-                            # Convertir "Apellido, Nombre" a "Nombre Apellido"
+                authors_data = item[campo]
+                if isinstance(authors_data, str):
+                    # Si es un string simple
+                    autores.append(authors_data)
+                elif isinstance(authors_data, list):
+                    for author in authors_data:
+                        if isinstance(author, str):
+                            # Formato: "Apellido, Nombre" o "Nombre Apellido"
+                            nombre = author.strip()
                             if "," in nombre:
                                 partes = [p.strip() for p in nombre.split(",")]
                                 nombre = " ".join(reversed(partes))
                             autores.append(nombre)
-                        elif "givenName" in author or "surname" in author:
-                            nombre = " ".join([
-                                author.get("givenName", ""),
-                                author.get("surname", "")
-                            ]).strip()
-                            if nombre:
+                        elif isinstance(author, dict):
+                            # Formato: {"name": "..."} o {"givenName": ..., "surname": ...}
+                            if "name" in author:
+                                nombre = author["name"].strip()
+                                if "," in nombre:
+                                    partes = [p.strip() for p in nombre.split(",")]
+                                    nombre = " ".join(reversed(partes))
                                 autores.append(nombre)
+                            elif "givenName" in author or "surname" in author:
+                                nombre = " ".join([
+                                    author.get("givenName", ""),
+                                    author.get("surname", "")
+                                ]).strip()
+                                if nombre:
+                                    autores.append(nombre)
         
         return "; ".join(autores) if autores else "Sin autores"
     
@@ -1253,10 +1268,13 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             str: Nombre de la revista
         """
-        # Intentar extraer de publicationName o sourceTitle
-        for campo in ["publicationName", "sourceTitle", "journalTitle"]:
+        # Intentar extraer de diferentes campos de revista
+        for campo in ["prism:publicationName", "dc:source", "publicationName", "sourceTitle", "journalTitle"]:
             if campo in item:
-                return item[campo]
+                revista = item[campo]
+                if isinstance(revista, list):
+                    return revista[0] if revista else "Sin revista"
+                return str(revista) if revista else "Sin revista"
         return "Sin revista"
     
     def _extraer_titulo(self, item: Dict) -> str:
@@ -1268,9 +1286,12 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             str: Título del artículo
         """
-        for campo in ["title", "dc:title", "articleTitle"]:
+        for campo in ["dc:title", "prism:title", "title", "articleTitle"]:
             if campo in item:
-                return item[campo]
+                titulo = item[campo]
+                if isinstance(titulo, list):
+                    return titulo[0] if titulo else "Sin título"
+                return str(titulo) if titulo else "Sin título"
         return "Sin título"
     
     def _extraer_doi(self, item: Dict) -> str:
@@ -1282,18 +1303,23 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             str: DOI normalizado
         """
-        for campo in ["doi", "dc:identifier", "articleIdentifier"]:
+        for campo in ["prism:doi", "dc:identifier", "doi", "articleIdentifier"]:
             if campo in item:
                 valor = item[campo]
                 if isinstance(valor, list):
                     # Buscar el DOI en la lista
                     for v in valor:
-                        if isinstance(v, dict) and v.get("type") == "doi":
-                            return normalizar_doi(v.get("value", ""))
-                        elif isinstance(v, str) and v.startswith("10."):
-                            return normalizar_doi(v)
-                elif isinstance(valor, str) and valor.startswith("10."):
-                    return normalizar_doi(valor)
+                        if isinstance(v, dict):
+                            if v.get("type") == "doi":
+                                return normalizar_doi(v.get("value", ""))
+                            elif "doi" in v:
+                                return normalizar_doi(v["doi"])
+                        elif isinstance(v, str):
+                            if v.startswith("10.") or v.startswith("doi:"):
+                                return normalizar_doi(v)
+                elif isinstance(valor, str):
+                    if valor.startswith("10.") or valor.startswith("doi:"):
+                        return normalizar_doi(valor)
         return ""
     
     def _extraer_resumen(self, item: Dict) -> str:
@@ -1305,9 +1331,12 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             str: Resumen del artículo
         """
-        for campo in ["description", "dc:description", "abstract"]:
+        for campo in ["dc:description", "prism:description", "description", "abstract"]:
             if campo in item:
-                return truncar_resumen(item[campo])
+                resumen = item[campo]
+                if isinstance(resumen, list):
+                    return truncar_resumen(resumen[0] if resumen else "")
+                return truncar_resumen(str(resumen) if resumen else "")
         return ""
     
     def _extraer_fecha_str(self, item: Dict) -> str:
@@ -1319,10 +1348,10 @@ class ScienceDirectProveedor(ProveedorBusqueda):
         Returns:
             str: Fecha formateada
         """
-        for campo in ["coverageStartDate", "publicationDate", "dc:date"]:
+        for campo in ["prism:publicationDate", "dc:date", "publicationDate", "coverageStartDate"]:
             if campo in item:
-                fecha_str = item[campo]
-                # Formato: YYYY-MM-DD o YYYY-MM
+                fecha_str = str(item[campo])
+                # Formato: YYYY-MM-DD, YYYY-MM, o YYYY
                 partes = fecha_str.split("-")
                 if len(partes) >= 3:
                     return "-".join(partes[:3])
@@ -1378,7 +1407,20 @@ class ScienceDirectProveedor(ProveedorBusqueda):
             data = resp.json()
             
             # Procesar cada artículo
-            for item in data.get("search-results", {}).get("entry", []):
+            # La API de ScienceDirect puede devolver resultados en diferentes formatos
+            entries = []
+            
+            # Formato 1: search-results -> entry
+            if "search-results" in data and isinstance(data["search-results"], dict):
+                entries = data["search-results"].get("entry", [])
+            # Formato 2: lista directa
+            elif isinstance(data, list):
+                entries = data
+            # Formato 3: results -> entry
+            elif "results" in data and isinstance(data["results"], dict):
+                entries = data["results"].get("entry", [])
+            
+            for item in entries:
                 # Filtrar por año y mes
                 fecha = self._extraer_fecha_publicacion(item)
                 if fecha is None or fecha[0] != año or fecha[1] != mes:
