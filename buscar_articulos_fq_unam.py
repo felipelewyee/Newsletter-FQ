@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Busca artículos mensuales de la Facultad de Química (UNAM) en PubMed, OpenAlex y CrossRef.
+"""Busca artículos mensuales de la Facultad de Química (UNAM) en PubMed, OpenAlex, CrossRef y ScienceDirect.
 
 Este script automatiza la recolección de artículos científicos publicados por miembros
 de la Facultad de Química de la UNAM, consolidando resultados de múltiples fuentes
@@ -61,6 +61,7 @@ class Config:
     URL_PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
     URL_OPENALEX = "https://api.openalex.org"
     URL_CROSSREF = "https://api.crossref.org"
+    URL_SCIENCEDIRECT = "https://api.elsevier.com/content/search/scidir"
     URL_REPOSITORIO_UNAM = "https://repositorio.unam.mx"
     
     # --- Rutas de archivos ---
@@ -85,10 +86,17 @@ class Config:
     MAX_RESULTADOS_PUBMED = 100
     MAX_RESULTADOS_OPENALEX = 200
     MAX_RESULTADOS_CROSSREF = 100
+    MAX_RESULTADOS_SCIENCEDIRECT = 100
     TIMEOUT_PUBMED = 10  # segundos
     TIMEOUT_OPENALEX = 15  # segundos
     TIMEOUT_CROSSREF = 30  # segundos
+    TIMEOUT_SCIENCEDIRECT = 30  # segundos
     MAX_RESUMEN_LENGTH = 500
+    
+    # --- API Key para ScienceDirect (opcional) ---
+    # Obtén una API key gratuita en: https://dev.elsevier.com/
+    # Descomenta y añade tu key si tienes una
+    SCIENCEDIRECT_API_KEY = None  # "tu_api_key_aqui"
     
     # --- Configuración de logging ---
     LOG_FORMAT = "%(asctime)s - %(levelname)s - %(message)s"
@@ -1107,6 +1115,304 @@ class CrossRefProveedor(ProveedorBusqueda):
 
 
 # =============================================================================
+# PROVEEDOR SCIENCEDIRECT
+# =============================================================================
+
+class ScienceDirectProveedor(ProveedorBusqueda):
+    """Proveedor de búsqueda para ScienceDirect (Elsevier).
+    
+    Utiliza la API de Elsevier ScienceDirect para buscar artículos de la FQ UNAM.
+    
+    NOTA: Requiere una API key de Elsevier (gratuita para uso no comercial).
+    Obtén tu API key en: https://dev.elsevier.com/
+    
+    Si no se configura una API key, el proveedor mostrará un mensaje de error
+    pero no bloqueará la ejecución del script.
+    """
+    
+    def __init__(self):
+        super().__init__("ScienceDirect")
+        self.base_url = config.URL_SCIENCEDIRECT
+        self.api_key = config.SCIENCEDIRECT_API_KEY
+    
+    def _tiene_api_key(self) -> bool:
+        """Verifica si hay una API key configurada.
+        
+        Returns:
+            bool: True si hay API key configurada
+        """
+        return self.api_key is not None and self.api_key.strip()
+    
+    def _construir_headers(self) -> Dict:
+        """Construye los headers para la API de ScienceDirect.
+        
+        Returns:
+            Dict: Headers HTTP
+        """
+        headers = {
+            "Accept": "application/json",
+        }
+        if self.api_key:
+            headers["X-ELS-APIKey"] = self.api_key
+        return headers
+    
+    def _construir_parametros(self, año: int, mes: int) -> Dict:
+        """Construye los parámetros de consulta para ScienceDirect.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            Dict: Parámetros para la consulta
+        """
+        # Formatear la fecha como YYYY-MM
+        fecha_str = f"{año}-{mes:02d}"
+        
+        # Construir la consulta
+        # Buscar por institución y facultad en los campos de afiliación
+        query = (
+            f'AFFIL({config.NOMBRE_INSTITUCION}) OR '
+            f'AFFIL({config.NOMBRE_FACULTAD}) OR '
+            f'AFFIL({config.NOMBRE_FACULTAD_ALT})'
+        )
+        
+        return {
+            "query": query,
+            "date": fecha_str,
+            "count": config.MAX_RESULTADOS_SCIENCEDIRECT,
+            "start": 0,
+        }
+    
+    def _extraer_fecha_publicacion(self, item: Dict) -> Optional[Tuple[int, int]]:
+        """Extrae año y mes de publicación de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            Optional[Tuple[int, int]]: Tupla (año, mes) o None
+        """
+        # Intentar extraer de coverageStartDate o publicationDate
+        for campo in ["coverageStartDate", "publicationDate"]:
+            if campo in item:
+                fecha_str = item[campo]
+                try:
+                    # Formato: YYYY-MM-DD o YYYY-MM
+                    partes = fecha_str.split("-")
+                    if len(partes) >= 2:
+                        año = int(partes[0])
+                        mes = int(partes[1])
+                        return año, mes
+                    elif len(partes) == 1:
+                        return int(partes[0]), 1
+                except (ValueError, IndexError):
+                    continue
+        return None
+    
+    def _extraer_autores(self, item: Dict) -> str:
+        """Extrae la lista de autores de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Autores formateados
+        """
+        autores = []
+        
+        # Intentar extraer de authors o creators
+        for campo in ["authors", "creators"]:
+            if campo in item:
+                for author in item[campo]:
+                    # Formato: {"name": "Apellido, Nombre"} o {"givenName": ..., "surname": ...}
+                    if isinstance(author, dict):
+                        if "name" in author:
+                            nombre = author["name"]
+                            # Convertir "Apellido, Nombre" a "Nombre Apellido"
+                            if "," in nombre:
+                                partes = [p.strip() for p in nombre.split(",")]
+                                nombre = " ".join(reversed(partes))
+                            autores.append(nombre)
+                        elif "givenName" in author or "surname" in author:
+                            nombre = " ".join([
+                                author.get("givenName", ""),
+                                author.get("surname", "")
+                            ]).strip()
+                            if nombre:
+                                autores.append(nombre)
+        
+        return "; ".join(autores) if autores else "Sin autores"
+    
+    def _extraer_revista(self, item: Dict) -> str:
+        """Extrae el nombre de la revista de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Nombre de la revista
+        """
+        # Intentar extraer de publicationName o sourceTitle
+        for campo in ["publicationName", "sourceTitle", "journalTitle"]:
+            if campo in item:
+                return item[campo]
+        return "Sin revista"
+    
+    def _extraer_titulo(self, item: Dict) -> str:
+        """Extrae el título de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Título del artículo
+        """
+        for campo in ["title", "dc:title", "articleTitle"]:
+            if campo in item:
+                return item[campo]
+        return "Sin título"
+    
+    def _extraer_doi(self, item: Dict) -> str:
+        """Extrae el DOI de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: DOI normalizado
+        """
+        for campo in ["doi", "dc:identifier", "articleIdentifier"]:
+            if campo in item:
+                valor = item[campo]
+                if isinstance(valor, list):
+                    # Buscar el DOI en la lista
+                    for v in valor:
+                        if isinstance(v, dict) and v.get("type") == "doi":
+                            return normalizar_doi(v.get("value", ""))
+                        elif isinstance(v, str) and v.startswith("10."):
+                            return normalizar_doi(v)
+                elif isinstance(valor, str) and valor.startswith("10."):
+                    return normalizar_doi(valor)
+        return ""
+    
+    def _extraer_resumen(self, item: Dict) -> str:
+        """Extrae el resumen de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Resumen del artículo
+        """
+        for campo in ["description", "dc:description", "abstract"]:
+            if campo in item:
+                return truncar_resumen(item[campo])
+        return ""
+    
+    def _extraer_fecha_str(self, item: Dict) -> str:
+        """Extrae la fecha como string de un artículo de ScienceDirect.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Fecha formateada
+        """
+        for campo in ["coverageStartDate", "publicationDate", "dc:date"]:
+            if campo in item:
+                fecha_str = item[campo]
+                # Formato: YYYY-MM-DD o YYYY-MM
+                partes = fecha_str.split("-")
+                if len(partes) >= 3:
+                    return "-".join(partes[:3])
+                elif len(partes) == 2:
+                    return "-".join(partes)
+                return fecha_str
+        return "Sin fecha"
+    
+    def buscar(self, año: int, mes: int) -> List[Articulo]:
+        """Busca artículos en ScienceDirect para el año y mes especificados.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            List[Articulo]: Lista de artículos encontrados
+        """
+        self._log_info(f"Buscando artículos para {año}-{mes:02d}...")
+        
+        # Verificar si hay API key
+        if not self._tiene_api_key():
+            self._log_warning(
+                "No se encontró API key para ScienceDirect. "
+                "Obtén una API key gratuita en: https://dev.elsevier.com/ "
+                "y configúrala en config.SCIENCEDIRECT_API_KEY"
+            )
+            return []
+        
+        articulos = []
+        
+        try:
+            params = self._construir_parametros(año, mes)
+            headers = self._construir_headers()
+            
+            resp = requests.get(
+                self.base_url,
+                params=params,
+                headers=headers,
+                timeout=config.TIMEOUT_SCIENCEDIRECT
+            )
+            
+            # Verificar si hubo error por falta de API key
+            if resp.status_code == 401:
+                self._log_error(
+                    "Error de autenticación: API key no válida o expirada. "
+                    "Verifica tu API key en config.SCIENCEDIRECT_API_KEY"
+                )
+                return []
+            
+            resp.raise_for_status()
+            
+            data = resp.json()
+            
+            # Procesar cada artículo
+            for item in data.get("search-results", {}).get("entry", []):
+                # Filtrar por año y mes
+                fecha = self._extraer_fecha_publicacion(item)
+                if fecha is None or fecha[0] != año or fecha[1] != mes:
+                    continue
+                
+                # Extraer DOI
+                doi = self._extraer_doi(item)
+                
+                # Extraer revista
+                revista = self._extraer_revista(item)
+                
+                articulo = Articulo(
+                    fuente="ScienceDirect",
+                    titulo=self._extraer_titulo(item),
+                    autores=self._extraer_autores(item),
+                    revista=revista,
+                    fecha=self._extraer_fecha_str(item),
+                    doi=doi,
+                    resumen=self._extraer_resumen(item),
+                    graphical_abstract_url=obtener_url_graphical_abstract(doi, revista),
+                )
+                articulos.append(articulo)
+            
+            self._log_info(f"Encontrados {len(articulos)} artículos.")
+            
+        except requests.RequestException as error:
+            self._log_error(f"Error en la conexión: {error}")
+        except Exception as error:
+            self._log_error(f"Error inesperado: {error}")
+        
+        return articulos
+
+
+# =============================================================================
 # GESTIÓN DE ARTÍCULOS
 # =============================================================================
 
@@ -1336,6 +1642,7 @@ def main():
         PubMedProveedor(),
         OpenAlexProveedor(),
         CrossRefProveedor(),
+        ScienceDirectProveedor(),
     ]
     
     # Buscar en todas las fuentes
