@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Busca artículos mensuales de la Facultad de Química (UNAM) en PubMed y OpenAlex.
+"""Busca artículos mensuales de la Facultad de Química (UNAM) en PubMed, OpenAlex y CrossRef.
+
+Este script automatiza la recolección de artículos científicos publicados por miembros
+de la Facultad de Química de la UNAM, consolidando resultados de múltiples fuentes
+académicas y eliminando duplicados.
+
+Arquitectura:
+    - Configuración centralizada en CONSTANTS
+    - Cada proveedor (PubMed, OpenAlex, CrossRef) tiene su propia clase de búsqueda
+    - Los artículos se representan como diccionarios con estructura consistente
+    - Deduplicación basada en DOI
+    - Salida en CSV para procesamiento posterior
 
 Uso:
     python buscar_articulos_fq_unam.py          # Mes anterior
@@ -7,46 +18,166 @@ Uso:
 
 Requisitos:
     pip install requests
+
+Estructura de salida:
+    CSV con columnas: fuente, titulo, autores, revista, fecha, doi, pmid, 
+    resumen, openalex_id, graphical_abstract_url
 """
 
 import argparse
 import calendar
 import csv
 import glob
+import logging
 import os
 import re
 import sys
 from collections import defaultdict
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta
+from typing import Dict, List, Optional, Tuple
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
 import requests
 
-URL_PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-URL_OPENALEX = "https://api.openalex.org"
-URL_REPOSITORIO_UNAM = "https://repositorio.unam.mx"
 
-DIRECTORIO_SALIDA = "resultados"
-NOMBRE_INSTITUCION = "Universidad Nacional Autónoma de México"
-NOMBRE_FACULTAD = "Facultad de Química"
+# =============================================================================
+# CONFIGURACIÓN CENTRALIZADA
+# =============================================================================
 
-CAMPOS_CSV = [
-    "fuente", "titulo", "autores", "revista",
-    "fecha", "doi", "pmid", "resumen", "openalex_id", "graphical_abstract_url",
-]
+class Config:
+    """Configuración centralizada de la aplicación.
+    
+    Contiene todas las constantes, URLs de APIs y parámetros configurables
+    en un solo lugar para facilitar el mantenimiento.
+    """
+    # --- Nombres de institución ---
+    NOMBRE_INSTITUCION = "Universidad Nacional Autónoma de México"
+    NOMBRE_FACULTAD = "Facultad de Química"
+    NOMBRE_FACULTAD_ALT = "Facultad de Química"
+    
+    # --- URLs de APIs ---
+    URL_PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    URL_OPENALEX = "https://api.openalex.org"
+    URL_CROSSREF = "https://api.crossref.org"
+    URL_REPOSITORIO_UNAM = "https://repositorio.unam.mx"
+    
+    # --- Rutas de archivos ---
+    DIRECTORIO_SALIDA = "resultados"
+    PATRON_CSV_ANTERIOR = r"articulos_FQ_UNAM_(\d{4})_(\d{2})\\.csv$"
+    
+    # --- Campos del CSV ---
+    CAMPOS_CSV = [
+        "fuente",
+        "titulo", 
+        "autores",
+        "revista",
+        "fecha",
+        "doi",
+        "pmid",
+        "resumen",
+        "openalex_id",
+        "graphical_abstract_url",
+    ]
+    
+    # --- Parámetros de búsqueda ---
+    MAX_RESULTADOS_PUBMED = 100
+    MAX_RESULTADOS_OPENALEX = 200
+    MAX_RESULTADOS_CROSSREF = 100
+    TIMEOUT_PUBMED = 10  # segundos
+    TIMEOUT_OPENALEX = 15  # segundos
+    TIMEOUT_CROSSREF = 30  # segundos
+    MAX_RESUMEN_LENGTH = 500
+    
+    # --- Configuración de logging ---
+    LOG_FORMAT = "%(asctime)s - %(levelname)s - %(message)s"
+    LOG_LEVEL = logging.INFO
 
+
+# Inicializar configuración
+config = Config()
+
+# Configurar logging
+logging.basicConfig(
+    level=config.LOG_LEVEL,
+    format=config.LOG_FORMAT,
+    handlers=[
+        logging.StreamHandler(sys.stdout)
+    ]
+)
+logger = logging.getLogger(__name__)
+
+
+# =============================================================================
+# ESTRUCTURAS DE DATOS
+# =============================================================================
+
+@dataclass
+class Articulo:
+    """Representa un artículo científico con todos sus metadatos.
+    
+    Atributos:
+        fuente: Origen de los datos (PubMed, OpenAlex, CrossRef)
+        titulo: Título del artículo
+        autores: Lista de autores separados por "; "
+        revista: Nombre de la revista
+        fecha: Fecha de publicación en formato legible
+        doi: Identificador Digital de Objeto
+        pmid: ID de PubMed (solo para artículos de PubMed)
+        resumen: Resumen del artículo (truncado a MAX_RESUMEN_LENGTH)
+        openalex_id: ID de OpenAlex (solo para artículos de OpenAlex)
+        graphical_abstract_url: URL del graphical abstract (si disponible)
+    """
+    fuente: str
+    titulo: str
+    autores: str
+    revista: str
+    fecha: str
+    doi: str
+    pmid: str = ""
+    resumen: str = ""
+    openalex_id: str = ""
+    graphical_abstract_url: str = ""
+    
+    def to_dict(self) -> Dict:
+        """Convierte el artículo a diccionario para guardar en CSV."""
+        return {
+            "fuente": self.fuente,
+            "titulo": self.titulo,
+            "autores": self.autores,
+            "revista": self.revista,
+            "fecha": self.fecha,
+            "doi": self.doi,
+            "pmid": self.pmid,
+            "resumen": self.resumen,
+            "openalex_id": self.openalex_id,
+            "graphical_abstract_url": self.graphical_abstract_url,
+        }
+
+
+# =============================================================================
+# MAPEOS Y DATOS ESTÁTICOS
+# =============================================================================
+
+# Mapeo de nombres de meses de PubMed a números
 MESES_PUBMED = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
     "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
 }
 
-# Códigos de revista ACS para construir una URL tentativa de graphical abstract.
+# Códigos de revista ACS para construir URLs de graphical abstracts
+# Formato: "nombre de revista en minúsculas": "código ACS"
 MAPEO_REVISTA_CODIGO_ACS = {
+    # Química Teórica y Computacional
     "journal of chemical theory and computation": "jctcce",
     "j. chem. theory comput.": "jctcce",
+    
+    # Química Orgánica
     "the journal of organic chemistry": "joceah",
     "j. org. chem.": "joceah",
+    
+    # Química Física
     "the journal of physical chemistry a": "jpcafh",
     "j. phys. chem. a": "jpcafh",
     "the journal of physical chemistry b": "jpcbfh",
@@ -55,380 +186,1189 @@ MAPEO_REVISTA_CODIGO_ACS = {
     "j. phys. chem. c": "jpccck",
     "the journal of physical chemistry letters": "jpclcd",
     "j. phys. chem. lett.": "jpclcd",
+    
+    # Revistas generales ACS
     "acs omega": "acsodf",
     "acs nano": "acnano",
     "acs catalysis": "accacs",
     "acs sustainable chemistry & engineering": "asceeg",
+    
+    # Revistas de revisión
     "chemical reviews": "chreay",
     "accounts of chemical research": "achre4",
+    
+    # Analítica
     "analytical chemistry": "ancham",
+    
+    # Bioquímica
     "biochemistry": "bioche",
     "bioconjugate chemistry": "biconj",
     "biomacromolecules": "bomaf6",
     "chemical research in toxicology": "crtodx",
+    
+    # Materiales
     "chemistry of materials": "cmatex",
+    
+    # Cristalografía
     "crystengcomm": "crystengcomm",
+    
+    # Energía
     "energy & fuels": "efall",
+    
+    # Medio ambiente
     "environmental science & technology": "esthag",
     "environmental science & technology letters": "estlcu",
+    
+    # Inorgánica
     "inorganic chemistry": "inocaj",
+    
+    # Química de la Sociedad Americana
     "journal of the american chemical society": "jacsat",
     "j. am. chem. soc.": "jacsat",
+    
+    # Educación
     "journal of chemical education": "jceduw",
+    
+    # Informática Química
     "journal of chemical information and modeling": "jcimd2",
+    
+    # Química Médica
     "journal of medicinal chemistry": "jmcmar",
+    
+    # Productos Naturales
     "journal of natural products": "jnprdf",
+    
+    # Proteómica
     "journal of proteome research": "jprobs",
+    
+    # Langmuir
     "langmuir": "langd5",
+    
+    # Macromoléculas
     "macromolecules": "mamobx",
+    
+    # Farmacéutica Molecular
     "molecular pharmaceutics": "mpohap",
+    
+    # Nano Letters
     "nano letters": "nalfdr",
+    
+    # Organic Letters
     "organic letters": "orlef7",
+    
+    # Desarrollo de Procesos Orgánicos
     "organic process research & development": "oprdfg",
 }
 
 
-def obtener_mes_anterior():
-    """Devuelve (año, mes) del mes anterior al actual."""
+# =============================================================================
+# FUNCIONES DE UTILIDAD
+# =============================================================================
+
+def obtener_mes_anterior() -> Tuple[int, int]:
+    """Devuelve una tupla (año, mes) del mes anterior al actual.
+    
+    Ejemplo:
+        Si hoy es 2026-03-15, devuelve (2026, 2)
+        Si hoy es 2026-01-15, devuelve (2025, 12)
+    
+    Returns:
+        Tuple[int, int]: Año y mes del mes anterior
+    """
     ultimo_dia = datetime.now().replace(day=1) - timedelta(days=1)
     return ultimo_dia.year, ultimo_dia.month
 
 
-def obtener_url_graphical_abstract(doi, revista):
-    """Construye una URL tentativa de graphical abstract para revistas ACS (sin validar)."""
+def normalizar_doi(doi: str) -> str:
+    """Normaliza un DOI a formato URL completo.
+    
+    Convierte:
+        - "10.1234/abc" -> "https://doi.org/10.1234/abc"
+        - "https://doi.org/10.1234/abc" -> "https://doi.org/10.1234/abc" (sin cambio)
+        - "" -> ""
+    
+    Args:
+        doi: DOI en cualquier formato
+        
+    Returns:
+        str: DOI normalizado como URL completa
+    """
+    if not doi:
+        return ""
+    doi = doi.strip()
+    if doi.startswith("http"):
+        return doi
+    return f"https://doi.org/{doi}"
+
+
+def truncar_resumen(resumen: str, max_length: int = config.MAX_RESUMEN_LENGTH) -> str:
+    """Trunca un resumen a la longitud máxima especificada.
+    
+    Args:
+        resumen: Texto del resumen
+        max_length: Longitud máxima permitida (default: MAX_RESUMEN_LENGTH)
+        
+    Returns:
+        str: Resumen truncado con "..." si excede max_length
+    """
+    if not resumen:
+        return ""
+    if len(resumen) <= max_length:
+        return resumen
+    return resumen[:max_length] + "..."
+
+
+def obtener_url_graphical_abstract(doi: str, revista: str) -> str:
+    """Construye una URL tentativa de graphical abstract para revistas ACS.
+    
+    NOTA: Esta función NO valida si la URL existe. Solo construye la URL
+    basada en el patrón conocido de ACS Silverchair.
+    
+    Args:
+        doi: DOI del artículo
+        revista: Nombre de la revista
+        
+    Returns:
+        str: URL del graphical abstract, o cadena vacía si no aplica
+    """
+    # Solo funciona para DOIs de ACS (10.1021)
     if not doi or not revista or "10.1021" not in doi:
         return ""
-
+    
+    # Normalizar el nombre de la revista para buscar en el mapeo
     revista_norm = revista.strip().lower()
-    codigo = next((c for patron, c in MAPEO_REVISTA_CODIGO_ACS.items() if patron in revista_norm), "")
+    
+    # Buscar el código ACS para esta revista
+    codigo = next(
+        (c for patron, c in MAPEO_REVISTA_CODIGO_ACS.items() 
+         if patron in revista_norm),
+        ""
+    )
+    
     if not codigo:
         return ""
-
+    
+    # Limpiar el DOI para usarlo en la URL
     doi_limpio = doi.strip()
     doi_url = doi_limpio.replace("/", "_")
+    
+    # Construir la URL según el formato del DOI
     if "/" not in doi_limpio:
-        return f"https://acs.silverchair-cdn.com/acs/content_public/journal/{codigo}/1/1/{doi_url}/1/m_{codigo[:2]}0001_0001.png"
-
+        # DOI sin slash (ej: 10.1021/xxxxx)
+        return (
+            f"https://acs.silverchair-cdn.com/acs/content_public/journal/"
+            f"{codigo}/1/1/{doi_url}/1/m_{codigo[:2]}0001_0001.png"
+        )
+    
+    # DOI con slash (ej: 10.1021/acs.joc.3c01234)
     sufijo = doi_limpio.split("/")[-1].replace(".", "").replace("acs", "")
-    return f"https://acs.silverchair-cdn.com/acs/content_public/journal/{codigo}/pap/{doi_url}/1/m_{codigo[:2]}{sufijo}_0002.png"
+    return (
+        f"https://acs.silverchair-cdn.com/acs/content_public/journal/"
+        f"{codigo}/pap/{doi_url}/1/m_{codigo[:2]}{sufijo}_0002.png"
+    )
 
 
-def formatear_rango_fechas_pubmed(año, mes):
-    """Rango inclusivo YYYY/MM/01..último_día para evitar solapar el día 1 entre meses."""
-    ultimo_dia = calendar.monthrange(año, mes)[1]
-    return f"{año}/{mes:02d}/01[Date - Publication]:{año}/{mes:02d}/{ultimo_dia:02d}[Date - Publication]"
+# =============================================================================
+# FUNCIONES DE PARSEO DE FECHAS (PUBMED)
+# =============================================================================
 
-
-def parsear_mes_pubmed(texto):
-    """Convierte un mes de PubMed ('Jan', 'January', '01', etc.) a entero 1-12."""
+def parsear_mes_pubmed(texto: str) -> Optional[int]:
+    """Convierte un mes de PubMed a entero (1-12).
+    
+    Acepta formatos:
+        - "Jan", "January", "jan", "JAN" -> 1
+        - "01", "1" -> 1
+        - "Feb", "February", "feb" -> 2
+        - etc.
+    
+    Args:
+        texto: Texto del mes
+        
+    Returns:
+        Optional[int]: Número de mes (1-12) o None si no se puede parsear
+    """
     if not texto:
         return None
+    
     limpio = texto.strip().lower()
+    
+    # Intentar como número
     if limpio.isdigit():
         mes = int(limpio)
         return mes if 1 <= mes <= 12 else None
+    
+    # Intentar como abreviatura de 3 letras
     return MESES_PUBMED.get(limpio[:3])
 
 
-def extraer_fecha_pubmed(elem):
-    """Extrae ((año, mes), texto) desde un nodo <PubDate> o <ArticleDate>."""
+def extraer_fecha_pubmed(elem) -> Tuple[Optional[int], Optional[int], str]:
+    """Extrae fecha (año, mes) y texto de un nodo XML de PubMed.
+    
+    Busca en los tags: Year, Month, Day, Season, MedlineDate
+    
+    Args:
+        elem: Elemento XML <PubDate> o <ArticleDate>
+        
+    Returns:
+        Tuple[Optional[int], Optional[int], str]:
+            - año (int o None)
+            - mes (int o None)
+            - texto de la fecha (str)
+    """
     if elem is None:
         return None, None, ""
-
-    partes = [elem.findtext(tag).strip() for tag in ("Year", "Month", "Day") if elem.findtext(tag)]
+    
+    # Extraer partes de la fecha
+    partes = []
     año_txt = (elem.findtext("Year") or "").strip()
     año = int(año_txt) if año_txt.isdigit() else None
     mes = parsear_mes_pubmed(elem.findtext("Month"))
-
-    # Respaldo para <Season> (ej. "Nov-Dec") y <MedlineDate> (ej. "2026 Jan-Feb").
+    
+    # Agregar partes a la lista para el texto
+    for tag in ("Year", "Month", "Day"):
+        valor = elem.findtext(tag)
+        if valor and valor.strip():
+            partes.append(valor.strip())
+    
+    # Respaldo para <Season> (ej. "Nov-Dec") y <MedlineDate> (ej. "2026 Jan-Feb")
     for tag in ("Season", "MedlineDate"):
         if año is not None and mes is not None:
             break
+        
         raw = (elem.findtext(tag) or "").strip()
         if not raw:
             continue
+        
         if tag == "Season" or not partes:
             partes.append(raw)
+        
+        # Extraer año de Season o MedlineDate
         if año is None:
             m_año = re.search(r"\b(\d{4})\b", raw)
             año = int(m_año.group(1)) if m_año else None
+        
+        # Extraer mes de Season o MedlineDate
         if mes is None:
             m_mes = re.search(r"\b([A-Za-z]{3,9})\b", raw)
             mes = parsear_mes_pubmed(m_mes.group(1)) if m_mes else None
+    
+    # Construir texto de la fecha
+    fecha_txt = "-".join(partes) if partes else ""
+    
+    return año, mes, fecha_txt
 
-    return año, mes, "-".join(partes)
 
-
-def obtener_fecha_canonica_pubmed(articulo_xml):
-    """Asigna una sola fecha (año, mes) para evitar duplicados entre epub y PubDate.
-
-    Prioridad: PubDate (con año y mes) -> ArticleDate electrónica -> PubDate (solo año, enero).
+def obtener_fecha_canonica_pubmed(articulo_xml) -> Tuple[Optional[Tuple[int, int]], str]:
+    """Obtiene la fecha canónica de un artículo de PubMed.
+    
+    Prioridad:
+        1. PubDate (con año y mes)
+        2. ArticleDate electrónica (con año y mes)
+        3. PubDate (solo año) -> se asume enero
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        Tuple[Optional[Tuple[int, int]], str]:
+            - Tupla (año, mes) o None
+            - Texto de la fecha
     """
-    pub_año, pub_mes, pub_txt = extraer_fecha_pubmed(articulo_xml.find(".//PubDate"))
+    # Buscar en PubDate
+    pub_año, pub_mes, pub_txt = extraer_fecha_pubmed(
+        articulo_xml.find(".//PubDate")
+    )
+    
+    # Buscar en ArticleDate electrónica
     elec_año, elec_mes, elec_txt = extraer_fecha_pubmed(
         articulo_xml.find('.//ArticleDate[@DateType="Electronic"]')
     )
+    
+    # Prioridad 1: PubDate con año y mes
     if pub_año and pub_mes:
         return (pub_año, pub_mes), pub_txt
+    
+    # Prioridad 2: ArticleDate electrónica con año y mes
     if elec_año and elec_mes:
         return (elec_año, elec_mes), elec_txt
+    
+    # Prioridad 3: PubDate con solo año (asumir enero)
     if pub_año:
         return (pub_año, 1), pub_txt
+    
+    # No se encontró fecha válida
     return None, pub_txt or elec_txt
 
 
-def _formatear_autores_pubmed(articulo_xml):
+# =============================================================================
+# FUNCIONES DE EXTRACCIÓN DE DATOS (PUBMED)
+# =============================================================================
+
+def extraer_autores_pubmed(articulo_xml: ET.Element) -> str:
+    """Extrae la lista de autores de un artículo XML de PubMed.
+    
+    Formato: "Nombre Apellido; Nombre Apellido; ..."
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: Autores formateados, o "Sin autores" si no hay
+    """
     autores = []
-    for autor in articulo_xml.findall(".//Author"):
-        apellido = autor.findtext("LastName")
+    for autor_elem in articulo_xml.findall(".//Author"):
+        apellido = autor_elem.findtext("LastName")
         if not apellido:
             continue
-        nombre = autor.findtext("ForeName")
+        nombre = autor_elem.findtext("ForeName")
         autores.append(f"{nombre} {apellido}" if nombre else apellido)
+    
     return "; ".join(autores) if autores else "Sin autores"
 
 
-def buscar_articulos_pubmed(año, mes):
-    """Consulta artículos de la FQ UNAM en PubMed filtrados por fecha canónica."""
-    print(f"🔍 Buscando en PubMed para {año}-{mes:02d}...")
-    try:
-        termino = f'"{NOMBRE_FACULTAD}" AND "{NOMBRE_INSTITUCION}" AND {formatear_rango_fechas_pubmed(año, mes)}'
-        resp = requests.get(
-            f"{URL_PUBMED}esearch.fcgi?db=pubmed&term={quote(termino)}&retmax=100&retmode=json",
-            timeout=10,
-        )
-        resp.raise_for_status()
-        ids = resp.json().get("esearchresult", {}).get("idlist", [])
-        if not ids:
-            print("⚠️  No se encontraron artículos en PubMed para este período.")
-            return []
+def extraer_doi_pubmed(articulo_xml: ET.Element) -> str:
+    """Extrae el DOI de un artículo XML de PubMed.
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: DOI normalizado, o cadena vacía
+    """
+    doi_raw = (articulo_xml.findtext(".//ELocationID[@EIdType='doi']") or "").strip()
+    return normalizar_doi(doi_raw)
 
-        resp = requests.get(
-            f"{URL_PUBMED}efetch.fcgi?db=pubmed&id={','.join(ids)}&retmode=xml",
-            timeout=10,
-        )
-        resp.raise_for_status()
-        root = ET.fromstring(resp.text)
 
+def extraer_revista_pubmed(articulo_xml: ET.Element) -> str:
+    """Extrae el nombre de la revista de un artículo XML de PubMed.
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: Nombre de la revista
+    """
+    return (articulo_xml.findtext(".//Title") or "").strip()
+
+
+def extraer_titulo_pubmed(articulo_xml: ET.Element) -> str:
+    """Extrae el título de un artículo XML de PubMed.
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: Título del artículo
+    """
+    return (articulo_xml.findtext(".//ArticleTitle") or "").strip()
+
+
+def extraer_pmid(articulo_xml: ET.Element) -> str:
+    """Extrae el PMID de un artículo XML de PubMed.
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: PMID
+    """
+    return (articulo_xml.findtext(".//PMID") or "").strip()
+
+
+def extraer_resumen_pubmed(articulo_xml: ET.Element) -> str:
+    """Extrae el resumen de un artículo XML de PubMed.
+    
+    Args:
+        articulo_xml: Elemento XML <PubmedArticle>
+        
+    Returns:
+        str: Resumen del artículo
+    """
+    return (articulo_xml.findtext(".//AbstractText") or "").strip()
+
+
+# =============================================================================
+# PROVEEDORES DE BÚSQUEDA
+# =============================================================================
+
+class ProveedorBusqueda:
+    """Clase base para proveedores de búsqueda de artículos.
+    
+    Define la interfaz común que todos los proveedores deben implementar.
+    """
+    
+    def __init__(self, nombre: str):
+        """Inicializa el proveedor.
+        
+        Args:
+            nombre: Nombre del proveedor (para logging)
+        """
+        self.nombre = nombre
+    
+    def buscar(self, año: int, mes: int) -> List[Articulo]:
+        """Busca artículos para el año y mes especificados.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            List[Articulo]: Lista de artículos encontrados
+        """
+        raise NotImplementedError("Cada proveedor debe implementar buscar()")
+    
+    def _log_info(self, mensaje: str):
+        """Registra un mensaje de información."""
+        logger.info(f"[{self.nombre}] {mensaje}")
+    
+    def _log_error(self, mensaje: str):
+        """Registra un mensaje de error."""
+        logger.error(f"[{self.nombre}] {mensaje}")
+    
+    def _log_warning(self, mensaje: str):
+        """Registra un mensaje de advertencia."""
+        logger.warning(f"[{self.nombre}] {mensaje}")
+
+
+class PubMedProveedor(ProveedorBusqueda):
+    """Proveedor de búsqueda para PubMed.
+    
+    Utiliza la API E-utilities de NCBI para buscar artículos de la FQ UNAM.
+    """
+    
+    def __init__(self):
+        super().__init__("PubMed")
+        self.base_url = config.URL_PUBMED
+    
+    def formatear_rango_fechas(self, año: int, mes: int) -> str:
+        """Formatea un rango de fechas para la consulta de PubMed.
+        
+        Formato: YYYY/MM/01[Date - Publication]:YYYY/MM/DD[Date - Publication]
+        
+        Args:
+            año: Año
+            mes: Mes (1-12)
+            
+        Returns:
+            str: Rango de fechas formateado
+        """
+        ultimo_dia = calendar.monthrange(año, mes)[1]
+        return (
+            f"{año}/{mes:02d}/01[Date - Publication]:"
+            f"{año}/{mes:02d}/{ultimo_dia:02d}[Date - Publication]"
+        )
+    
+    def buscar(self, año: int, mes: int) -> List[Articulo]:
+        """Busca artículos en PubMed para el año y mes especificados.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            List[Articulo]: Lista de artículos encontrados
+        """
+        self._log_info(f"Buscando artículos para {año}-{mes:02d}...")
+        
         articulos = []
         omitidos = 0
-        for art_xml in root.findall(".//PubmedArticle"):
-            fecha_canon, fecha_txt = obtener_fecha_canonica_pubmed(art_xml)
-            if fecha_canon is not None and fecha_canon != (año, mes):
-                omitidos += 1
-                continue
-
-            doi_raw = (art_xml.findtext(".//ELocationID[@EIdType='doi']") or "").strip()
-            doi = f"https://doi.org/{doi_raw}" if doi_raw and not doi_raw.startswith("http") else doi_raw
-            revista = (art_xml.findtext(".//Title") or "").strip()
-
-            articulos.append({
-                "fuente": "PubMed",
-                "titulo": (art_xml.findtext(".//ArticleTitle") or "").strip(),
-                "autores": _formatear_autores_pubmed(art_xml),
-                "revista": revista,
-                "fecha": fecha_txt,
-                "doi": doi,
-                "pmid": (art_xml.findtext(".//PMID") or "").strip(),
-                "resumen": (art_xml.findtext(".//AbstractText") or "").strip(),
-                "openalex_id": "",
-                "graphical_abstract_url": obtener_url_graphical_abstract(doi, revista),
-            })
-
-        if omitidos:
-            print(f"⏭️  Se omitieron {omitidos} artículos de PubMed cuya fecha canónica no corresponde a {año}-{mes:02d}.")
-        print(f"✅ Encontrados {len(articulos)} artículos en PubMed.")
-        return articulos
-    except (requests.RequestException, ET.ParseError) as error:
-        print(f"❌ Error en PubMed: {error}")
-        return []
-
-
-def _es_del_mes(fecha_str, año, mes):
-    if not fecha_str:
-        return True
-    try:
-        partes = fecha_str.split("-")
-        return int(partes[0]) == año and (len(partes) < 2 or int(partes[1]) == mes)
-    except ValueError:
-        return True
-
-
-def _es_de_fq(trabajo):
-    for autoria in trabajo.get("authorships", []):
-        for inst in autoria.get("institutions", []):
-            nombre = inst.get("display_name", "").lower()
-            if "facultad de quimica" in nombre or "facultad de química" in nombre:
-                return True
-    return False
-
-
-def buscar_articulos_openalex(año, mes):
-    """Consulta artículos de la FQ UNAM en OpenAlex para (año, mes)."""
-    print(f"🔍 Buscando en OpenAlex para {año}-{mes:02d}...")
-    try:
-        resp = requests.get(
-            f"{URL_OPENALEX}/institutions",
-            params={"filter": f"display_name.search:{NOMBRE_INSTITUCION}", "per-page": 10},
-            timeout=15,
-        )
-        resp.raise_for_status()
-        id_unam = next(
-            (
-                inst["id"].split("openalex.org/")[-1]
-                for inst in resp.json().get("results", [])
-                if "unam" in inst.get("display_name", "").lower()
-                or NOMBRE_INSTITUCION.lower() in inst.get("display_name", "").lower()
-            ),
-            None,
-        )
-
-        params = (
-            {"filter": f"institutions.id:{id_unam},publication_year:{año}", "per-page": 200}
-            if id_unam
-            else {"filter": f"publication_year:{año}", "search": f'"{NOMBRE_FACULTAD}" AND "{NOMBRE_INSTITUCION}"', "per-page": 100}
-        )
-        resp = requests.get(f"{URL_OPENALEX}/works", params=params, timeout=15)
-        resp.raise_for_status()
-
-        articulos = []
-        for trabajo in resp.json().get("results", []):
-            fecha = trabajo.get("publication_date", "")
-            if not _es_del_mes(fecha, año, mes) or not _es_de_fq(trabajo):
-                continue
-
-            autores = [a["author"]["display_name"] for a in trabajo.get("authorships", []) if a.get("author", {}).get("display_name")]
-            revista = trabajo.get("primary_location", {}).get("source", {}).get("display_name", "Sin revista")
-            doi_raw = trabajo.get("doi") or ""
-            doi = f"https://doi.org/{doi_raw}" if doi_raw and not doi_raw.startswith("http") else doi_raw
-            resumen = trabajo.get("abstract") or ""
-
-            articulos.append({
-                "fuente": "OpenAlex",
-                "titulo": trabajo.get("title", "Sin título"),
-                "autores": "; ".join(autores) if autores else "Sin autores",
-                "revista": revista,
-                "fecha": fecha or "Sin fecha",
-                "doi": doi,
-                "pmid": "",
-                "resumen": resumen[:500] + "..." if len(resumen) > 500 else resumen,
-                "openalex_id": trabajo.get("id", ""),
-                "graphical_abstract_url": obtener_url_graphical_abstract(doi, revista),
-            })
-
-        print(f"✅ Encontrados {len(articulos)} artículos en OpenAlex.")
-        return articulos
-    except requests.RequestException as error:
-        print(f"❌ Error en OpenAlex: {error}")
-        return []
-
-
-def cargar_dois_meses_anteriores(año, mes):
-    """Carga los DOIs ya guardados en CSVs de meses estrictamente anteriores a (año, mes)."""
-    dois = set()
-    for ruta in glob.glob(os.path.join(DIRECTORIO_SALIDA, "articulos_FQ_UNAM_*.csv")):
-        match = re.match(r"articulos_FQ_UNAM_(\d{4})_(\d{2})\.csv$", os.path.basename(ruta))
-        if not match or (int(match.group(1)), int(match.group(2))) >= (año, mes):
-            continue
+        
         try:
-            with open(ruta, encoding="utf-8") as f:
-                for fila in csv.DictReader(f):
-                    doi = (fila.get("doi") or "").strip().lower()
-                    if doi:
-                        dois.add(doi)
-        except OSError as error:
-            print(f"⚠️  No se pudo leer {ruta} para deduplicación: {error}")
-    return dois
+            # Paso 1: Buscar IDs de artículos
+            termino = (
+                f'"{config.NOMBRE_FACULTAD}" AND '
+                f'"{config.NOMBRE_INSTITUCION}" AND '
+                f'{self.formatear_rango_fechas(año, mes)}'
+            )
+            
+            search_url = (
+                f"{self.base_url}esearch.fcgi?"
+                f"db=pubmed&term={quote(termino)}"
+                f"&retmax={config.MAX_RESULTADOS_PUBMED}"
+                f"&retmode=json"
+            )
+            
+            logger.debug(f"URL de búsqueda: {search_url}")
+            resp = requests.get(search_url, timeout=config.TIMEOUT_PUBMED)
+            resp.raise_for_status()
+            
+            ids = resp.json().get("esearchresult", {}).get("idlist", [])
+            
+            if not ids:
+                self._log_info("No se encontraron artículos para este período.")
+                return []
+            
+            self._log_info(f"Encontrados {len(ids)} IDs de artículos.")
+            
+            # Paso 2: Obtener detalles de los artículos
+            fetch_url = (
+                f"{self.base_url}efetch.fcgi?"
+                f"db=pubmed&id={','.join(ids)}"
+                f"&retmode=xml"
+            )
+            
+            logger.debug(f"URL de obtención: {fetch_url}")
+            resp = requests.get(fetch_url, timeout=config.TIMEOUT_PUBMED)
+            resp.raise_for_status()
+            
+            root = ET.fromstring(resp.text)
+            
+            # Paso 3: Procesar cada artículo
+            for art_xml in root.findall(".//PubmedArticle"):
+                # Validar fecha canónica
+                fecha_canon, fecha_txt = obtener_fecha_canonica_pubmed(art_xml)
+                
+                if fecha_canon is not None and fecha_canon != (año, mes):
+                    omitidos += 1
+                    continue
+                
+                # Extraer datos
+                doi = extraer_doi_pubmed(art_xml)
+                revista = extraer_revista_pubmed(art_xml)
+                
+                articulo = Articulo(
+                    fuente="PubMed",
+                    titulo=extraer_titulo_pubmed(art_xml),
+                    autores=extraer_autores_pubmed(art_xml),
+                    revista=revista,
+                    fecha=fecha_txt,
+                    doi=doi,
+                    pmid=extraer_pmid(art_xml),
+                    resumen=truncar_resumen(extraer_resumen_pubmed(art_xml)),
+                    graphical_abstract_url=obtener_url_graphical_abstract(doi, revista),
+                )
+                articulos.append(articulo)
+            
+            if omitidos:
+                self._log_info(
+                    f"Se omitieron {omitidos} artículos cuya fecha canónica "
+                    f"no corresponde a {año}-{mes:02d}."
+                )
+            
+            self._log_info(f"Encontrados {len(articulos)} artículos.")
+            
+        except requests.RequestException as error:
+            self._log_error(f"Error en la conexión: {error}")
+        except ET.ParseError as error:
+            self._log_error(f"Error al parsear XML: {error}")
+        except Exception as error:
+            self._log_error(f"Error inesperado: {error}")
+        
+        return articulos
 
 
-def eliminar_duplicados(articulos, dois_previos=None):
-    """Deduplica artículos por DOI dentro del mes actual y contra meses anteriores."""
-    previos = dois_previos or set()
-    vistos = set(previos)
-    unicos = []
-    dup_mes = dup_prev = 0
-
-    for articulo in articulos:
-        doi = (articulo.get("doi") or "").strip().lower()
-        if doi and doi in vistos:
-            if doi in previos:
-                dup_prev += 1
+class OpenAlexProveedor(ProveedorBusqueda):
+    """Proveedor de búsqueda para OpenAlex.
+    
+    Utiliza la API de OpenAlex para buscar artículos de la FQ UNAM.
+    """
+    
+    def __init__(self):
+        super().__init__("OpenAlex")
+        self.base_url = config.URL_OPENALEX
+    
+    def _es_del_mes(self, fecha_str: str, año: int, mes: int) -> bool:
+        """Verifica si una fecha en formato YYYY-MM corresponde al año y mes.
+        
+        Args:
+            fecha_str: Fecha en formato "YYYY-MM" o "YYYY"
+            año: Año a comparar
+            mes: Mes a comparar
+            
+        Returns:
+            bool: True si la fecha corresponde al año y mes
+        """
+        if not fecha_str:
+            return True
+        
+        try:
+            partes = fecha_str.split("-")
+            return int(partes[0]) == año and (len(partes) < 2 or int(partes[1]) == mes)
+        except (ValueError, IndexError):
+            return True
+    
+    def _es_de_fq(self, trabajo: Dict) -> bool:
+        """Verifica si un trabajo de OpenAlex es de la Facultad de Química.
+        
+        Args:
+            trabajo: Diccionario con datos del trabajo
+            
+        Returns:
+            bool: True si el trabajo es de la FQ
+        """
+        for autoria in trabajo.get("authorships", []):
+            for inst in autoria.get("institutions", []):
+                nombre = inst.get("display_name", "").lower()
+                if "facultad de quimica" in nombre or "facultad de química" in nombre:
+                    return True
+        return False
+    
+    def _obtener_id_unam(self) -> Optional[str]:
+        """Obtiene el ID de la UNAM en OpenAlex.
+        
+        Returns:
+            Optional[str]: ID de la UNAM, o None si no se encuentra
+        """
+        try:
+            resp = requests.get(
+                f"{self.base_url}/institutions",
+                params={
+                    "filter": f"display_name.search:{config.NOMBRE_INSTITUCION}",
+                    "per-page": 10
+                },
+                timeout=config.TIMEOUT_OPENALEX
+            )
+            resp.raise_for_status()
+            
+            for inst in resp.json().get("results", []):
+                display_name = inst.get("display_name", "").lower()
+                if "unam" in display_name or config.NOMBRE_INSTITUCION.lower() in display_name:
+                    # Extraer el ID de la URL
+                    return inst["id"].split("openalex.org/")[-1]
+            
+            return None
+            
+        except requests.RequestException as error:
+            self._log_error(f"Error al obtener ID de UNAM: {error}")
+            return None
+    
+    def buscar(self, año: int, mes: int) -> List[Articulo]:
+        """Busca artículos en OpenAlex para el año y mes especificados.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            List[Articulo]: Lista de artículos encontrados
+        """
+        self._log_info(f"Buscando artículos para {año}-{mes:02d}...")
+        
+        articulos = []
+        
+        try:
+            # Obtener ID de la UNAM
+            id_unam = self._obtener_id_unam()
+            
+            # Construir parámetros de búsqueda
+            if id_unam:
+                params = {
+                    "filter": f"institutions.id:{id_unam},publication_year:{año}",
+                    "per-page": config.MAX_RESULTADOS_OPENALEX
+                }
             else:
-                dup_mes += 1
-            continue
-        if doi:
-            vistos.add(doi)
-        unicos.append(articulo)
+                params = {
+                    "filter": f"publication_year:{año}",
+                    "search": (
+                        f'"{config.NOMBRE_FACULTAD}" AND '
+                        f'"{config.NOMBRE_INSTITUCION}"'
+                    ),
+                    "per-page": config.MAX_RESULTADOS_OPENALEX
+                }
+            
+            resp = requests.get(
+                f"{self.base_url}/works",
+                params=params,
+                timeout=config.TIMEOUT_OPENALEX
+            )
+            resp.raise_for_status()
+            
+            # Procesar resultados
+            for trabajo in resp.json().get("results", []):
+                fecha = trabajo.get("publication_date", "")
+                
+                # Filtrar por mes y conexión con FQ
+                if not self._es_del_mes(fecha, año, mes) or not self._es_de_fq(trabajo):
+                    continue
+                
+                # Extraer autores
+                autores = [
+                    a["author"]["display_name"]
+                    for a in trabajo.get("authorships", [])
+                    if a.get("author", {}).get("display_name")
+                ]
+                
+                # Extraer revista
+                revista = (
+                    trabajo.get("primary_location", {})
+                    .get("source", {})
+                    .get("display_name", "Sin revista")
+                )
+                
+                # Extraer DOI
+                doi_raw = trabajo.get("doi") or ""
+                doi = normalizar_doi(doi_raw)
+                
+                # Extraer resumen
+                resumen = truncar_resumen(trabajo.get("abstract") or "")
+                
+                articulo = Articulo(
+                    fuente="OpenAlex",
+                    titulo=trabajo.get("title", "Sin título"),
+                    autores="; ".join(autores) if autores else "Sin autores",
+                    revista=revista,
+                    fecha=fecha or "Sin fecha",
+                    doi=doi,
+                    openalex_id=trabajo.get("id", ""),
+                    resumen=resumen,
+                    graphical_abstract_url=obtener_url_graphical_abstract(doi, revista),
+                )
+                articulos.append(articulo)
+            
+            self._log_info(f"Encontrados {len(articulos)} artículos.")
+            
+        except requests.RequestException as error:
+            self._log_error(f"Error en la conexión: {error}")
+        except Exception as error:
+            self._log_error(f"Error inesperado: {error}")
+        
+        return articulos
 
-    if dup_mes:
-        print(f"🗑️  Se eliminaron {dup_mes} artículos duplicados (basado en DOI).")
-    if dup_prev:
-        print(f"🗑️  Se omitieron {dup_prev} artículos ya incluidos en meses anteriores (basado en DOI).")
-    return unicos
+
+class CrossRefProveedor(ProveedorBusqueda):
+    """Proveedor de búsqueda para CrossRef.
+    
+    Utiliza la API de CrossRef para buscar artículos de la FQ UNAM.
+    """
+    
+    def __init__(self):
+        super().__init__("CrossRef")
+        self.base_url = config.URL_CROSSREF
+    
+    def _construir_parametros(self, año: int) -> Dict:
+        """Construye los parámetros de consulta para CrossRef.
+        
+        Args:
+            año: Año de búsqueda
+            
+        Returns:
+            Dict: Parámetros para la consulta
+        """
+        return {
+            "query.bibliographic": (
+                f'"{config.NOMBRE_FACULTAD}" OR '
+                f'"{config.NOMBRE_INSTITUCION}"'
+            ),
+            "filter": f"from-pub-date:{año},until-pub-date:{año}",
+            "rows": config.MAX_RESULTADOS_CROSSREF,
+            "sort": "published",
+            "order": "asc",
+        }
+    
+    def _extraer_fecha(self, item: Dict) -> Optional[Tuple[int, int]]:
+        """Extrae año y mes de publicación de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            Optional[Tuple[int, int]]: Tupla (año, mes) o None
+        """
+        published = item.get("published", {}).get("date-parts", [[]])[0]
+        if not published:
+            return None
+        
+        pub_year = published[0] if len(published) > 0 else None
+        pub_month = published[1] if len(published) > 1 else 1
+        
+        if pub_year is None:
+            return None
+        
+        return pub_year, pub_month
+    
+    def _extraer_autores(self, item: Dict) -> str:
+        """Extrae la lista de autores de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Autores formateados
+        """
+        autores = []
+        for author in item.get("author", []):
+            nombre = author.get("given", "") + " " + author.get("family", "")
+            autores.append(nombre.strip())
+        return "; ".join(autores) if autores else "Sin autores"
+    
+    def _extraer_revista(self, item: Dict) -> str:
+        """Extrae el nombre de la revista de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Nombre de la revista
+        """
+        container_title = item.get("container-title", ["Sin revista"])
+        return container_title[0] if isinstance(container_title, list) else container_title
+    
+    def _extraer_titulo(self, item: Dict) -> str:
+        """Extrae el título de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Título del artículo
+        """
+        title = item.get("title", ["Sin título"])
+        return title[0] if isinstance(title, list) else title
+    
+    def _extraer_resumen(self, item: Dict) -> str:
+        """Extrae el resumen de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Resumen del artículo
+        """
+        abstract = item.get("abstract", "") or ""
+        return truncar_resumen(abstract)
+    
+    def _extraer_fecha_str(self, item: Dict) -> str:
+        """Extrae la fecha como string de un artículo de CrossRef.
+        
+        Args:
+            item: Diccionario con datos del artículo
+            
+        Returns:
+            str: Fecha formateada
+        """
+        published = item.get("published", {}).get("date-parts", [[]])[0]
+        if not published:
+            return "Sin fecha"
+        
+        if len(published) >= 3:
+            return "-".join(str(p) for p in published[:3])
+        return str(published[0])
+    
+    def buscar(self, año: int, mes: int) -> List[Articulo]:
+        """Busca artículos en CrossRef para el año y mes especificados.
+        
+        Args:
+            año: Año de búsqueda
+            mes: Mes de búsqueda (1-12)
+            
+        Returns:
+            List[Articulo]: Lista de artículos encontrados
+        """
+        self._log_info(f"Buscando artículos para {año}-{mes:02d}...")
+        
+        articulos = []
+        
+        try:
+            params = self._construir_parametros(año)
+            
+            resp = requests.get(
+                f"{self.base_url}/works",
+                params=params,
+                timeout=config.TIMEOUT_CROSSREF
+            )
+            resp.raise_for_status()
+            
+            data = resp.json()
+            
+            # Procesar cada artículo
+            for item in data.get("message", {}).get("items", []):
+                # Filtrar por año y mes
+                fecha = self._extraer_fecha(item)
+                if fecha is None or fecha[0] != año or fecha[1] != mes:
+                    continue
+                
+                # Extraer DOI
+                doi_raw = item.get("DOI", "")
+                doi = normalizar_doi(doi_raw)
+                
+                # Extraer revista
+                revista = self._extraer_revista(item)
+                
+                articulo = Articulo(
+                    fuente="CrossRef",
+                    titulo=self._extraer_titulo(item),
+                    autores=self._extraer_autores(item),
+                    revista=revista,
+                    fecha=self._extraer_fecha_str(item),
+                    doi=doi,
+                    resumen=self._extraer_resumen(item),
+                    graphical_abstract_url=obtener_url_graphical_abstract(doi, revista),
+                )
+                articulos.append(articulo)
+            
+            self._log_info(f"Encontrados {len(articulos)} artículos.")
+            
+        except requests.RequestException as error:
+            self._log_error(f"Error en la conexión: {error}")
+        except Exception as error:
+            self._log_error(f"Error inesperado: {error}")
+        
+        return articulos
 
 
-def guardar_csv(articulos, año, mes):
-    """Guarda los artículos en resultados/articulos_FQ_UNAM_YYYY_MM.csv."""
-    ruta = os.path.join(DIRECTORIO_SALIDA, f"articulos_FQ_UNAM_{año}_{mes:02d}.csv")
-    with open(ruta, mode="w", newline="", encoding="utf-8") as f:
-        escritor = csv.DictWriter(f, fieldnames=CAMPOS_CSV)
-        escritor.writeheader()
-        for art in articulos:
-            escritor.writerow({campo: art.get(campo, "") for campo in CAMPOS_CSV})
-    print(f"✅ Resultados guardados en: {os.path.abspath(ruta)}")
-    return ruta
+# =============================================================================
+# GESTIÓN DE ARTÍCULOS
+# =============================================================================
+
+class GestorArticulos:
+    """Gestiona la colección de artículos encontrados.
+    
+    Proporciona métodos para:
+    - Cargar artículos de meses anteriores
+    - Eliminar duplicados
+    - Guardar en CSV
+    - Mostrar resultados
+    """
+    
+    def __init__(self):
+        """Inicializa el gestor de artículos."""
+        self.articulos = []
+    
+    def cargar_dois_meses_anteriores(self, año: int, mes: int) -> set:
+        """Carga los DOIs de meses anteriores para deduplicación.
+        
+        Args:
+            año: Año actual
+            mes: Mes actual
+            
+        Returns:
+            set: Conjunto de DOIs de meses anteriores
+        """
+        dois = set()
+        
+        for ruta in glob.glob(
+            os.path.join(config.DIRECTORIO_SALIDA, "articulos_FQ_UNAM_*.csv")
+        ):
+            # Extraer año y mes del nombre del archivo
+            basename = os.path.basename(ruta)
+            match = re.match(config.PATRON_CSV_ANTERIOR, basename)
+            
+            if not match:
+                continue
+            
+            file_año = int(match.group(1))
+            file_mes = int(match.group(2))
+            
+            # Solo considerar meses estrictamente anteriores
+            if (file_año, file_mes) >= (año, mes):
+                continue
+            
+            try:
+                with open(ruta, encoding="utf-8") as f:
+                    for fila in csv.DictReader(f):
+                        doi = (fila.get("doi") or "").strip().lower()
+                        if doi:
+                            dois.add(doi)
+            except OSError as error:
+                logger.warning(
+                    f"No se pudo leer {ruta} para deduplicación: {error}"
+                )
+        
+        return dois
+    
+    def eliminar_duplicados(
+        self, 
+        articulos: List[Articulo], 
+        dois_previos: Optional[set] = None
+    ) -> Tuple[List[Articulo], int, int]:
+        """Elimina artículos duplicados por DOI.
+        
+        Args:
+            articulos: Lista de artículos a deduplicar
+            dois_previos: Conjunto de DOIs de meses anteriores
+            
+        Returns:
+            Tuple[List[Articulo], int, int]:
+                - Lista de artículos únicos
+                - Número de duplicados del mes actual
+                - Número de duplicados de meses anteriores
+        """
+        previos = dois_previos or set()
+        vistos = set(previos)
+        unicos = []
+        dup_mes = 0
+        dup_prev = 0
+        
+        for articulo in articulos:
+            doi = articulo.doi.strip().lower() if articulo.doi else ""
+            
+            if doi and doi in vistos:
+                if doi in previos:
+                    dup_prev += 1
+                else:
+                    dup_mes += 1
+                continue
+            
+            if doi:
+                vistos.add(doi)
+            
+            unicos.append(articulo)
+        
+        return unicos, dup_mes, dup_prev
+    
+    def guardar_csv(self, articulos: List[Articulo], año: int, mes: int) -> str:
+        """Guarda los artículos en un archivo CSV.
+        
+        Args:
+            articulos: Lista de artículos a guardar
+            año: Año
+            mes: Mes
+            
+        Returns:
+            str: Ruta del archivo guardado
+        """
+        ruta = os.path.join(
+            config.DIRECTORIO_SALIDA,
+            f"articulos_FQ_UNAM_{año}_{mes:02d}.csv"
+        )
+        
+        # Crear directorio si no existe
+        os.makedirs(config.DIRECTORIO_SALIDA, exist_ok=True)
+        
+        with open(ruta, mode="w", newline="", encoding="utf-8") as f:
+            escritor = csv.DictWriter(f, fieldnames=config.CAMPOS_CSV)
+            escritor.writeheader()
+            
+            for articulo in articulos:
+                writer_row = {}
+                for campo in config.CAMPOS_CSV:
+                    writer_row[campo] = getattr(articulo, campo, "")
+                escritor.writerow(writer_row)
+        
+        logger.info(f"Resultados guardados en: {os.path.abspath(ruta)}")
+        return ruta
+    
+    def mostrar_resultados(self, articulos: List[Articulo], año: int, mes: int):
+        """Muestra los artículos agrupados por revista en la consola.
+        
+        Args:
+            articulos: Lista de artículos a mostrar
+            año: Año
+            mes: Mes
+        """
+        if not articulos:
+            logger.warning("No se encontraron artículos.")
+            return
+        
+        # Agrupar por revista
+        grupos = defaultdict(list)
+        for articulo in articulos:
+            revista = articulo.revista if articulo.revista else "Sin revista"
+            grupos[revista].append(articulo)
+        
+        # Mostrar encabezado
+        mes_nombre = calendar.month_name[mes]
+        print(f"\n{'=' * 80}")
+        print(f"📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - {año} {mes_nombre}")
+        print(f"{'=' * 80}\n")
+        
+        # Mostrar cada grupo
+        for revista, arts in grupos.items():
+            print(f"\n📖 {revista} ({len(arts)} artículo(s))")
+            print(f"{'-' * 60}")
+            
+            for i, articulo in enumerate(arts, 1):
+                print(f"\n  {i}. {articulo.titulo}")
+                print(f"     📅 Fecha: {articulo.fecha}")
+                print(f"     👥 Autores: {articulo.autores}")
+                print(f"     🌐 Fuente: {articulo.fuente}")
+                
+                # Mostrar DOI
+                if articulo.doi:
+                    print(f"     🔗 DOI: {articulo.doi}")
+                
+                # Mostrar PMID (solo para PubMed)
+                if articulo.pmid:
+                    print(f"     🆔 PMID: {articulo.pmid}")
+                
+                # Mostrar OpenAlex ID (solo para OpenAlex)
+                if articulo.openalex_id:
+                    print(f"     🆔 OpenAlex: {articulo.openalex_id}")
+                
+                # Mostrar inicio del resumen
+                if articulo.resumen:
+                    preview = articulo.resumen[:200]
+                    print(f"     📝 Resumen: {preview}...")
 
 
-def mostrar_resultados(articulos, año, mes):
-    """Imprime los artículos agrupados por revista."""
-    if not articulos:
-        print("❌ No se encontraron artículos.")
-        return
-
-    grupos = defaultdict(list)
-    for art in articulos:
-        grupos[art.get("revista", "Sin revista")].append(art)
-
-    print(f"\n{'=' * 80}\n📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - {año}-{mes:02d}\n{'=' * 80}\n")
-    for revista, arts in grupos.items():
-        print(f"\n📖 {revista} ({len(arts)} artículo(s))\n{'-' * 60}")
-        for i, art in enumerate(arts, 1):
-            print(f"\n  {i}. {art.get('titulo', 'Sin título')}")
-            print(f"     📅 Fecha: {art.get('fecha', 'Sin fecha')}")
-            print(f"     👥 Autores: {art.get('autores', 'Sin autores')}")
-            print(f"     🌐 Fuente: {art.get('fuente', 'Desconocida')}")
-            for clave, etiqueta in (("doi", "🔗 DOI"), ("pmid", "🆔 PMID"), ("openalex_id", "🆔 OpenAlex")):
-                if art.get(clave):
-                    print(f"     {etiqueta}: {art[clave]}")
-            if art.get("resumen"):
-                print(f"     📝 Resumen: {art['resumen'][:200]}...")
-
+# =============================================================================
+# FUNCIÓN PRINCIPAL
+# =============================================================================
 
 def main():
-    parser = argparse.ArgumentParser(description="Buscar artículos científicos de la Facultad de Química UNAM.")
-    parser.add_argument("año", type=int, nargs="?", help="Año de búsqueda (ej: 2026)")
-    parser.add_argument("mes", type=int, nargs="?", help="Mes de búsqueda (1-12)")
+    """Función principal del script.
+    
+    Orquesta la búsqueda de artículos en todas las fuentes,
+    deduplicación y guardado de resultados.
+    """
+    # Parsear argumentos
+    parser = argparse.ArgumentParser(
+        description="Buscar artículos científicos de la Facultad de Química UNAM."
+    )
+    parser.add_argument(
+        "año", 
+        type=int, 
+        nargs="?", 
+        help="Año de búsqueda (ej: 2026)"
+    )
+    parser.add_argument(
+        "mes", 
+        type=int, 
+        nargs="?", 
+        help="Mes de búsqueda (1-12)"
+    )
     args = parser.parse_args()
-
+    
+    # Determinar período de búsqueda
     if args.año is None or args.mes is None:
         año, mes = obtener_mes_anterior()
-        print(f"📅 Usando mes anterior: {año}-{mes:02d}")
+        logger.info(f"Usando mes anterior: {año}-{mes:02d}")
     elif not 1 <= args.mes <= 12:
-        print("❌ Error: El mes debe estar entre 1 y 12.")
+        logger.error("El mes debe estar entre 1 y 12.")
         sys.exit(1)
     else:
         año, mes = args.año, args.mes
-
-    print(f"\n🔎 Buscando artículos para {año}-{mes:02d}\n")
-    os.makedirs(DIRECTORIO_SALIDA, exist_ok=True)
-
-    articulos = buscar_articulos_pubmed(año, mes) + buscar_articulos_openalex(año, mes)
-    print(f"📚 Revisa manualmente: {URL_REPOSITORIO_UNAM}")
-
-    articulos = eliminar_duplicados(articulos, cargar_dois_meses_anteriores(año, mes))
-    if articulos:
-        guardar_csv(articulos, año, mes)
-    mostrar_resultados(articulos, año, mes)
+    
+    logger.info(f"\nBuscando artículos para {año}-{mes:02d}\n")
+    
+    # Inicializar proveedores
+    proveedores = [
+        PubMedProveedor(),
+        OpenAlexProveedor(),
+        CrossRefProveedor(),
+    ]
+    
+    # Buscar en todas las fuentes
+    todos_articulos = []
+    for proveedor in proveedores:
+        articulos = proveedor.buscar(año, mes)
+        todos_articulos.extend(articulos)
+    
+    # Mensaje para revisión manual
+    logger.info(f"Revisa manualmente: {config.URL_REPOSITORIO_UNAM}")
+    
+    # Gestión de articulos
+    gestor = GestorArticulos()
+    
+    # Cargar DOIs de meses anteriores
+    dois_previos = gestor.cargar_dois_meses_anteriores(año, mes)
+    
+    # Eliminar duplicados
+    articulos_unicos, dup_mes, dup_prev = gestor.eliminar_duplicados(
+        todos_articulos, dois_previos
+    )
+    
+    if dup_mes:
+        logger.info(f"Se eliminaron {dup_mes} artículos duplicados (mes actual).")
+    if dup_prev:
+        logger.info(f"Se omitieron {dup_prev} artículos de meses anteriores.")
+    
+    # Guardar resultados
+    if articulos_unicos:
+        gestor.guardar_csv(articulos_unicos, año, mes)
+    
+    # Mostrar resultados
+    gestor.mostrar_resultados(articulos_unicos, año, mes)
 
 
 if __name__ == "__main__":
