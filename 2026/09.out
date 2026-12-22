@@ -1,16 +1,16 @@
-2026-12-21 22:44:43,413 - INFO - Buscando artículos para 2026-09
-2026-12-21 22:44:43,413 - INFO - [PubMed] Buscando artículos para 2026-09...
-2026-12-21 22:44:45,210 - INFO - [PubMed] Omitidos 3 artículos fuera de 2026-09.
-2026-12-21 22:44:45,210 - INFO - [PubMed] Encontrados 21 artículos.
-2026-12-21 22:44:45,211 - INFO - [OpenAlex] Buscando artículos para 2026-09...
-2026-12-21 22:44:46,969 - INFO - [OpenAlex] Encontrados 48 artículos.
-2026-12-21 22:44:46,977 - INFO - [CrossRef] Buscando artículos para 2026-09...
-2026-12-21 22:44:55,386 - INFO - [CrossRef] Encontrados 18 artículos.
-2026-12-21 22:44:55,388 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:44:55,392 - INFO - Eliminados 27 duplicados del mismo mes.
-2026-12-21 22:44:55,392 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
-2026-12-21 22:44:55,392 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
-2026-12-21 22:44:57,851 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
+2026-12-22 00:14:28,628 - INFO - Buscando artículos para 2026-09
+2026-12-22 00:14:28,628 - INFO - [PubMed] Buscando artículos para 2026-09...
+2026-12-22 00:14:29,715 - INFO - [PubMed] Omitidos 3 artículos fuera de 2026-09.
+2026-12-22 00:14:29,715 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-22 00:14:29,717 - INFO - [OpenAlex] Buscando artículos para 2026-09...
+2026-12-22 00:14:31,106 - INFO - [OpenAlex] Encontrados 48 artículos.
+2026-12-22 00:14:31,111 - INFO - [CrossRef] Buscando artículos para 2026-09...
+2026-12-22 00:14:39,825 - INFO - [CrossRef] Encontrados 18 artículos.
+2026-12-22 00:14:39,830 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:14:39,838 - INFO - Eliminados 27 duplicados del mismo mes.
+2026-12-22 00:14:39,838 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-22 00:14:39,838 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
+2026-12-22 00:14:41,624 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 September
@@ -89,7 +89,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c02161
      🆔 PMID: 42799015
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/37/10.1021_acsomega.6c02161/1/m_ao6c02161_0014.png?Expires=1800541619&Signature=2pil~ETXkzhC3a1LbPHIRRyI9Vn9rvtzOXK4hUOZNb46NhkUYyTKNEo4ubSoEIcBRojt9d2~36femj9tr0YJ6zQxrrhs9tUgrBGwFNvS7fX8gaoD2F6ZTeu6xPbMu9VxxPkc6rDknUT8mtYUMN5SqbbTAunN629GvXZfOh15ns6TBRjDRiQRl7FCNZ4M7brozgP2g2ngi2-WdxfRHe0jZgUlZduslNy7Ba5l7QGKScj0S8we2rwSsnzoWuDNkNu9jXKnGr8QBeBgrUWZJWf0KTGnmDqUPCsFwrFhKfb-nBfJkpHFmdVgD6VaWzV17eAstBEztL7UY6Ir5ZlHBiNn9w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Curcumin and 5-bromoindole-3-carboxaldehyde were tested for their ability to inhibit quorum sensing-dependent virulence factors in Pseudomonas aeruginosa strains Pa01, Pa14, and ATCC 27853. The compou...
 
   2. Elucidating the Covalent Binding of Ottelione A and Withaferin A at the Colchicine Site of β‑Tubulin.
@@ -162,6 +161,17 @@
      🔗 DOI: https://doi.org/10.1021/acsami.6c10426
      🆔 PMID: 42679358
      📝 Resumen: Herein, we report the rational design, synthesis, and photophysical characterization of a new family of N-substituted 2,4,5-arylimidazole derivatives that integrate excited-state intramolecular proton...
+
+📖 European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Combined therapy with nebulized and intravenous colistin for the treatment of multidrug resistance pneumonia in burn patients: experience from a third referral burn care center in Mexico City.
+     📅 Fecha: 2026-Sep
+     👥 Autores: Marco Antonio Delaye-Martínez; Bianca Paola Aguilar-Rodea; Alex Francisco Cardona-Ortiz; Claudia Adriana Colín-Castro; Melissa Hernández-Durán; Tatiana Chávez-Heres; María Del Consuelo Martinez-Wbaldo; Marcos Artemio Gómez-López; Luis Esaú López-Jácome; Rafael Franco-Cendejas
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1007/s10096-026-05550-0
+     🆔 PMID: 42192043
+     📝 Resumen: Nebulized colistin has shown promise in treating ventilator-associated pneumonia (VAP) due to carbapenem-resistant strains; evidence in burn patients is limited. This study evaluated the efficacy of n...
 
 📖 Sin revista (1 artículo(s))
 ------------------------------------------------------------

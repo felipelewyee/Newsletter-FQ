@@ -1,16 +1,17 @@
-2026-12-21 22:44:21,904 - INFO - Buscando artículos para 2026-08
-2026-12-21 22:44:21,905 - INFO - [PubMed] Buscando artículos para 2026-08...
-2026-12-21 22:44:23,651 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-08.
-2026-12-21 22:44:23,651 - INFO - [PubMed] Encontrados 17 artículos.
-2026-12-21 22:44:23,652 - INFO - [OpenAlex] Buscando artículos para 2026-08...
-2026-12-21 22:44:24,867 - INFO - [OpenAlex] Encontrados 27 artículos.
-2026-12-21 22:44:24,870 - INFO - [CrossRef] Buscando artículos para 2026-08...
-2026-12-21 22:44:38,206 - INFO - [CrossRef] Encontrados 8 artículos.
-2026-12-21 22:44:38,213 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:44:38,220 - INFO - Eliminados 13 duplicados del mismo mes.
-2026-12-21 22:44:38,221 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
-2026-12-21 22:44:38,221 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
-2026-12-21 22:44:43,187 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
+2026-12-22 00:14:15,660 - INFO - Buscando artículos para 2026-08
+2026-12-22 00:14:15,660 - INFO - [PubMed] Buscando artículos para 2026-08...
+2026-12-22 00:14:17,514 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-08.
+2026-12-22 00:14:17,522 - INFO - [PubMed] Encontrados 17 artículos.
+2026-12-22 00:14:17,523 - INFO - [OpenAlex] Buscando artículos para 2026-08...
+2026-12-22 00:14:19,700 - INFO - [OpenAlex] Encontrados 27 artículos.
+2026-12-22 00:14:19,704 - INFO - [CrossRef] Buscando artículos para 2026-08...
+2026-12-22 00:14:26,775 - INFO - [CrossRef] Encontrados 8 artículos.
+2026-12-22 00:14:26,782 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:14:26,787 - INFO - Eliminados 14 duplicados del mismo mes.
+2026-12-22 00:14:26,787 - INFO - Omitidos 3 artículos ya registrados en meses anteriores.
+2026-12-22 00:14:26,787 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
+2026-12-22 00:14:27,615 - WARNING - [ACS] HTTP 403 con curl_cffi para 10.1021/acsomega.6c03407
+2026-12-22 00:14:28,290 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 August
@@ -89,7 +90,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.joc.6c01277
      🆔 PMID: 42631937
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/91/33/10.1021_acs.joc.6c01277/1/m_jo6c01277_0013.png?Expires=1800530648&Signature=Art02qCil94KIvvxYrOaSlKRbBFap~kMaSV~kVACYOCElxkpUELloWmEoKgysCotZ4xlNrz3EDQ86XLfxR-VIO7Nn80VeAuKXgElBrNR09Az~9ZEAKl3lXEVz9c1a9wRKPD1k8xTWxaByc3yUY3EPld7~QO~Lh9chy6wOaWKuA8wcVF4q1Fw8bLFzGNmrbrkqKNMMUDoWnaV1N0ERKdpyXruGSgzliz3absRuozXLxIs~LS8bJEMMXEawSHCMEFVXwgfr099MBHKNPiFAmK7rfSKRm-UQlLR3xaJv-39f0koy-dBQ0XOc97t0FEefbyUeKrjBsJzHZryfcsRkldPww__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Despite its ubiquity, the SN1 carbocation intermediate and its reaction profile have remained computationally elusive, owing to the sensitivity to the number of solvating molecules and the flat potent...
 
 📖 ACS omega (1 artículo(s))
@@ -114,6 +114,17 @@
      🆔 PMID: 42554854
      📝 Resumen: BODIPY and aza-BODIPY fluorophores have attracted considerable attention in theragnostic research because of their excellent photophysical properties, high photostability, structural versatility, and ...
 
+📖 Microbiology resource announcements (1 artículo(s))
+------------------------------------------------------------
+
+  1. Draft genome of a deep-sea
+     📅 Fecha: 2026-Aug-11
+     👥 Autores: Abril Hernandez-Monroy; Jaime Gasca-Pineda; Marcos Paolinelli; Tzvetanka D Dinkova; Píndaro Díaz Jaimes; Patricia Velez
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1128/mra.00158-26
+     🆔 PMID: 42474427
+     📝 Resumen: We report a draft genome of Bacillus sp. isolated from deep-sea sediment from hydrothermal vents. The genome size is 4.20 Mbp with a %GC content of 43.41. Our results highlight genes related to biofil...
+
 📖 Journal of chemical theory and computation (1 artículo(s))
 ------------------------------------------------------------
 
@@ -123,8 +134,40 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jctc.6c00370
      🆔 PMID: 42473137
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jctcce/22/15/10.1021_acs.jctc.6c00370/1/m_ct6c00370_0015.png?Expires=1800574923&Signature=TsxBHmvAezfTOUuNEMoXpGWrbKaytcuis882vWr~j~wNbFd0-TC2KKmBZ07AViyUvgFgSQPd8AuOZ5vwGOFi-5NnCoeF935Kzoofs2iLo5W9VLuG2p9b95hWvDAE~JirPnUnVSRSynJFYjcZdgKdwt9qtZBX42K3ySqhiCHEFrRoOveQBgCWlIBgeNPPHHk6oZ-9DyFqL39ehArcShLG6FghcLK2LWnpZIEtAzNwXgmLO0QPhtU-D7MxTPkbXhT4JEIC9fweLECp3iSV-XVx8I3PPDHoQ0bvYLd0BS8ghDOF6VSWEPAcHCa4e44d2D6mEtU~uH~oo~3qO5sc3zGtdQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: A systematic calibration methodology of the theoretically estimated Pourbaix diagrams (PD) of organic molecules is presented. This methodology considers the availability of experimental data and can b...
+
+📖 Current opinion in biotechnology (1 artículo(s))
+------------------------------------------------------------
+
+  1. From ancestral fermentations to engineered food consortia.
+     📅 Fecha: 2026-Aug
+     👥 Autores: Martha Giles-Gómez; Agustín López Munguía; Adelfo Escalante
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1016/j.copbio.2026.103554
+     🆔 PMID: 42462296
+     📝 Resumen: Fermented foods exemplify self-organized microbial ecosystems shaped by ecological filtering, domestication, and sustained human selection. This review explores how ecological insights from traditiona...
+
+📖 JAC-antimicrobial resistance (1 artículo(s))
+------------------------------------------------------------
+
+  1. Shift of antibiotic resistance after the COVID-19 pandemic: results from the INVIFAR Network.
+     📅 Fecha: 2026-Aug
+     👥 Autores: Elvira Garza-González; Fabian Rojas-Larios; María Del Rosario Vázquez-Larios; Melissa Hernández-Durán; José Manuel Feliciano-Guzman; Christian Daniel Mireles-Davalos; Bernardo Alfonso Martínez-Guerra; Adolfo Gomez-Quiroz; Jesus Alfonso Aguirre-Torres; Juan Pablo Mena-Ramírez; Nicolás Rogelio Eric Barlandas-Rendón; Rogelio de J Treviño-Rangel; Elena Victoria Choy-Chang; Juan Luis Jaime-Sánchez; Enrique Bolado-Martínez; Laura Karina Avilés-Benítez; Carlos Antonio Couoh-May; Eduardo López-Gutiérrez; Juana Hernandez-Martinez; Iris Yazmin Hernandez-Cordova; Aldo Rafael Silva-Gamiño; Katia Cecilia Garcia-Estrada; Joaquín Rincón-Zuno; Mariana Gil-Veloz; Ismelda López-Ovilla; Cecilia Teresita Morales-de-la-Peña; Lilian de Jesús Tirado-Morales; Jonathan Isaac Arauz-Cabrera; Laura Isabel López-Moreno; Guillermo Jacobo-Baca; Carla Rocio Huerta-Baltazar; Lorena Rodríguez-Muñoz; Ana Elizabeth Ortiz-Porcayo; Cecilia Padilla-Ibarra; Alma Denia López-Vázquez; Maricruz Gutiérrez-Brito; Anabel Valenzuela-Oroz; Maria Angelina Quevedo-Ramos; Maribel López-García; Carolina Elizabeth Torres-Barajas; Elizabeth Hernández-Guillén; Filiberto Alejandro Martínez-Lazo; Vanessa Azenet Abigail García-Ortega; Martha Dorado-Del-Rio; Alondra Castillo-Jacome; Jesus Eduardo Solis-Hernandez; Manuel G Ballesteros-Monrreal; Zaira Lucero Clemente-Callejas; Rafael Franco-Cendejas; Luis Esaú López-Jácome
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1093/jacamr/dlag129
+     🆔 PMID: 42453300
+     📝 Resumen: In this study, we evaluated temporal changes in antimicrobial resistance (AMR) before, during and after the COVID-19 pandemic in Mexico. We conducted a multicentre, retrospective surveillance study th...
+
+📖 Marine environmental research (1 artículo(s))
+------------------------------------------------------------
+
+  1. Assessment of the metabolic potential and transformation of aliphatic and polycyclic aromatic hydrocarbons by marine fungi from Mexican coastal and deep-sea environments.
+     📅 Fecha: 2026-Aug
+     👥 Autores: Julio Olguin; Vivianne Solís-Weiss; Guadalupe Ponce-Vélez; Alfonso V Botello; Mario Figueroa; Allison K Walker; Patricia Velez
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1016/j.marenvres.2026.108161
+     🆔 PMID: 42229192
+     📝 Resumen: The oil industry represents an environmental threat to marine ecosystems due to the risks of associated pollution. Crude oil is composed of various fractions, including saturated aliphatic and polycyc...
 
 📖 Journal of Heterocyclic Chemistry (1 artículo(s))
 ------------------------------------------------------------

@@ -445,7 +445,7 @@ class GeneradorHTML:
           </td>
         </tr>"""
 
-    def renderizar_resumen_boletin(self, articulos: List[Articulo]) -> str:
+    def renderizar_resumen_boletin(self, articulos: List[Articulo], mes: int) -> str:
         """Genera la sección 'Resumen de este boletín' con métricas generales."""
         total_articulos = len(articulos)
         revistas_unicas = {
@@ -453,11 +453,12 @@ class GeneradorHTML:
             for art in articulos
         }
         total_revistas = len(revistas_unicas)
+        mes_nombre = self._escape(self.config.MESES.get(mes, "Este boletín"))
 
         return f"""        <!-- Resumen de este boletín -->
         <tr>
           <td style="padding: 25px 8px 0 8px;">
-            <h2 style="margin: 0; color: {self.config.COLOR_PRIMARIO}; 
+            <h2 style="margin: 0; color: {self.config.COLOR_DORADO}; 
                        font-size: 18px; font-family: Arial, sans-serif; 
                        border-bottom: 2px solid {self.config.COLOR_VERDE_LINEA}; 
                        padding-bottom: 8px;">Resumen de este boletín</h2>
@@ -473,7 +474,7 @@ class GeneradorHTML:
                 <td width="34%" align="center" valign="middle" 
                     style="padding: 18px 8px; border-right: 1px solid {self.config.COLOR_BORDE};">
                   <div style="font-size: 20px; font-weight: bold; color: {self.config.COLOR_PRIMARIO}; line-height: 1.2;">
-                    Este boletín
+                    {mes_nombre}
                   </div>
                   <div style="margin-top: 4px; font-size: 12px; color: {self.config.COLOR_TEXTO_CLARO};">
                     Publicaciones
@@ -656,7 +657,7 @@ class GeneradorHTML:
         if comentario_editor and comentario_editor.strip():
             secciones.append(self.renderizar_comentario_editor(comentario_editor))
         
-        secciones.append(self.renderizar_resumen_boletin(articulos))
+        secciones.append(self.renderizar_resumen_boletin(articulos, mes))
         deptos_unitarios: List[Tuple[str, Articulo]] = []
 
         for depto in orden_claves:
@@ -715,7 +716,7 @@ class GeneradorHTML:
             </h1>
             <p style="margin: 10px 0 0 0; color: white; font-size: 16px; 
                       font-family: Arial, sans-serif;">
-              Facultad de Química, UNAM
+              <b>Facultad de Química, UNAM</b>
             </p>
             <p style="margin: 10px 0 0 0; color: white; font-size: 16px; 
                       font-family: Arial, sans-serif;">

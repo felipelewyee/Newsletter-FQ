@@ -1,15 +1,15 @@
-2026-12-21 22:44:58,265 - INFO - Buscando artículos para 2026-10
-2026-12-21 22:44:58,266 - INFO - [PubMed] Buscando artículos para 2026-10...
-2026-12-21 22:44:59,716 - INFO - [PubMed] Omitidos 5 artículos fuera de 2026-10.
-2026-12-21 22:44:59,716 - INFO - [PubMed] Encontrados 16 artículos.
-2026-12-21 22:44:59,717 - INFO - [OpenAlex] Buscando artículos para 2026-10...
-2026-12-21 22:45:00,812 - INFO - [OpenAlex] Encontrados 38 artículos.
-2026-12-21 22:45:00,815 - INFO - [CrossRef] Buscando artículos para 2026-10...
-2026-12-21 22:45:11,961 - INFO - [CrossRef] Encontrados 22 artículos.
-2026-12-21 22:45:11,964 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:45:11,980 - INFO - Eliminados 24 duplicados del mismo mes.
-2026-12-21 22:45:11,980 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
-2026-12-21 22:45:11,982 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
+2026-12-22 00:14:41,966 - INFO - Buscando artículos para 2026-10
+2026-12-22 00:14:41,966 - INFO - [PubMed] Buscando artículos para 2026-10...
+2026-12-22 00:14:42,922 - INFO - [PubMed] Omitidos 5 artículos fuera de 2026-10.
+2026-12-22 00:14:42,922 - INFO - [PubMed] Encontrados 16 artículos.
+2026-12-22 00:14:42,924 - INFO - [OpenAlex] Buscando artículos para 2026-10...
+2026-12-22 00:14:44,107 - INFO - [OpenAlex] Encontrados 38 artículos.
+2026-12-22 00:14:44,111 - INFO - [CrossRef] Buscando artículos para 2026-10...
+2026-12-22 00:14:51,022 - INFO - [CrossRef] Encontrados 22 artículos.
+2026-12-22 00:14:51,029 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:14:51,035 - INFO - Eliminados 24 duplicados del mismo mes.
+2026-12-22 00:14:51,035 - INFO - Omitidos 5 artículos ya registrados en meses anteriores.
+2026-12-22 00:14:51,038 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 October
@@ -122,6 +122,17 @@
      🔗 DOI: https://doi.org/10.1080/17460441.2026.2727574
      🆔 PMID: 42670235
      📝 Resumen: Epigenetic drug discovery remains a promising drug discovery strategy that has long been driven by advances in computational approaches. The subfield of epi-informatics, established more than a decade...
+
+📖 Journal of plant physiology (1 artículo(s))
+------------------------------------------------------------
+
+  1. The cell cycle machinery regulates glucose-6-phosphate dehydrogenase activity in maize.
+     📅 Fecha: 2026-Oct
+     👥 Autores: Aurora Lara-Núñez; Estefany Damaris Guerrero-Molina; Roberto Labastida-Cuevas; Rogelio Rodríguez-Sotres; Jorge Manuel Vázquez-Ramos
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1016/j.jplph.2026.154843
+     🆔 PMID: 42456620
+     📝 Resumen: Glucose-6-phosphate dehydrogenase (G6PDH), a key regulatory enzyme of the oxidative pentose phosphate pathway, plays a central role during seed germination through the generation of NADPH and metaboli...
 
 📖 Structural Chemistry (1 artículo(s))
 ------------------------------------------------------------

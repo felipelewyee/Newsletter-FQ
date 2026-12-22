@@ -1,16 +1,16 @@
-2026-12-21 22:45:12,187 - INFO - Buscando artículos para 2026-11
-2026-12-21 22:45:12,187 - INFO - [PubMed] Buscando artículos para 2026-11...
-2026-12-21 22:45:13,567 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-11.
-2026-12-21 22:45:13,567 - INFO - [PubMed] Encontrados 21 artículos.
-2026-12-21 22:45:13,568 - INFO - [OpenAlex] Buscando artículos para 2026-11...
-2026-12-21 22:45:14,584 - INFO - [OpenAlex] Encontrados 30 artículos.
-2026-12-21 22:45:14,589 - INFO - [CrossRef] Buscando artículos para 2026-11...
-2026-12-21 22:45:29,568 - INFO - [CrossRef] Encontrados 12 artículos.
-2026-12-21 22:45:29,570 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:45:29,575 - INFO - Eliminados 19 duplicados del mismo mes.
-2026-12-21 22:45:29,575 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
-2026-12-21 22:45:29,575 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
-2026-12-21 22:45:32,729 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
+2026-12-22 00:14:51,374 - INFO - Buscando artículos para 2026-11
+2026-12-22 00:14:51,374 - INFO - [PubMed] Buscando artículos para 2026-11...
+2026-12-22 00:14:52,785 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-11.
+2026-12-22 00:14:52,786 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-22 00:14:52,787 - INFO - [OpenAlex] Buscando artículos para 2026-11...
+2026-12-22 00:14:53,428 - ERROR - [OpenAlex] Error en consulta: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=institutions.id%3AI8961855%2Cfrom_publication_date%3A2026-11-01%2Cto_publication_date%3A2026-11-30%2Craw_affiliation_strings.search%3AFacultad+de+Qu%C3%ADmica&per-page=200
+2026-12-22 00:14:53,428 - INFO - [CrossRef] Buscando artículos para 2026-11...
+2026-12-22 00:15:07,691 - INFO - [CrossRef] Encontrados 12 artículos.
+2026-12-22 00:15:07,696 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:15:07,704 - INFO - Eliminados 5 duplicados del mismo mes.
+2026-12-22 00:15:07,704 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-22 00:15:07,704 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
+2026-12-22 00:15:09,172 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 November
@@ -37,7 +37,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jctc.6c01595
      🆔 PMID: 43124209
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jctcce/pap/10.1021_acs.jctc.6c01595/1/m_ct6c01595_0016.png?Expires=1800790318&Signature=vZs9zNvZ~UqiEt9kGFiAp404npG7M8tkbS3RyDWNQ3Rx-HGb-SYj-DMEDISNeZzP37udLTar~4lCfzeba0Z1Qz6f64e-90qdYwlV7L9GOl7LI0H1FDRWBiUQr2E-BeKmen3DLBgMbrgNQKSqsLuXZ~YIQhuQAyhPQy5KE9iswBKS19g2L0-8nlJPHN8XADt3WlTNBznjnguANxk1houlGcRCZIAmuUlHpW7LMhmmhN9GWZav3S3-d-gqs8I6wL0NXUgOlm1IYbCdnpAtPnZs20aMGotySDzmfVSHzPJH390undi3ZxrjLYhvLbjYdOLkA1NMdI691TsXXcvhunY79A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: By taking advantage of the fundamental convexity of the exact energy as a function of the number of electrons, we extrapolate the straight-line segments connecting the N and N + 1 states and N - 2 and...
 
 📖 Biology (1 artículo(s))
@@ -150,217 +149,29 @@
      🆔 PMID: 42971318
      📝 Resumen: Ruthenium nitrosyl (RuNO) complexes are promising photoactivated NO donors (photoNORMs), although their poor emissive properties and limited absorption within the phototherapeutic window limit their t...
 
-📖 Frontiers in Fungal Biology (1 artículo(s))
+📖 Colloids and surfaces. B, Biointerfaces (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Maize-derived benzoxazolinone induces oxidative stress in Fusarium verticillioides and modulates fumonisin B1 production
-     📅 Fecha: 2026-11-30
-     👥 Autores: Fabiola Camacho-Gamiño; Mayte García-López; Delia Luisa Rodríguez‐Bustos; Jesús Beltrán-Pérez; Manuel Gutiérrez‐Aguilar; Javier Plasencia
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3389/ffunb.2026.2002167
-     🆔 OpenAlex: https://openalex.org/W7241573910
-     📝 Resumen: Fusarium verticillioides is one of the main fungal pathogens in maize worldwide, causing diseases at all stages of plant development. This fungus produces fumonisins, mycotoxins that contribute to vir...
+  1. Electroactive collagen nanofibrous scaffolds stabilized with polyphenols, dopamine, and reduced graphene oxide for infection-resistant bone regeneration.
+     📅 Fecha: 2026-Nov
+     👥 Autores: Luisbel González; Yenisleidys Fernández; Víctor M Perez-Puyana; Francisco José Ostos; Mohammed Benhnia; Emilio Bucio; Katherina Fernández; Alberto Romero
+     🌐 Fuente: PubMed
+     🔗 DOI: https://doi.org/10.1016/j.colsurfb.2026.115962
+     🆔 PMID: 42398358
+     📝 Resumen: Electrospun scaffolds intended for post-resection bone reconstruction in osteosarcoma must combine ECM-mimetic architecture with sustained resistance to infection, oxidative stress, and premature func...
 
 📖 The Canadian Journal of Chemical Engineering (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Thermodynamic sensitivity and transferability limitations of Pharma Mod UNIFAC for aqueous solubility prediction of sulfonamide APIs
-     📅 Fecha: 2026-11-03
-     👥 Autores: Geovanny E. Pan‐Echeverría; Fernando Barragán-Aroche; María de Lourdes Mayet‐Cruz; Helgi Helene Jung-Cook
-     🌐 Fuente: OpenAlex
+  1. Thermodynamic sensitivity and transferability limitations of Pharma Mod
+                    <scp>UNIFAC</scp>
+                    for aqueous solubility prediction of sulfonamide
+                    <scp>APIs</scp>
+     📅 Fecha: 2026-11-3
+     👥 Autores: Geovanny E. Pan‐Echeverría; José Fernando Barragán‐Aroche; María de Lourdes Mayet‐Cruz; Helgi Jung‐Cook
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.1002/cjce.70631
-     🆔 OpenAlex: https://openalex.org/W7225183307
-     📝 Resumen: Predicting the aqueous solubility of active pharmaceutical ingredients (APIs) remains challenging because highly dilute systems are particularly sensitive to activity‐coefficient calculations and soli...
-
-📖 Food Analytical Methods (1 artículo(s))
-------------------------------------------------------------
-
-  1. A Combined SPE/d-SPE Method Coupled with HPLC-UV for Trace Determination of Triazine Herbicides in Orange and Other Citrus Juices
-     📅 Fecha: 2026-11-18
-     👥 Autores: Martha Patricia García de Llasera; Irving Alvarado Rosario; Lucero Velazquez Montalvo
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1007/s12161-026-03361-9
-     🆔 OpenAlex: https://openalex.org/W7236020717
-
-📖 Physica B Condensed Matter (1 artículo(s))
-------------------------------------------------------------
-
-  1. Strain engineering of band inversion in InSb without spin–orbit coupling
-     📅 Fecha: 2026-11-04
-     👥 Autores: Ecker Yael Márquez Rico; Marco Polo Jimenez‑Segura
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.physb.2026.419588
-     🆔 OpenAlex: https://openalex.org/W7204552943
-     📝 Resumen: Indium antimonide (InSb) is a narrow-gap III–V semiconductor whose electronic structure is highly sensitive to relativistic effects and lattice distortions. Using density functional theory within the ...
-
-📖 Toxicology and Environmental Health Sciences (1 artículo(s))
-------------------------------------------------------------
-
-  1. Detection of contaminants in wells from Yucatan, Mexico: evaluation of potential cytogenotoxicity using the Allium fistulosum bioassay
-     📅 Fecha: 2026-11-19
-     👥 Autores: María Concepción Gómez-Maldonado; Elsa Noreña‐Barroso; Flor Árcega-Cabrera; Ismael Oceguera‐Vargas; Gabriela Rodríguez‐Fuentes
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1007/s13530-026-00344-5
-     🆔 OpenAlex: https://openalex.org/W7236599964
-
-📖 Toxicon (1 artículo(s))
-------------------------------------------------------------
-
-  1. Unveiling the proteomic complexity of Poecilotheria regalis venom
-     📅 Fecha: 2026-11-23
-     👥 Autores: Michell García-García; Lorena Hernández-Orihuela; Antonio Romo‐Mancillas; José Alejandro García-Arredondo
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.toxicon.2026.109372
-     🆔 OpenAlex: https://openalex.org/W7238775914
-
-📖 Elsevier eBooks (1 artículo(s))
-------------------------------------------------------------
-
-  1. Mechanism of Progesterone Action in the Brain
-     📅 Fecha: 2026-11-25
-     👥 Autores: Oscar González Flores; Raymundo D Ordóñez; Ofir Picazo; James G. Pfaus; Ericka K. P. Almeida-Aguirre; Alejandra Martínez‐Ibarra; Marco Antonio Cerbón
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/b978-0-443-33657-7.00007-5
-     🆔 OpenAlex: https://openalex.org/W7239888177
-
-📖 Journal of Vacuum Science & Technology A: Vacuum, Surfaces, and Films (1 artículo(s))
-------------------------------------------------------------
-
-  1. From percolation and in situ resistance measurements to tunable plasmonics: Reproducible self-assembly by thermal evaporation of small, close-packed gold nanoparticles
-     📅 Fecha: 2026-11-19
-     👥 Autores: Lilia García Rosales; Andrea Zamora Valdéz; Susana Hernández López; Delfino Reyes; J. A. Reyes‐Esqueda; Enrique Vigueras‐Santiago
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1116/6.0005841
-     🆔 OpenAlex: https://openalex.org/W7236720348
-     📝 Resumen: Gold nanostructures exhibit optical properties that are highly sensitive to their morphology, making precise control over nanoparticle growth a key challenge for plasmonic response. In this work, we r...
-
-📖 MRS Advances (1 artículo(s))
-------------------------------------------------------------
-
-  1. Theoretical study of Fréchet-type dendrimers bearing an EDTA core and peripheral β-cyclodextrin units: A comparison with PAMAM-like systems
-     📅 Fecha: 2026-11-04
-     👥 Autores: Hector Luis Valdés-Negrín; Aldo S. Estrada‐Montaño; David García-Bassoco; Josue Valdes‐García; Fabián Cuétara‐Guadarrama; Mireille Vonlanthen; María Josefa Bernad‐Bernad; Ernesto Rivera
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1557/s43580-026-01810-5
-     🆔 OpenAlex: https://openalex.org/W7225239885
-
-📖 Regional Studies in Marine Science (1 artículo(s))
-------------------------------------------------------------
-
-  1. Growth analysis of holopelagic Sargassum spp.: Experimental evidence for a lower salinity optimum
-     📅 Fecha: 2026-11-01
-     👥 Autores: Montserrat Gutiérrez-Castañeda; Karla Itzel Cisneros-Ramos; M. Guadalupe Barba Santos; Korynthia López-Aguiar; Fernanda Lases-Hernández; Jessica Olivares Amador; Brigitta Ine Van Tussenbroek; Edén Magaña‐Gallegos
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.rsma.2026.105643
-     🆔 OpenAlex: https://openalex.org/W7225422804
-
-📖 Analytica—A Journal of Analytical Chemistry and Chemical Analysis (1 artículo(s))
-------------------------------------------------------------
-
-  1. Prediction of Asphaltenes Content and Total Acid Number of Mexican Crude Oil by Infrared Spectroscopy and Chemometric Modelling
-     📅 Fecha: 2026-11-16
-     👥 Autores: F. Anguebes-Franseschi; Joel Vargas; Mohamed Abatal; O. May Tzuc; Gloria Castillo-Martínez; Alejandro Ruiz-Marín; Yunuén Canedo-López; Indra Escalante-Heredia; Claudia Aguilar; Hussain Alazki
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3390/analytica7040100
-     🆔 OpenAlex: https://openalex.org/W7234361355
-     📝 Resumen: This study involved developing chemometric models to predict the concentration of asphaltenes and the total acid number (TAN) in heavy and extra-heavy crude oils extracted from reservoirs in the Bay o...
-
-📖 Microbial Pathogenesis (1 artículo(s))
-------------------------------------------------------------
-
-  1. Azelaic acid as a novel antivirulence agent against Pseudomonas aeruginosa: In silico, in vitro and in vivo efficacy and biocompatibility
-     📅 Fecha: 2026-11-02
-     👥 Autores: Maciel Espinosa Arriaga; Ana Paula Palacios-Rodriguez; Rodolfo García‐Contreras; Geovany Esther Hu Oxte; Maricruz Sanchez Magana; Gabriel Martínez González; Alejandra Ramírez-Villalva; Jorge Ángel Almeida Villegas
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.micpath.2026.108909
-     🆔 OpenAlex: https://openalex.org/W7138882296
-
-📖 Next Sustainability (1 artículo(s))
-------------------------------------------------------------
-
-  1. Green synthesized ZnO from Tagetes lucidaCav. extract for environmental remediation and wheat germination effect
-     📅 Fecha: 2026-11-18
-     👥 Autores: Noa Eunice Escárcega Ochoa; Rubén César Villarreal Sánchez; Alfredo Rafael Vilchis Nestor; Priscy Alfredo Luque
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.nxsust.2026.100594
-     🆔 OpenAlex: https://openalex.org/W7236300738
-     📝 Resumen: Zinc oxide semiconductors were synthesized using an aqueous extract of the common garden herb Tagetes lucida Cav. (Asteraceae) Its high content of flavonoids, polyphenols, and coumarins act as natural...
-
-📖 Colloids and Surfaces C: Environmental Aspects (1 artículo(s))
-------------------------------------------------------------
-
-  1. Removing aqueous dye pollutants through tailored poly(ethylene-co-acrylic acid) (PEAA) microstructures obtained by electrospinning fiber deposition
-     📅 Fecha: 2026-11-01
-     👥 Autores: Alejandra Pérez-Nava; Sara Chávez-Vera; J. Betzabe González‐Campos; Víctor Varela-Guerrero; Gregorio Guzmán‐González; Bernardo A. Frontana‐Uribe
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.colsuc.2026.100112
-     🆔 OpenAlex: https://openalex.org/W7234180087
-     📝 Resumen: ABSTRACT The electrospinning of poly(ethylene- co -acrylic acid) (PEAA) was systematically studied to produce microstructured materials with tunable absorptive capacity for the dyes methylene blue (MB...
-
-📖 Geological Journal (1 artículo(s))
-------------------------------------------------------------
-
-  1. Assessment of Zirconium‐Enriched Late Holocene Sediments in the Karstic Yucatan Peninsula as Potential Distal‐Source Inputs Into Lake Kaná, Southeast Mexico
-     📅 Fecha: 2026-11-20
-     👥 Autores: Haydar B Martinez-Dyrzo; Priyadarsi Debajyoti Roy; Benjamin Keenan; Irma Gabriela Vargas-Martínez; Daniel Rosas; Luis A. Ladino
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1002/gj.70558
-     🆔 OpenAlex: https://openalex.org/W7237359945
-     📝 Resumen: Source identification of terrigenous fractions in karstic lacustrine archives has always been challenging. Low relief, limited surface drainage and heterogeneous shallow soils in the Yucatan Peninsula...
-
-📖 Botanical Sciences (1 artículo(s))
-------------------------------------------------------------
-
-  1. Reproductive systems in Strombocactus (Cactoideae, Cactaceae): implications for their conservation and taxonomy
-     📅 Fecha: 2026-11-25
-     👥 Autores: Aldebaran Camacho-Velázquez; Daniel Sánchez; María C. Mandujano; Sandra Rios‐Carrasco; Judith Márquez‐Guzmán; Sonia Vázquez‐Santana
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.17129/botsci.3961
-     🆔 OpenAlex: https://openalex.org/W7240078106
-     📝 Resumen: Background: Strombocactus is a threatened lineage endemic to restricted areas, and declining populations. Reproductive strategies of each Strombocactus taxon are crucial for understanding population d...
-
-📖 European Polymer Journal (1 artículo(s))
-------------------------------------------------------------
-
-  1. Temporal control and kinetic modeling of an oxygen-tolerant aqueous RAFT photopolymerization of N-isopropylacrylamide
-     📅 Fecha: 2026-11-05
-     👥 Autores: Miguel Rosales‐Guzmán; Porfirio López‐Domínguez; Carlos Guerrero‐Sánchez; Maricela García‐Zamora; Ulrich S. Schubert; Enrique Saldívar‐Guerra
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.eurpolymj.2026.115198
-     🆔 OpenAlex: https://openalex.org/W7225260790
-
-📖 Frontiers in Food Science and Technology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Culturable bacterial diversity in a recirculating aquaculture system for sole fish farming: analysis of potential pathogens and putative bioremediation, probiotic and antimicrobial significance
-     📅 Fecha: 2026-11-05
-     👥 Autores: Bárbara V. Gonçalves; Pablo Suárez‐Moo; Alejandra Prieto‐Davó; Carlos Marques; Rita Gonçalves Sobral; Susana P. Gaudêncio
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3389/frfst.2026.1937824
-     🆔 OpenAlex: https://openalex.org/W4403226297
-     📝 Resumen: Understanding the bacterial diversity present in recirculating aquaculture systems (RAS) is essential for identifying potential pathogens and taxa with bioremediation and biotechnological relevance, p...
-
-📖 Journal of Molecular Structure (1 artículo(s))
-------------------------------------------------------------
-
-  1. Synthesis, characterization, thin film formation, and semiconducting properties of a small-molecule chalcone derivative with an auxiliary acceptor unit
-     📅 Fecha: 2026-11-21
-     👥 Autores: Gabriela A. Sosa Ortiz; Violeta Álvarez-Venicio; Fabian R. Ordoñez-Moreno; Tomás Guerrero; Emilio Orgaz; Abraham Martínez-González; Víctor H. Meza-Laguna; Margarita Rivera; María del Pilar Carreón-Castro
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.molstruc.2026.148161
-     🆔 OpenAlex: https://openalex.org/W7237012577
-     📝 Resumen: Herein, we report the synthesis and characterization of a novel chalcone derivative (Chalcone-TPA), prepared via the condensation of TPA-Ac with 4-( N,N -dimethylamino)benzaldehyde. The compound exhib...
-
-📖 Energies (1 artículo(s))
-------------------------------------------------------------
-
-  1. Surfactant-Stabilized Iron Oxide–Decorated Halloysite Nanotubes for EOR in Carbonate Porous Media
-     📅 Fecha: 2026-11-27
-     👥 Autores: Efrén Pérez-Pérez; Roberto Carlos Ruiz-Ortega; José Álvaro Chávez-Carvayar; José Luis Mendoza de la Cruz; Edgar R. Mendoza-Torres; Simón López‐Ramírez; Yolanda Marina Vargas-Rodríguez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3390/en19235766
-     🆔 OpenAlex: https://openalex.org/W7240254149
-     📝 Resumen: Surfactant–nanoparticle formulations offer potential for enhanced oil recovery (EOR) in carbonate reservoirs. Iron oxide–decorated halloysite nanotubes (IO@HNTs), containing Fe3O4 and FeOOH, were prep...
+     📝 Resumen: Abstract Predicting the aqueous solubility of active pharmaceutical ingredients (APIs) remains challenging because highly dilute systems are particularly sensitive to activity‐coefficient calculations...
 
 📖 Journal of Food Science (1 artículo(s))
 ------------------------------------------------------------
@@ -372,6 +183,16 @@
      🔗 DOI: https://doi.org/10.1111/1750-3841.71629
      📝 Resumen: ABSTRACT Nanocomposite films represent a sustainable alternative to petroleum‐based polymers by offering advanced functional properties with reduced environmental impact. This study developed antibact...
 
+📖 Geological Journal (1 artículo(s))
+------------------------------------------------------------
+
+  1. Assessment of Zirconium‐Enriched Late Holocene Sediments in the Karstic Yucatan Peninsula as Potential Distal‐Source Inputs Into Lake Kaná, Southeast Mexico
+     📅 Fecha: 2026-11-20
+     👥 Autores: Haydar B. Martínez‐Dyrzo; Priyadarsi D. Roy; Benjamin Gwinneth; Irma G. Vargas‐Martinez; Daniel Rosas; Luis A. Ladino
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/gj.70558
+     📝 Resumen: ABSTRACT Source identification of terrigenous fractions in karstic lacustrine archives has always been challenging. Low relief, limited surface drainage and heterogeneous shallow soils in the Yucatan ...
+
 📖 Water (1 artículo(s))
 ------------------------------------------------------------
 
@@ -382,6 +203,18 @@
      🔗 DOI: https://doi.org/10.3390/w18222808
      📝 Resumen: Ibuprofen is one of the most consumed pharmaceutical and is only partially removed by conventional wastewater treatment. Fenton oxidation can degrade it, but reagent use, ferric sledge and residual ir...
 
+📖 Journal of Vacuum Science &amp; Technology A (1 artículo(s))
+------------------------------------------------------------
+
+  1. From percolation and
+                    <i>in situ</i>
+                    resistance measurements to tunable plasmonics: Reproducible self-assembly by thermal evaporation of small, close-packed gold nanoparticles
+     📅 Fecha: 2026-11-19
+     👥 Autores: Lilia García Rosales; Andrea Zamora Valdéz; Susana Hernández López; Delfino Reyes Contreras; J. A. Reyes Esqueda; Enrique Vigueras Santiago
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1116/6.0005841
+     📝 Resumen: Gold nanostructures exhibit optical properties that are highly sensitive to their morphology, making precise control over nanoparticle growth a key challenge for plasmonic response. In this work, we r...
+
 📖 International Journal of Molecular Sciences (1 artículo(s))
 ------------------------------------------------------------
 
@@ -391,3 +224,13 @@
      🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.3390/ijms27219898
      📝 Resumen: Adipogenesis is regulated by histone modifications associated with chromatin accessibility. These modifications include histone H3 lysine 9 acetylation (H3K9ac), a mark linked to transcriptional activ...
+
+📖 Frontiers in Fungal Biology (1 artículo(s))
+------------------------------------------------------------
+
+  1. Maize-derived benzoxazolinone induces oxidative stress in Fusarium verticillioides and modulates fumonisin B1 production
+     📅 Fecha: 2026-11-30
+     👥 Autores: Fabiola Camacho-Gamiño; Mayte García-López; Delia Luisa Rodríguez-Bustos; Jesús Beltrán-Pérez; Manuel Gutiérrez-Aguilar; Javier Plasencia
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3389/ffunb.2026.2002167
+     📝 Resumen: Fusarium verticillioides is one of the main fungal pathogens in maize worldwide, causing diseases at all stages of plant development. This fungus produces fumonisins, mycotoxins that contribute to vir...

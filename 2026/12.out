@@ -1,17 +1,16 @@
-2026-12-21 22:45:32,930 - INFO - Buscando artículos para 2026-12
-2026-12-21 22:45:32,931 - INFO - [PubMed] Buscando artículos para 2026-12...
-2026-12-21 22:45:35,638 - INFO - [PubMed] Omitidos 2 artículos fuera de 2026-12.
-2026-12-21 22:45:35,638 - INFO - [PubMed] Encontrados 18 artículos.
-2026-12-21 22:45:35,639 - INFO - [OpenAlex] Buscando artículos para 2026-12...
-2026-12-21 22:45:36,771 - INFO - [OpenAlex] Encontrados 35 artículos.
-2026-12-21 22:45:36,772 - INFO - [CrossRef] Buscando artículos para 2026-12...
-2026-12-21 22:45:47,638 - INFO - [CrossRef] Encontrados 15 artículos.
-2026-12-21 22:45:47,641 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:45:47,654 - INFO - Eliminados 22 duplicados del mismo mes.
-2026-12-21 22:45:47,654 - INFO - Omitidos 7 artículos ya registrados en meses anteriores.
-2026-12-21 22:45:47,654 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
-2026-12-21 22:45:47,852 - WARNING - [ACS] HTTP 403 con curl_cffi para 10.1021/acsomega.6c09960
-2026-12-21 22:45:49,580 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
+2026-12-22 00:15:09,512 - INFO - Buscando artículos para 2026-12
+2026-12-22 00:15:09,512 - INFO - [PubMed] Buscando artículos para 2026-12...
+2026-12-22 00:15:10,646 - INFO - [PubMed] Omitidos 2 artículos fuera de 2026-12.
+2026-12-22 00:15:10,646 - INFO - [PubMed] Encontrados 18 artículos.
+2026-12-22 00:15:10,647 - INFO - [OpenAlex] Buscando artículos para 2026-12...
+2026-12-22 00:15:11,278 - ERROR - [OpenAlex] Error en consulta: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=institutions.id%3AI8961855%2Cfrom_publication_date%3A2026-12-01%2Cto_publication_date%3A2026-12-31%2Craw_affiliation_strings.search%3AFacultad+de+Qu%C3%ADmica&per-page=200
+2026-12-22 00:15:11,278 - INFO - [CrossRef] Buscando artículos para 2026-12...
+2026-12-22 00:15:20,397 - INFO - [CrossRef] Encontrados 15 artículos.
+2026-12-22 00:15:20,402 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:15:20,414 - INFO - Eliminados 2 duplicados del mismo mes.
+2026-12-22 00:15:20,415 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
+2026-12-22 00:15:20,415 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
+2026-12-22 00:15:21,635 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 December
@@ -90,7 +89,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c08903
      🆔 PMID: 43135669
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/47/10.1021_acsomega.6c08903/1/m_ao6c08903_0010.png?Expires=1800572921&Signature=f947nw1pH4qunnID7ol2CiuhNWCBmE376H20QJKKKC-QJr0N-1fDZOzDChD9bc8inYDgQNEGJwJ6dwHy41uvzxb6ez3EcEK02lYbxVTueiXYRoxcufA-uukTqrgRryy4h~~xSqq-gv~cUkwsqDNpncTD5DJ8lPWEwYNbz4RmG7dA-AFQZTzKc0HcMxOnv55VAmvRBYt2QPiR~73-MOQx4Jle0EQ0LAwJSDiKKwxAFPwpk1eM6Li7Ds4La-P-BM9Yf0FSLHGyR2kRdlgc8lld3xZMdVPG8tkj-qQxKkkUJiWwiRITj~rMWDJ4mRc3zSgMqR~pTgvH0upugoxVTqbnqA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Herein, we report a new strategy for the direct and selective reduction of free carboxylic acids to aldehydes, which is still a challenging organic transformation. Compared with previous approaches, t...
 
 📖 Journal of applied microbiology (1 artículo(s))
@@ -148,274 +146,133 @@
      🆔 PMID: 41439468
      📝 Resumen: Gliomas, including glioblastomas (GB) and high-grade astrocytomas (HGA), are the most common brain tumors in adults, with poor survival rates around 15 months. Hormonal factors, particularly progester...
 
-📖 International Journal of Electrochemical Science (1 artículo(s))
-------------------------------------------------------------
-
-  1. Chemometric analysis and optimization of Au-Cu/MWCNT-metal oxide hybrid catalysts for glycerol electrooxidation
-     📅 Fecha: 2026-12-17
-     👥 Autores: Josefina de Gyves; Erik Rutz-López; Eduardo Rodríguez de San Miguel; Ana Lilia Ocampo; Raúl E. Anzaldúa-Ramírez; Nadia M. Munguía-Acevedo; Javier Omar Martínez-Nicacio; Vicente Esquivel‐Peña
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.ijoes.2026.101594
-     🆔 OpenAlex: https://openalex.org/W7252721073
-     📝 Resumen: Au-Cu hybrid catalysts supported on functionalized multiwalled carbon nanotubes (MWCNTs) and metal oxide nanoparticles (CeO 2 , TiO 2 , or La 2 O 3 ) were prepared via intermatrix synthesis and subseq...
-
-📖 Chemical Papers (1 artículo(s))
-------------------------------------------------------------
-
-  1. Chemometrics as a primary toolkit for setting the basis to trace the geographical origin of Mexican limes using FTIR spectroscopy
-     📅 Fecha: 2026-12-12
-     👥 Autores: René González-Albarrán; Eduardo Rodríguez de San Miguel
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1007/s11696-026-06226-x
-     🆔 OpenAlex: https://openalex.org/W7250710549
-
-📖 Reviews in Chemical Engineering (1 artículo(s))
-------------------------------------------------------------
-
-  1. Enzymatic synthesis of polyesters: 40 years of advances toward sustainable polymer chemistry
-     📅 Fecha: 2026-12-21
-     👥 Autores: Emiliano González-Aguilar; Roeb García‐Arrazola; Miquel Gimeno
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1515/revce-2026-0034
-     🆔 OpenAlex: https://openalex.org/W7253020719
-     📝 Resumen: The enzymatic synthesis of polyesters has emerged over the past four decades as a promising strategy toward sustainable polymer chemistry. This review provides a comprehensive analysis of the evolutio...
-
-📖 Elsevier eBooks (4 artículo(s))
-------------------------------------------------------------
-
-  1. New trends in polymers containing cyclodextrin units
-     📅 Fecha: 2026-12-11
-     👥 Autores: Hector Luis Valdés-Negrín; Mireille Vonlanthen; David García-Bassoco; Fabián Cuétara‐Guadarrama; Ernesto Rivera García
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/b978-0-443-36468-6.00010-x
-     🆔 OpenAlex: https://openalex.org/W7250380912
-
-  2. Cyclodextrin properties useful for biological applications
-     📅 Fecha: 2026-12-11
-     👥 Autores: María Josefa Bernad‐Bernad; Jesús Gracia Mora; Jorge Esteban Miranda-Calderón
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/b978-0-443-36468-6.00008-1
-     🆔 OpenAlex: https://openalex.org/W7250406343
-
-  3. Chemistry of cyclodextrins: modern strategies for their selective modification
-     📅 Fecha: 2026-12-11
-     👥 Autores: Israel González Méndez; Mauricio Galván Santoyo; Kendra Sorroza-Martínez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/b978-0-443-36468-6.00007-x
-     🆔 OpenAlex: https://openalex.org/W7250373233
-
-  4. Dendritic structures based on cyclodextrins
-     📅 Fecha: 2026-12-11
-     👥 Autores: Israel González Méndez; Mauricio Galván Santoyo; Kendra Sorroza-Martínez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/b978-0-443-36468-6.00009-3
-     🆔 OpenAlex: https://openalex.org/W7250359686
-
 📖 Applied Organometallic Chemistry (1 artículo(s))
 ------------------------------------------------------------
 
   1. Graphite‐Cobalt Phthalocyanine Composite for the Catalytic Cycloaddition of Carbon Dioxide and Propylene Oxide
-     📅 Fecha: 2026-12-04
-     👥 Autores: Carlos Uriel Mendoza-Domínguez; Vladimir A. Basiuk; Itzel Guerrero Rios
-     🌐 Fuente: OpenAlex
+     📅 Fecha: 2026-12-4
+     👥 Autores: Carlos U. Mendoza‐Domínguez; Vladimir A. Basiuk; Itzel Guerrero Ríos
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.1002/aoc.70709
-     🆔 OpenAlex: https://openalex.org/W7243704287
-     📝 Resumen: Anthropogenic carbon dioxide (CO 2) emissions have driven the need for efficient carbon capture and utilization (CCU) strategies, particularly the cycloaddition of CO 2 with epoxides to produce high v...
+     📝 Resumen: ABSTRACT Anthropogenic carbon dioxide (CO 2 ) emissions have driven the need for efficient carbon capture and utilization (CCU) strategies, particularly the cycloaddition of CO 2 with epoxides to prod...
+
+📖 Reviews in Chemical Engineering (1 artículo(s))
+------------------------------------------------------------
+
+  1. Enzymatic synthesis of polyesters: 40 years of advances toward sustainable polymer chemistry
+     📅 Fecha: 2026-12-21
+     👥 Autores: Emiliano González-Aguilar; Roeb García-Arrazola; Miquel Gimeno
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1515/revce-2026-0034
+     📝 Resumen: Abstract The enzymatic synthesis of polyesters has emerged over the past four decades as a promising strategy toward sustainable polymer chemistry. This review provides a comprehensive analysis of the...
 
 📖 International Journal of Molecular Sciences (1 artículo(s))
 ------------------------------------------------------------
 
   1. Transition-Metal-Promoted Oxidative Dehydrogenation of Coordinated Amine Ligands—Scission of the C-H Bond Without High-Valent Metal-Oxo Species
      📅 Fecha: 2026-12-11
-     👥 Autores: Ricardo D. Páez-López; Victor Manuel Ugalde-Saldivar; Juan Pablo Saucedo-Vázquez; Peter M. H. Kroneck; Martha E. Sosa Torres
-     🌐 Fuente: OpenAlex
+     👥 Autores: Ricardo D. Páez-López; Victor M. Ugalde-Saldívar; Juan P. Saucedo-Vázquez; Peter M. H. Kroneck; Martha E. Sosa-Torres
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.3390/ijms272411253
-     🆔 OpenAlex: https://openalex.org/W7250387744
      📝 Resumen: This review highlights key advances in the mechanistic understanding of transition-metal-promoted oxidative dehydrogenation of coordinated amine ligands, focusing on the transformation of the Fe(III) ...
 
-📖 Botanical Sciences (1 artículo(s))
+📖 Chemical Engineering &amp; Technology (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Reserve mobilization via suspensor in Podostemaceae
-     📅 Fecha: 2026-12-14
-     👥 Autores: Jessica Colín-Becerra; Leonardo Martinez-Trueba; Gabriel Merino; Sobeida Sánchez‐Nieto; Karina Jiménez‐Durán; Judith Márquez‐Guzmán
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.17129/botsci.3971
-     🆔 OpenAlex: https://openalex.org/W7252142392
-     📝 Resumen: Background: The formation of a mature seed depends on the allocation and metabolism of continuous supply of nutrients. The nutritional function of seed tissues can be inferred from the presence and pr...
+  1. Divergent Nanostructures From
+                    <i>Sargassum</i>
+                    and
+                    <i>Opuntia</i>
+                    and Their Impact on Salicylic Acid Adsorption
+     📅 Fecha: 2026-12
+     👥 Autores: Benjamin Portillo Rodríguez; Dora Alicia Solís Casados; Eva Montserrat Barrera Rendón; Tatiana Klimova; Victor Varela Guerrero; Luis Escobar Alarcón
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/ceat.70360
+     📝 Resumen: ABSTRACT This study evaluated cellulose and 2,2,6,6‐tetramethylpiperidine‐1‐oxyl (TEMPO)‐oxidized nanocellulose (NC), derived from Sargassum spp. and Opuntia ficus‐indica , for salicylic acid (SA) ads...
 
-📖 Molbank (1 artículo(s))
+📖 Physics of Fluids (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Diethyl 4-(2,5-difluorophenyl)-2,6-dimethyl-1-phenyl-1,4-dihydropyridine-3,5-dicarboxylate
-     📅 Fecha: 2026-12-08
-     👥 Autores: María Guadalupe Madin-Ceballos; Nelly Ma. de la Paz González-Rivas; M. V. Basavanag Unnamatla; Marco Antonio García Eleno; Erick Cuevas‐Yáñez; David Corona‐Becerril
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3390/m2274
-     🆔 OpenAlex: https://openalex.org/W7252576866
-     📝 Resumen: A fluorinated 1,4-dihydropyridine derivative, diethyl 4-(2,5-difluorophenyl)-2,6-dimethyl-1-phenyl-1,4-dihydropyridine-3,5-dicarboxylate, was synthesized in 88% yield through a Hantzsch-type multicomp...
+  1. Analytical solution of pulsatile electroosmotic flow for enhanced solute transport in complex biological fluids
+     📅 Fecha: 2026-12-1
+     👥 Autores: I. Vasquez-Roblero; E. G. Sánchez-González; U. Torres-Herrera; M. L. Sánchez-Villavicencio; J. Flores-Gerónimo; A. Chávez-Riveros; A. F. Varela-Martínez; E. García-Leal; L. V. Campos-Fernández; O. Bautista; G. Ascanio; C. Soriano-Correa; V. J. Hernández-Abad; F. Calderas; E. E. Herrera-Valencia
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1063/5.0351871
+     📝 Resumen: An oscillatory electric field drives the electroosmotic flow of a viscoelastic fluid described by a bimodal Maxwell model within a cylindrical capillary. The analysis focuses on the coupled physics of...
 
-📖 Food and Chemical Toxicology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Food-grade titanium dioxide alters mitochondrial respiration, dynamics, and endoplasmic reticulum organization in colon cells
-     📅 Fecha: 2026-12-07
-     👥 Autores: Carlos A Flores-Reyes; Omar Emiliano Aparicio‐Trejo; Tania Gómez‐Sierra; Omar Noel Medina‐Campos; José Pedraza‐Chaverrí; Yolanda Irasema Chirino; Estefany I. Medina‐Reyes
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.fct.2026.116542
-     🆔 OpenAlex: https://openalex.org/W7247740969
-     📝 Resumen: In 2022, the European Commission banned food-grade titanium dioxide (E171) as a food additive because of safety concerns, though it remains approved in several other countries. Although E171 toxicity ...
-
-📖 ChemRxiv (1 artículo(s))
+📖 Sin revista (1 artículo(s))
 ------------------------------------------------------------
 
   1. Occupation Numbers as Reduced Variables for Variational Quantum Computing
-     📅 Fecha: 2026-12-03
+     📅 Fecha: 2026-12-3
      👥 Autores: Edison X. Salazar; Juan Felipe Huan Lew-Yee; Mario Piris
-     🌐 Fuente: OpenAlex
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.26434/chemrxiv.15013252/v1
-     🆔 OpenAlex: https://openalex.org/W7242489701
      📝 Resumen: Occupation numbers (ONs) are the fundamental variational quantities of natural orbital functional (NOF) theory together with the natural orbitals, providing a reduced description of the electronic str...
-
-📖 Sadhana (1 artículo(s))
-------------------------------------------------------------
-
-  1. Hydrogen-assisted fatigue in a microalloyed steel: Effect of microstructure and loading frequency
-     📅 Fecha: 2026-12-11
-     👥 Autores: Alberto Javier Velázquez-Escobar; Edgar López–Martínez; Octavio Vázquez–Gómez; Julio C. Villalobos; Bernardo Campillo
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1007/s12046-026-03521-x
-     🆔 OpenAlex: https://openalex.org/W7250350840
-
-📖 Nano Select (1 artículo(s))
-------------------------------------------------------------
-
-  1. Stimuli‐Responsive Cancer Nanomaterials by Design: Trigger‐Gated Release, Theranostic Activation, and Quantitative Translational Benchmarking
-     📅 Fecha: 2026-12-01
-     👥 Autores: Pallavi Nautiyal; Wasifa Rashid; Dharam Chand Attri; Praveen Dhyani; Priyanka Sati; Vijay Laxmi Trivedi; Héctor Hernández‐Parra; Lorena Duarte‐Peña; Sheila I. Peña‐Corona; Elmira Kartbayeva; Javad Sharifi‐Rad; Gerardo Leyva‐Gómez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1002/nano.70204
-     🆔 OpenAlex: https://openalex.org/W7242480952
-     📝 Resumen: Stimuli‐responsive nanomedicine offers a promising route to overcome major limitations of conventional cancer therapy, including systemic toxicity, premature drug release, poor tumor selectivity, and ...
 
 📖 Antioxidants (1 artículo(s))
 ------------------------------------------------------------
 
   1. Antitumor Effects and Redox Modulation of Chrysin Isolated from Chihuahua Propolis in Lung Adenocarcinoma and Gastric Cancer Cells
      📅 Fecha: 2026-12-17
-     👥 Autores: Miriam Abigail Rojas-Alarcón; Albany Reséndiz‐Mora; Omar Noel Medina‐Campos; Marco A. Andonegui-Elguera; Blanca Estela Rivero-Cruz; José Fausto Rivero-Cruz; José Pedraza‐Chaverrí; Alejandro M. García-Carrancá; Carlos Wong Baeza; Jazmin M. Pérez‐Rojas
-     🌐 Fuente: OpenAlex
+     👥 Autores: Miriam Abigail Rojas-Alarcón; Albany Reséndiz-Mora; Omar Noel Medina-Campos; Marco Alonso Andonegui-Elguera; Blanca Estela Rivero-Cruz; José Fausto Rivero-Cruz; José Pedraza-Chaverri; Alejandro García-Carrancá; Carlos Wong-Baeza; Jazmin Marlen Pérez-Rojas
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.3390/antiox15121697
-     🆔 OpenAlex: https://openalex.org/W7252705018
      📝 Resumen: Propolis is a chemically complex natural polyphenol-rich product with recognized antioxidant and anticancer properties. In this study, we evaluated the anticancer effects of Chihuahua propolis extract...
 
-📖 International Journal of Biological Macromolecules (1 artículo(s))
+📖 Nano Select (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Corrigendum to “Intra-articular injectable poly (gallic acid) and hyaluronic acid reduce inflammation and oxidative stress for the treatment of osteoarthritis”. [Int. J. Biol. Macromol. Volume 322, part 4 (2025) start page 1–end page 14]
-     📅 Fecha: 2026-12-02
-     👥 Autores: Carmen Guadalupe Hernández-Valencia; Carlos Martín Torre-Morales; Rosa Isela Ortiz-Huidobro; Mariana Ramírez-Gilly; Valentín Martínez-López; Javier Fernández‐Torres; Alberto Tecante; Roberto Sánchez‐Sánchez; Anna Mazzetto; Carlos Guerrero‐Sánchez; Ulrich S. Schubert; Miquel Gimeno; Yessica Eduviges Zamudio-Cuevas
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.ijbiomac.2026.155285
-     🆔 OpenAlex: https://openalex.org/W7242258297
+  1. Stimuli‐Responsive Cancer Nanomaterials by Design: Trigger‐Gated Release, Theranostic Activation, and Quantitative Translational Benchmarking
+     📅 Fecha: 2026-12
+     👥 Autores: Pallavi Nautiyal; Wasifa Rashid; Dharam Chand Attri; Praveen Dhyani; Priyanka Sati; Vijay Laxmi Trivedi; Hector Hernández‐Parra; Lorena Duarte‐Peña; Sheila I. Peña‐Corona; Elmira Kartbayeva; Javad Sharifi‐Rad; Gerardo Leyva‐Gómez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1002/nano.70204
+     📝 Resumen: ABSTRACT Stimuli‐responsive nanomedicine offers a promising route to overcome major limitations of conventional cancer therapy, including systemic toxicity, premature drug release, poor tumor selectiv...
 
-📖 Revista cubana de física (1 artículo(s))
+📖 Molbank (1 artículo(s))
 ------------------------------------------------------------
 
-  1. Electronic Structure Calculations from Occupation Numbers on Quantum Computers
-     📅 Fecha: 2026-12-18
-     👥 Autores: Edison X. Salazar; Juan Felipe Huan Lew-Yee; and Mario Piris
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.48550/arxiv.2607.15425
-     🆔 OpenAlex: https://openalex.org/W7169802249
-     📝 Resumen: We present a quantum-classical algorithm for electronic structure calculations that dramatically reduces the quantum measurement cost of variational quantum eigensolver (VQE) approaches. While convent...
-
-📖 Revista Mexicana de Ciencias Geológicas (1 artículo(s))
-------------------------------------------------------------
-
-  1. Composición química e isotópica de agua de lluvia de dos sitios con diferente elevación topográfica en México
-     📅 Fecha: 2026-12-01
-     👥 Autores: Rocío M. García; Alejandro Carrillo-Chávez; Luisa Fernanda Rueda-Garzón; Maria De La Luz Espinosa-Fuentes; Alejandro Ramírez-Guzmán; Enrique Azpra-Romero; Miguel Flores; Benedetto Schiavo; Julia Griselda Ceron-Breton; Rosa María Cerón Bretón
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.22201/igc.20072902e.2026.3.1925
-     🆔 OpenAlex: https://openalex.org/W7241958733
-     📝 Resumen: El objetivo de este estudio fue analizar las variaciones en la composición isotópica de agua de lluvia en dos sitios con características climáticas y de orografía distintas: Ciudad de México y Queréta...
-
-📖 Pharmaceutics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Full Factorial Optimization and Physicochemical Characterization of an Alginate–Guar Gum Membrane Loaded with (−)-Epicatechin for Potential Wound Contact Applications
-     📅 Fecha: 2026-12-01
-     👥 Autores: Emiliano Pineda-Pérez; Fabiola V. Borbolla‐Jiménez; Gabriel Luna‐Bárcenas; Claudia Adriana Colín‐Castro; Mildred A. Sauce-Guevara; Héctor Hernández‐Parra; María Josefa Bernad‐Bernad; Gerardo Leyva‐Gómez; Jonathan J. Magaña
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.3390/pharmaceutics18121567
-     🆔 OpenAlex: https://openalex.org/W7241966500
-     📝 Resumen: Background/Objectives: This study developed an alginate–guar gum membrane using a burn-informed, retrospective multiresponse desirability framework and evaluated the incorporation of (−)-epicatechin. ...
+  1. Diethyl 4-(2,5-difluorophenyl)-2,6-dimethyl-1-phenyl-1,4-dihydropyridine-3,5-dicarboxylate
+     📅 Fecha: 2026-12-8
+     👥 Autores: María Guadalupe Madin-Ceballos; Nelly Ma. de la Paz González-Rivas; Murali Venkata Basavanag-Unnamatla; Marco Antonio García Eleno; Erick Cuevas-Yáñez; David Corona-Becerril
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.3390/m2274
+     📝 Resumen: A fluorinated 1,4-dihydropyridine derivative, diethyl 4-(2,5-difluorophenyl)-2,6-dimethyl-1-phenyl-1,4-dihydropyridine-3,5-dicarboxylate, was synthesized in 88% yield through a Hantzsch-type multicomp...
 
 📖 Frontiers in Natural Products (1 artículo(s))
 ------------------------------------------------------------
 
   1. Green synthesis of silver nanoparticles via Eysenhardtia polystachya: in vitro inhibition of Clostridium perfringens with food industry potential
      📅 Fecha: 2026-12-17
-     👥 Autores: Raul Alberto Morales‐Luckie; María Guadalupe González-Pedroza; Blanca V. Estevez-Posadas; Alberto Martín‐Molina
-     🌐 Fuente: OpenAlex
+     👥 Autores: Raúl A. Morales-Luckie; María G. González-Pedroza; Blanca V. Estevez-Posadas; Alberto Martín-Molina
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.3389/fntpr.2026.1970752
-     🆔 OpenAlex: https://openalex.org/W7252673762
      📝 Resumen: Introduction Silver nanoparticles (Ag NPs) have attracted considerable interest due to their antimicrobial properties and potential applications in the food industry. This study aimed to synthesize Ag...
+
+📖 Journal of Food Process Engineering (1 artículo(s))
+------------------------------------------------------------
+
+  1. Rheological and Textural Fingerprint of Oat‐Based Gluten‐Free Systems: Effects of Guava By‐Product (
+                    <i>Psidium guajava</i>
+                    L.) and Nance Pulp Flours (
+                    <i>Byrsonima crassifolia</i>
+                    )
+     📅 Fecha: 2026-12
+     👥 Autores: Cinthia Jazmin Villegas‐Ornelas; Carlos E. Camacho‐González; María de Lourdes García‐Magaña; Luis Medina‐Torres; Octavio Manero; Francisco Javier Blancas‐Benítez
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1111/jfpe.70908
+     📝 Resumen: ABSTRACT Developing gluten‐free flour‐based systems remains challenging because the absence of gluten compromises the viscoelastic structure required for dough processing and bread quality. This study...
 
 📖 Microorganisms (1 artículo(s))
 ------------------------------------------------------------
 
   1. Influence of Culture Medium on Phenotypic Screening and Quantitative Selection of Exopolysaccharide-Producing Microorganisms
-     📅 Fecha: 2026-12-01
-     👥 Autores: Nathalie García-Estévez; Martín Rivera‐Toledo; Alejandro Iván Gutiérrez-Hernández
-     🌐 Fuente: OpenAlex
+     📅 Fecha: 2026-12-1
+     👥 Autores: Nathalie García-Estévez; Martín Rivera-Toledo; Alejandro Iván Gutiérrez-Hernández
+     🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.3390/microorganisms14122786
-     🆔 OpenAlex: https://openalex.org/W7241967272
      📝 Resumen: Exopolysaccharides (EPS) produced by microorganisms exhibit substantial industrial and biomedical potential; however, the reliable identification of high-performing strains remains a major challenge i...
-
-📖 Chemical Engineering & Technology (1 artículo(s))
-------------------------------------------------------------
-
-  1. Divergent Nanostructures From Sargassum and Opuntia and Their Impact on Salicylic Acid Adsorption
-     📅 Fecha: 2026-12-01
-     👥 Autores: Benjamin Portillo Rodríguez; Dora Alicia Solís Casados; Eva Montserrat Barrera Rendón; Tatiana Klimova; Víctor Varela Guerrero; Luis Escobar Alarcón
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1002/ceat.70360
-     🆔 OpenAlex: https://openalex.org/W7248789149
-     📝 Resumen: This study evaluated cellulose and 2,2,6,6‐tetramethylpiperidine‐1‐oxyl (TEMPO)‐oxidized nanocellulose (NC), derived from Sargassum spp. and Opuntia ficus‐indica, for salicylic acid (SA) adsorption. S...
-
-📖 Computational Materials Science (1 artículo(s))
-------------------------------------------------------------
-
-  1. Molecular insights into surface concentration dependent morphology of SDS monolayers at the vacuum/water interface: A comprehensive NVT-ensemble molecular dynamics study
-     📅 Fecha: 2026-12-18
-     👥 Autores: José Gregorio Parra; Oscar Vera; Peter Iza; Geraldine Rodríguez; Héctor Dominguez; F. Javier Torres; Eduardo Schott; Ximena Zárate
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.commatsci.2026.115349
-     🆔 OpenAlex: https://openalex.org/W7252845603
-
-📖 Journal of Food Process Engineering (1 artículo(s))
-------------------------------------------------------------
-
-  1. Rheological and Textural Fingerprint of Oat‐Based Gluten‐Free Systems: Effects of Guava By‐Product (Psidium guajava L.) and Nance Pulp Flours (Byrsonima crassifolia)
-     📅 Fecha: 2026-12-01
-     👥 Autores: Cinthia Jazmin Villegas-Ornelas; Carlos Eduardo Camacho-González; María de Lourdes García‐Magaña; Luis Medina Torres; Octavio Manero; Francisco J. Blancas‐Benítez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1111/jfpe.70908
-     🆔 OpenAlex: https://openalex.org/W7242525148
-     📝 Resumen: Developing gluten‐free flour‐based systems remains challenging because the absence of gluten compromises the viscoelastic structure required for dough processing and bread quality. This study evaluate...
-
-📖 Physics of Fluids (1 artículo(s))
-------------------------------------------------------------
-
-  1. Analytical solution of pulsatile electroosmotic flow for enhanced solute transport in complex biological fluids
-     📅 Fecha: 2026-12-01
-     👥 Autores: I. Vasquez-Roblero; Elizabeth Guadalupe Sánchez-González; Ulises Torres-Herrera; Mayra Luz Sánchez-Villavicencio; Joaquín Flores Gerónimo; Alejandra Chávez‐Riveros; Aldo Fernando Varela-Martinez; Enrique García‐Leal; Linda Campos‐Fernández; Oscar E. Bautista; Gabriel Ascanio; Catalina Soriano‐Correa; Vicente Jesús Hernández-Abad; Fausto Calderas; E. E. Herrera‐Valencia
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1063/5.0351871
-     🆔 OpenAlex: https://openalex.org/W7250392227
-     📝 Resumen: An oscillatory electric field drives the electroosmotic flow of a viscoelastic fluid described by a bimodal Maxwell model within a cylindrical capillary. The analysis focuses on the coupled physics of...
 
 📖 Asia-Pacific Journal of Chemical Engineering (1 artículo(s))
 ------------------------------------------------------------

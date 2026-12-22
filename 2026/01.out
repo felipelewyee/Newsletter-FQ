@@ -1,15 +1,15 @@
-2026-12-21 22:42:03,621 - INFO - Buscando artículos para 2026-01
-2026-12-21 22:42:03,621 - INFO - [PubMed] Buscando artículos para 2026-01...
-2026-12-21 22:42:07,528 - INFO - [PubMed] Omitidos 15 artículos fuera de 2026-01.
-2026-12-21 22:42:07,528 - INFO - [PubMed] Encontrados 21 artículos.
-2026-12-21 22:42:07,529 - INFO - [OpenAlex] Buscando artículos para 2026-01...
-2026-12-21 22:42:10,127 - INFO - [OpenAlex] Encontrados 52 artículos.
-2026-12-21 22:42:10,130 - INFO - [CrossRef] Buscando artículos para 2026-01...
-2026-12-21 22:42:15,353 - INFO - [CrossRef] Encontrados 28 artículos.
-2026-12-21 22:42:15,358 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-21 22:42:15,358 - INFO - Eliminados 34 duplicados del mismo mes.
-2026-12-21 22:42:15,358 - INFO - [ACS] Buscando Graphical Abstracts para 4 artículo(s)...
-2026-12-21 22:42:22,766 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_01.csv
+2026-12-22 00:12:44,912 - INFO - Buscando artículos para 2026-01
+2026-12-22 00:12:44,913 - INFO - [PubMed] Buscando artículos para 2026-01...
+2026-12-22 00:12:49,967 - INFO - [PubMed] Omitidos 15 artículos fuera de 2026-01.
+2026-12-22 00:12:49,967 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-22 00:12:49,969 - INFO - [OpenAlex] Buscando artículos para 2026-01...
+2026-12-22 00:12:51,938 - INFO - [OpenAlex] Encontrados 52 artículos.
+2026-12-22 00:12:51,945 - INFO - [CrossRef] Buscando artículos para 2026-01...
+2026-12-22 00:12:57,321 - INFO - [CrossRef] Encontrados 28 artículos.
+2026-12-22 00:12:57,325 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-22 00:12:57,326 - INFO - Eliminados 34 duplicados del mismo mes.
+2026-12-22 00:12:57,326 - INFO - [ACS] Buscando Graphical Abstracts para 4 artículo(s)...
+2026-12-22 00:13:00,087 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_01.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 January
@@ -165,7 +165,6 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jnatprod.5c01273
      🆔 PMID: 41504698
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jnprdf/89/1/10.1021_acs.jnatprod.5c01273/1/m_np5c01273_0012.png?Expires=1800557836&Signature=Eao~i4lCijm7I5Tt8GiDHBO7U2Wb3uZJfABliDCqXVDHtK-u~hJ2F4Z3K~CjOe9aLrxFpixHaVMEdB9iq4p2sCCqdF85DvfjPoSuZjNo7b8T2t2hhLHWZl8OfuEChxa~VPwc88Un0MtcgUZ1glzXDwFGHQvmGeBtEjFJQBOLAAJsOMj61KvDt3y5DL9kwlnYfuDcahyYH5yJhiVReXNvLdW~DGytXhiqpe1jKVVRwJ1AcHA~QLuH-UT67Bzu1q0YGpP4GLd9frDkBuHJ85H7e60sG8vAZr4W7zlZJeTpbnDpNGul1ZCIZr4bobtYB44QJG-43i60KRr~hjVCUsfC7g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Ipomoea funis Cham. & Schltdl. is an endemic vine found in central Mexico. The use of heart-cutting and peak-shaving methods in recycling preparative HPLC yielded funisin I (1), an undescribed resin g...
 
 📖 Physiologia plantarum (1 artículo(s))
@@ -313,7 +312,6 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c00669
      🆔 OpenAlex: https://openalex.org/W7125796506
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jceda8/103/2/10.1021_acs.jchemed.5c00669/4/m_ed5c00669_0006.png?Expires=1800535301&Signature=dCkTnT8lPGezSbRUXpq0iKz0ZoPAgHtPHT9vLYknjpYJxLhKS3Hn57h25H1SPGYGc72qqgmXgRgDC0A2KWHkNxTV0FlICtygd8Ap-uc387N-dFEvx1q42MK05VYHL7AtQUdVXV-951nN65-d3mRcj7HTHz5do6zn90XnAs1hNu-CkgtUeIQZz-oheFzd1PhkvsdJYGJTVvbFwfiRwhQcfozyIZQ-Oo9irYT44pkUMkVCnYYzTUNljnXufOSi2jo2kpcmJjog9FCt2JncmSLwz18Crxhp2BCKwfd23kKP4yAGNPvQ9Ziv9EY5a3nA4PmYNmZVExG5DxedQaLGwXXmCQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Electrochemistry is widely considered to be difficult to learn by students and difficult to instruct by teachers and professors. Pedagogical content knowledge (PCK) of electrochemistry and redox can b...
 
   2. Salt Wars: A Card Game To Learn Inorganic Chemistry Nomenclature
@@ -322,7 +320,6 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01504
      🆔 OpenAlex: https://openalex.org/W7117984176
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jceda8/103/1/10.1021_acs.jchemed.5c01504/3/m_ed5c01504_0012.png?Expires=1800544549&Signature=pVIbUfRgbb5EviyRKpJGn04o6ntxZ3uA5Ev4-1dU-XfzyX76bCaE6t7TYxAVk6cgXtYBi2ZOBPwlrsZAgcY2i-FRdOpHfkbdgZtxnbGHTkSMi5CAvH2MS7T3JzDMEXxVv-cAZTvInyZ7k9GnL-Ba5~M2fCfuiS9MyTELgiDtIqkuSrXJCu8RUxQLxtYm0E2nc6baACZXPWt4CpTRVfyfAEboMCGZ2YkhkJZ5E5dORaI8SR-71AwoLsMeOJ1TlGVU4cTPUAQqQZTZAttzMLDC0GTfJv5C5h8cij0GT-safqtoJHYvS4lBTX-VZKMA91u7PigT-VgIN8EEIvGCa8lnnw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Learning chemistry requires students to integrate macroscopic observations, submicroscopic models, and symbolic representations. However, connecting these representations remains a major challenge, pa...
 
 📖 The Canadian Journal of Chemical Engineering (3 artículo(s))
@@ -673,16 +670,6 @@
      🔗 DOI: https://doi.org/10.1039/d6dt00442c
      📝 Resumen: Base-free metalation of imine-derived POCOP ligands yields Ni( ii ) pincer complexes alongside imine- and aldehyde-type addition products, whereas base enables selective formation of the pincer comple...
 
-📖 Organic &amp; Biomolecular Chemistry (1 artículo(s))
-------------------------------------------------------------
-
-  1. Emission changes in benzothiadiazole-based dual-state emitters due to conformational changes in their perfluorinated pendant groups
-     📅 Fecha: 2026
-     👥 Autores: J. Julián Mejía-Alemán; María Eugenia Sandoval-Salinas; Erick Hernández-Santiago; Ma. Carmen García-González; Mario Rodríguez; José L. Belmonte-Vázquez; Rachel Crespo-Otero; Braulio Rodríguez-Molina
-     🌐 Fuente: CrossRef
-     🔗 DOI: https://doi.org/10.1039/d6ob01481j
-     📝 Resumen: Herein, we report the synthesis and photophysical properties of three highly conjugated isomeric fluorophores 3–5, each featuring a strong electron-withdrawing benzothiadiazole (BTD) core and flexible...
-
 📖 Physical Chemistry Chemical Physics (1 artículo(s))
 ------------------------------------------------------------
 
@@ -692,6 +679,16 @@
      🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.1039/d6cp01381c
      📝 Resumen: First order perturbation of the chemical potential and hardness of interacting species is translated into the language of conceptual density functional theory (CDFT), leading to important insights int...
+
+📖 Organic &amp; Biomolecular Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Emission changes in benzothiadiazole-based dual-state emitters due to conformational changes in their perfluorinated pendant groups
+     📅 Fecha: 2026
+     👥 Autores: J. Julián Mejía-Alemán; María Eugenia Sandoval-Salinas; Erick Hernández-Santiago; Ma. Carmen García-González; Mario Rodríguez; José L. Belmonte-Vázquez; Rachel Crespo-Otero; Braulio Rodríguez-Molina
+     🌐 Fuente: CrossRef
+     🔗 DOI: https://doi.org/10.1039/d6ob01481j
+     📝 Resumen: Herein, we report the synthesis and photophysical properties of three highly conjugated isomeric fluorophores 3–5, each featuring a strong electron-withdrawing benzothiadiazole (BTD) core and flexible...
 
 📖 ACS Food Science &amp; Technology (1 artículo(s))
 ------------------------------------------------------------
@@ -703,7 +700,6 @@
      👥 Autores: Alma Cristina Gaytán-Lara; Héctor Emmanuel Cortés-Ferré; Eduardo Morales-Sanchez; Arredondo-Ochoa Teresita; Guadalupe Loarca-Piña; Marcela Gaytán-Martínez
      🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.1021/acsfoodscitech.5c00709
-     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/afsthl/6/1/10.1021_acsfoodscitech.5c00709/3/m_fs5c00709_0006.png?Expires=1800602329&Signature=oartL~qZMffX~6mDuz5k0vXmFWlQ96XVhfw0i6P49H~o4tnsbA31gwDjaUfwHlPtGh7DbUsEzzRIa1ZA-5bhLTp~DOwcJ1m~ZK7ZDn72GyRLSb~inkAfJt-q1rsAoXWWW99H5ifer-wz~tlepSqst92YvrLM9nwOU6UVXo6tFDns9w69jyHHnjoAdwEu9l3PIa6bFAdIaLCTLTqBMcHhv06V4hywrAGLUSnR1jBurDdh~Qcizsc-2kOKxMlZ1Wqf~ShlPD09e6hppG1RgBie0gtRZ7z20woGzQmRkfVTxURfrcO3vvTVb3Wv5T7m1wx~hkrWB~QzCEH4HAONhJK5Bw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
 📖 Alimentación y Ciencia de los Alimentos (1 artículo(s))
 ------------------------------------------------------------
