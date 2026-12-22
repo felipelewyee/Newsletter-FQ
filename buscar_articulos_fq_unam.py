@@ -1,9 +1,4 @@
-#!/usr/bin/env python3
 """Recolección mensual de artículos de la Facultad de Química (UNAM).
-
-Consulta PubMed, OpenAlex y CrossRef, elimina duplicados por DOI (contra el
-mes actual e historial previo), obtiene la URL del Graphical Abstract para
-artículos de ACS y exporta los resultados a CSV.
 
 Uso:
     python buscar_articulos_fq_unam.py          # Mes anterior
