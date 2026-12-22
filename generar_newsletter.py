@@ -10,6 +10,7 @@ Uso:
     python generar_newsletter.py --fecha 2026-12             # Diciembre 2026
     python generar_newsletter.py --fecha 2026-12 --revistas "JCTC,Accounts of chemical research"
     python generar_newsletter.py --fecha 2026-12 --departamentos "Fisicoquímica,Química Orgánica"
+    python generar_newsletter.py --comentario "Hola, este es el boletín de diciembre..."
     python generar_newsletter.py --csv resultados/articulos_FQ_UNAM_2026_12.csv
 
 Estructura del CSV esperado:
@@ -24,6 +25,7 @@ import csv
 import html
 import logging
 import os
+import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass
@@ -50,6 +52,13 @@ ORDEN_DEPARTAMENTOS: List[str] = [
     "Química Orgánica",
     "Otros",
 ]
+
+# Departamentos que nunca deben enviarse al bloque final de emparejamiento,
+# respetando siempre su posición prioritaria arriba aunque tengan 1 artículo.
+DEPARTAMENTOS_PRIORITARIOS: Tuple[str, ...] = (
+    "Física y Química Teórica",
+    "Fisicoquímica",
+)
 
 JOURNAL_A_DEPARTAMENTO: Dict[str, str] = {
     # --- Alimentos y Biotecnología ---
@@ -209,6 +218,8 @@ class Config:
     
     # --- Colores (identidad visual UNAM) ---
     COLOR_PRIMARIO = "#002E6C"      # Azul UNAM
+    COLOR_DORADO = "#B88402"        # Dorado UNAM para métricas del resumen
+    COLOR_VERDE_LINEA = "#A4D781"   # Verde para la línea inferior de todas las secciones
     COLOR_SECUNDARIO = "#e74c3c"    # Rojo para enlaces y acentos
     COLOR_FONDO = "#ffffff"         # Blanco
     COLOR_FONDO_CARD = "#f9f9f9"    # Gris muy claro para tarjetas
@@ -402,6 +413,95 @@ class GeneradorHTML:
         """Desescapa entidades previas y escapa texto limpiamente para HTML."""
         return html.escape(html.unescape(texto)) if texto else ""
 
+    def _formatear_texto_editor(self, texto: str) -> str:
+        """Escapa el texto del editor y convierte **negritas** a <strong>."""
+        escapado = self._escape(texto)
+        return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escapado)
+
+    def renderizar_comentario_editor(self, comentario: str) -> str:
+        """Genera la sección 'Comentario del Editor' cuando se proporciona texto."""
+        texto_normalizado = comentario.replace("\\n", "\n").strip()
+        parrafos_crudos = [p.strip() for p in texto_normalizado.splitlines() if p.strip()]
+
+        parrafos_html = []
+        for idx, parrafo in enumerate(parrafos_crudos):
+            margen = "12px 0 0 0" if idx == 0 else "10px 0 0 0"
+            contenido = self._formatear_texto_editor(parrafo)
+            parrafos_html.append(
+                f'            <p style="margin: {margen}; font-size: 14px; line-height: 1.6; '
+                f'color: {self.config.COLOR_TEXTO};">{contenido}</p>'
+            )
+
+        cuerpo_parrafos = "\n".join(parrafos_html)
+
+        return f"""        <!-- Comentario del Editor -->
+        <tr>
+          <td style="padding: 25px 8px 4px 8px;">
+            <h2 style="margin: 0; color: {self.config.COLOR_PRIMARIO}; 
+                       font-size: 18px; font-family: Arial, sans-serif; 
+                       border-bottom: 2px solid {self.config.COLOR_VERDE_LINEA}; 
+                       padding-bottom: 8px;">Comentario del Editor</h2>
+{cuerpo_parrafos}
+          </td>
+        </tr>"""
+
+    def renderizar_resumen_boletin(self, articulos: List[Articulo]) -> str:
+        """Genera la sección 'Resumen de este boletín' con métricas generales."""
+        total_articulos = len(articulos)
+        revistas_unicas = {
+            (html.unescape(art.revista).strip().lower() if art.revista else "sin revista")
+            for art in articulos
+        }
+        total_revistas = len(revistas_unicas)
+
+        return f"""        <!-- Resumen de este boletín -->
+        <tr>
+          <td style="padding: 25px 8px 0 8px;">
+            <h2 style="margin: 0; color: {self.config.COLOR_PRIMARIO}; 
+                       font-size: 18px; font-family: Arial, sans-serif; 
+                       border-bottom: 2px solid {self.config.COLOR_VERDE_LINEA}; 
+                       padding-bottom: 8px;">Resumen de este boletín</h2>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding: 14px 8px 6px 8px;">
+            <!-- Tarjeta superior de métricas (3 columnas) -->
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" 
+                   bgcolor="{self.config.COLOR_FONDO_CARD}" 
+                   style="border: 1px solid {self.config.COLOR_BORDE}; border-collapse: collapse; table-layout: fixed;">
+              <tr>
+                <td width="34%" align="center" valign="middle" 
+                    style="padding: 18px 8px; border-right: 1px solid {self.config.COLOR_BORDE};">
+                  <div style="font-size: 20px; font-weight: bold; color: {self.config.COLOR_PRIMARIO}; line-height: 1.2;">
+                    Este boletín
+                  </div>
+                  <div style="margin-top: 4px; font-size: 12px; color: {self.config.COLOR_TEXTO_CLARO};">
+                    Publicaciones
+                  </div>
+                </td>
+                <td width="33%" align="center" valign="middle" 
+                    style="padding: 18px 8px; border-right: 1px solid {self.config.COLOR_BORDE};">
+                  <div style="font-size: 22px; font-weight: bold; color: {self.config.COLOR_DORADO}; line-height: 1.2;">
+                    {total_articulos}
+                  </div>
+                  <div style="margin-top: 4px; font-size: 12px; color: {self.config.COLOR_TEXTO_CLARO};">
+                    Artículos
+                  </div>
+                </td>
+                <td width="33%" align="center" valign="middle" 
+                    style="padding: 18px 8px;">
+                  <div style="font-size: 22px; font-weight: bold; color: {self.config.COLOR_DORADO}; line-height: 1.2;">
+                    {total_revistas}
+                  </div>
+                  <div style="margin-top: 4px; font-size: 12px; color: {self.config.COLOR_TEXTO_CLARO};">
+                    Revistas
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>"""
+
     def _renderizar_caja_articulo(self, articulo: Articulo) -> str:
         """Genera la tabla interna (tarjeta) de un artículo sin el <td> contenedor."""
         titulo = self._escape(articulo.titulo)
@@ -475,14 +575,13 @@ class GeneradorHTML:
         return f"""                <td class="columna-articulo" width="50%" valign="top" style="padding: 15px 8px 8px 8px;">
                   <h2 style="margin: 0 0 12px 0; color: {self.config.COLOR_PRIMARIO}; 
                              font-size: 18px; font-family: Arial, sans-serif; 
-                             border-bottom: 2px solid {self.config.COLOR_PRIMARIO}; 
+                             border-bottom: 2px solid {self.config.COLOR_VERDE_LINEA}; 
                              padding-bottom: 6px; word-wrap: break-word;">{depto_esc}</h2>
 {caja_html}
                 </td>"""
     
     def renderizar_seccion_departamento(self, departamento: str, articulos: List[Articulo]) -> str:
         """Genera el HTML de una sección por departamento con tarjetas en 2 columnas."""
-        # Ordenar alfabéticamente por revista dentro del departamento
         articulos_ordenados = sorted(articulos, key=lambda a: html.unescape(a.revista).lower())
         
         filas = []
@@ -502,7 +601,7 @@ class GeneradorHTML:
           <td style="padding: 25px 8px 0 8px;">
             <h2 style="margin: 0; color: {self.config.COLOR_PRIMARIO}; 
                        font-size: 20px; font-family: Arial, sans-serif; 
-                       border-bottom: 2px solid {self.config.COLOR_PRIMARIO}; 
+                       border-bottom: 2px solid {self.config.COLOR_VERDE_LINEA}; 
                        padding-bottom: 8px;">{depto_esc}</h2>
           </td>
         </tr>
@@ -541,44 +640,43 @@ class GeneradorHTML:
         self, 
         articulos: List[Articulo], 
         año: int, 
-        mes: int
+        mes: int,
+        comentario_editor: Optional[str] = None
     ) -> str:
         """Genera el HTML completo del newsletter agrupado por departamento."""
-        # Agrupar artículos por departamento
         grupos: Dict[str, List[Articulo]] = defaultdict(list)
         for art in articulos:
             grupos[art.departamento].append(art)
         
-        # Respetar el orden configurado de departamentos (y al final cualquier categoría extra)
         orden_claves = list(ORDEN_DEPARTAMENTOS) + [
             d for d in grupos.keys() if d not in ORDEN_DEPARTAMENTOS
         ]
         
-        # Separar departamentos con múltiples artículos de los que tienen un solo artículo
         secciones = []
+        if comentario_editor and comentario_editor.strip():
+            secciones.append(self.renderizar_comentario_editor(comentario_editor))
+        
+        secciones.append(self.renderizar_resumen_boletin(articulos))
         deptos_unitarios: List[Tuple[str, Articulo]] = []
 
         for depto in orden_claves:
             arts = grupos.get(depto, [])
             if not arts:
                 continue
-            if len(arts) == 1:
+            # Mantener siempre arriba los departamentos prioritarios aunque tengan 1 artículo
+            if len(arts) == 1 and depto not in DEPARTAMENTOS_PRIORITARIOS:
                 deptos_unitarios.append((depto, arts[0]))
             else:
                 secciones.append(self.renderizar_seccion_departamento(depto, arts))
         
-        # Agregar los departamentos con un solo artículo emparejados lado a lado
         if deptos_unitarios:
             secciones.append(self.renderizar_departamentos_unitarios(deptos_unitarios))
         
-        # Formatear fecha legible
         mes_nombre = self.config.MESES.get(mes, "")
         fecha_legible = self._escape(f"{mes_nombre} {año}")
         
-        # Unir todas las secciones
         cuerpo = "\n".join(secciones)
         
-        # Generar HTML completo
         return f"""<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -672,6 +770,12 @@ def main():
         help="Fecha en formato YYYY-MM o 'YYYY MM' (default: mes anterior)"
     )
     parser.add_argument(
+        "--comentario",
+        "--comentario-editor",
+        dest="comentario",
+        help="Texto opcional para activar la sección 'Comentario del Editor'. Usa \\n para separar párrafos y **texto** para negritas."
+    )
+    parser.add_argument(
         "--salida",
         help="Archivo de salida (default: newsletter_YYYY_MM.html)"
     )
@@ -716,7 +820,12 @@ def main():
     
     # Generar HTML
     generador = GeneradorHTML()
-    contenido_html = generador.generar_html_completo(articulos, año, mes)
+    contenido_html = generador.generar_html_completo(
+        articulos,
+        año,
+        mes,
+        comentario_editor=args.comentario
+    )
     
     # Determinar archivo de salida
     salida = args.salida or f"newsletter_{año}_{mes:02d}.html"
