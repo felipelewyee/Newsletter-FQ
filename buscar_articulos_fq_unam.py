@@ -1,5 +1,8 @@
 """Recolección mensual de artículos de la Facultad de Química (UNAM).
 
+Requisitos:
+    pip install curl_cffi # para las url de los TOCs
+
 Uso:
     python buscar_articulos_fq_unam.py          # Mes anterior
     python buscar_articulos_fq_unam.py 2026 9   # Septiembre 2026
