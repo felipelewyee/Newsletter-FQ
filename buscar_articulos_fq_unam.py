@@ -2,7 +2,8 @@
 """Recolección mensual de artículos de la Facultad de Química (UNAM).
 
 Consulta PubMed, OpenAlex y CrossRef, elimina duplicados por DOI (contra el
-mes actual e historial previo) y exporta los resultados a CSV.
+mes actual e historial previo), obtiene la URL del Graphical Abstract para
+artículos de ACS y exporta los resultados a CSV.
 
 Uso:
     python buscar_articulos_fq_unam.py          # Mes anterior
@@ -12,6 +13,7 @@ Uso:
 import argparse
 import calendar
 import csv
+import html
 import logging
 import re
 import sys
@@ -24,6 +26,12 @@ from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
 import requests
+
+try:
+    from curl_cffi import requests as cffi_requests
+    TIENE_CURL_CFFI = True
+except ImportError:
+    TIENE_CURL_CFFI = False
 
 # =============================================================================
 # CONSTANTES Y CONFIGURACIÓN
@@ -58,51 +66,6 @@ CAMPOS_CSV = [
 MESES_PUBMED = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
     "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
-}
-
-CODIGOS_REVISTAS_ACS = {
-    "journal of chemical theory and computation": "jctcce",
-    "j. chem. theory comput.": "jctcce",
-    "the journal of organic chemistry": "joceah",
-    "j. org. chem.": "joceah",
-    "the journal of physical chemistry a": "jpcafh",
-    "j. phys. chem. a": "jpcafh",
-    "the journal of physical chemistry b": "jpcbfh",
-    "j. phys. chem. b": "jpcbfh",
-    "the journal of physical chemistry c": "jpccck",
-    "j. phys. chem. c": "jpccck",
-    "the journal of physical chemistry letters": "jpclcd",
-    "j. phys. chem. lett.": "jpclcd",
-    "acs omega": "acsodf",
-    "acs nano": "acnano",
-    "acs catalysis": "accacs",
-    "acs sustainable chemistry & engineering": "asceeg",
-    "chemical reviews": "chreay",
-    "accounts of chemical research": "achre4",
-    "analytical chemistry": "ancham",
-    "biochemistry": "bioche",
-    "bioconjugate chemistry": "biconj",
-    "biomacromolecules": "bomaf6",
-    "chemical research in toxicology": "crtodx",
-    "chemistry of materials": "cmatex",
-    "crystengcomm": "crystengcomm",
-    "energy & fuels": "efall",
-    "environmental science & technology": "esthag",
-    "environmental science & technology letters": "estlcu",
-    "inorganic chemistry": "inocaj",
-    "journal of the american chemical society": "jacsat",
-    "j. am. chem. soc.": "jacsat",
-    "journal of chemical education": "jceduw",
-    "journal of chemical information and modeling": "jcimd2",
-    "journal of medicinal chemistry": "jmcmar",
-    "journal of natural products": "jnprdf",
-    "journal of proteome research": "jprobs",
-    "langmuir": "langd5",
-    "macromolecules": "mamobx",
-    "molecular pharmaceutics": "mpohap",
-    "nano letters": "nalfdr",
-    "organic letters": "orlef7",
-    "organic process research & development": "oprdfg",
 }
 
 logging.basicConfig(
@@ -182,32 +145,65 @@ def es_mismo_mes(fecha_iso: str, año: int, mes: int) -> bool:
         return True
 
 
-def url_graphical_abstract_acs(doi: str, revista: str) -> str:
-    if not doi or not revista or "10.1021" not in doi:
-        return ""
+def _extraer_imagen_acs(pagina_html: str, doi_limpio: str) -> str:
+    # En Silverchair, el DOI en la ruta del CDN usa '_' en lugar de '/'
+    # Ej: 10.1021/acs.jctc.6c01595 -> 10.1021_acs.jctc.6c01595
+    doi_cdn = doi_limpio.replace("/", "_")
 
-    revista_lower = revista.strip().lower()
-    codigo = next(
-        (cod for nombre, cod in CODIGOS_REVISTAS_ACS.items() if nombre in revista_lower),
-        "",
+    patron_silverchair = re.compile(
+        rf'["\'](https://acs\.silverchair-cdn\.com/acs/content_public/journal/[^"\']*?{re.escape(doi_cdn)}/[^"\']+\.(?:png|gif|jpe?g)(?:\?[^"\']*)?)["\']',
+        re.IGNORECASE,
     )
-    if not codigo:
+
+    coincidencias = patron_silverchair.findall(pagina_html)
+    if coincidencias:
+        return html.unescape(coincidencias[0])
+
+    return ""
+
+
+def obtener_graphical_abstract_acs(sesion: requests.Session, doi: str) -> str:
+    if not doi or "10.1021/" not in doi:
         return ""
 
     doi_limpio = doi.replace("https://doi.org/", "").strip()
-    doi_ruta = doi_limpio.replace("/", "_")
+    url_articulo = f"https://pubs.acs.org/doi/{doi_limpio}"
 
-    if "/" not in doi_limpio:
-        return (
-            f"https://acs.silverchair-cdn.com/acs/content_public/journal/"
-            f"{codigo}/1/1/{doi_ruta}/1/m_{codigo[:2]}0001_0001.png"
+    # Usar curl_cffi directamente si está disponible (ACS bloquea requests estándar con 403)
+    if TIENE_CURL_CFFI:
+        try:
+            resp = cffi_requests.get(url_articulo, impersonate="chrome", timeout=15)
+            if resp.status_code == 200:
+                return _extraer_imagen_acs(resp.text, doi_limpio)
+            logger.warning(f"[ACS] HTTP {resp.status_code} con curl_cffi para {doi_limpio}")
+        except Exception as err:
+            logger.warning(f"[ACS] Error curl_cffi para {doi_limpio}: {err}")
+        return ""
+
+    # Respaldo con requests solo si curl_cffi no está instalado
+    try:
+        resp = sesion.get(url_articulo, timeout=12)
+        if resp.status_code == 200:
+            return _extraer_imagen_acs(resp.text, doi_limpio)
+        logger.warning(
+            f"[ACS] HTTP {resp.status_code} para {doi_limpio}. "
+            "Instala 'curl_cffi' (pip install curl_cffi) para evitar el bloqueo."
         )
+    except requests.RequestException as err:
+        logger.warning(f"[ACS] Error requests para {doi_limpio}: {err}")
 
-    sufijo = doi_limpio.split("/")[-1].replace(".", "").replace("acs", "")
-    return (
-        f"https://acs.silverchair-cdn.com/acs/content_public/journal/"
-        f"{codigo}/pap/{doi_ruta}/1/m_{codigo[:2]}{sufijo}_0002.png"
-    )
+    return ""
+
+
+def completar_graphical_abstracts(sesion: requests.Session, articulos: list[Articulo]) -> None:
+    """Completa graphical_abstract_url solo en artículos únicos de ACS."""
+    articulos_acs = [art for art in articulos if "10.1021/" in art.doi]
+    if not articulos_acs:
+        return
+
+    logger.info(f"[ACS] Buscando Graphical Abstracts para {len(articulos_acs)} artículo(s)...")
+    for art in articulos_acs:
+        art.graphical_abstract_url = obtener_graphical_abstract_acs(sesion, art.doi)
 
 
 # =============================================================================
@@ -327,7 +323,6 @@ def buscar_pubmed(sesion: requests.Session, año: int, mes: int) -> list[Articul
                 doi=doi,
                 pmid=(art_xml.findtext(".//PMID") or "").strip(),
                 resumen=limpiar_resumen(resumen_raw),
-                graphical_abstract_url=url_graphical_abstract_acs(doi, revista),
             )
         )
 
@@ -423,7 +418,6 @@ def buscar_openalex(sesion: requests.Session, año: int, mes: int) -> list[Artic
                 doi=doi,
                 openalex_id=trabajo.get("id", ""),
                 resumen=_reconstruir_resumen_openalex(trabajo.get("abstract_inverted_index")),
-                graphical_abstract_url=url_graphical_abstract_acs(doi, revista),
             )
         )
 
@@ -493,7 +487,6 @@ def buscar_crossref(sesion: requests.Session, año: int, mes: int) -> list[Artic
                 fecha=fecha_str,
                 doi=doi,
                 resumen=limpiar_resumen(item.get("abstract") or ""),
-                graphical_abstract_url=url_graphical_abstract_acs(doi, revista),
             )
         )
 
@@ -596,6 +589,8 @@ def imprimir_resumen(articulos: list[Articulo], año: int, mes: int) -> None:
                 print(f"     🆔 PMID: {art.pmid}")
             if art.openalex_id:
                 print(f"     🆔 OpenAlex: {art.openalex_id}")
+            if art.graphical_abstract_url:
+                print(f"     🖼️ Graphical Abstract: {art.graphical_abstract_url}")
             if art.resumen:
                 print(f"     📝 Resumen: {art.resumen[:200]}...")
 
@@ -630,15 +625,17 @@ def main() -> None:
             + buscar_crossref(sesion, año, mes)
         )
 
-    logger.info(f"Revisa manualmente: {URL_REPOSITORIO_UNAM}")
+        logger.info(f"Revisa manualmente: {URL_REPOSITORIO_UNAM}")
 
-    dois_historicos = cargar_dois_historicos(año, mes)
-    unicos, dup_mes, dup_prev = deduplicar_articulos(todos, dois_historicos)
+        dois_historicos = cargar_dois_historicos(año, mes)
+        unicos, dup_mes, dup_prev = deduplicar_articulos(todos, dois_historicos)
 
-    if dup_mes:
-        logger.info(f"Eliminados {dup_mes} duplicados del mismo mes.")
-    if dup_prev:
-        logger.info(f"Omitidos {dup_prev} artículos ya registrados en meses anteriores.")
+        if dup_mes:
+            logger.info(f"Eliminados {dup_mes} duplicados del mismo mes.")
+        if dup_prev:
+            logger.info(f"Omitidos {dup_prev} artículos ya registrados en meses anteriores.")
+
+        completar_graphical_abstracts(sesion, unicos)
 
     if unicos:
         guardar_csv(unicos, año, mes)

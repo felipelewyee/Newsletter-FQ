@@ -1,15 +1,16 @@
-2026-12-20 23:07:57,913 - INFO - Buscando artículos para 2026-07
-2026-12-20 23:07:57,914 - INFO - [PubMed] Buscando artículos para 2026-07...
-2026-12-20 23:07:59,402 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-07.
-2026-12-20 23:07:59,402 - INFO - [PubMed] Encontrados 14 artículos.
-2026-12-20 23:07:59,404 - INFO - [OpenAlex] Buscando artículos para 2026-07...
-2026-12-20 23:08:00,921 - INFO - [OpenAlex] Encontrados 37 artículos.
-2026-12-20 23:08:00,924 - INFO - [CrossRef] Buscando artículos para 2026-07...
-2026-12-20 23:08:07,548 - INFO - [CrossRef] Encontrados 9 artículos.
-2026-12-20 23:08:07,551 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:08:07,560 - INFO - Eliminados 15 duplicados del mismo mes.
-2026-12-20 23:08:07,560 - INFO - Omitidos 4 artículos ya registrados en meses anteriores.
-2026-12-20 23:08:07,562 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_07.csv
+2026-12-21 22:44:06,642 - INFO - Buscando artículos para 2026-07
+2026-12-21 22:44:06,643 - INFO - [PubMed] Buscando artículos para 2026-07...
+2026-12-21 22:44:09,541 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-07.
+2026-12-21 22:44:09,541 - INFO - [PubMed] Encontrados 14 artículos.
+2026-12-21 22:44:09,542 - INFO - [OpenAlex] Buscando artículos para 2026-07...
+2026-12-21 22:44:13,011 - INFO - [OpenAlex] Encontrados 37 artículos.
+2026-12-21 22:44:13,014 - INFO - [CrossRef] Buscando artículos para 2026-07...
+2026-12-21 22:44:19,447 - INFO - [CrossRef] Encontrados 9 artículos.
+2026-12-21 22:44:19,450 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:44:19,459 - INFO - Eliminados 15 duplicados del mismo mes.
+2026-12-21 22:44:19,459 - INFO - Omitidos 4 artículos ya registrados en meses anteriores.
+2026-12-21 22:44:19,459 - INFO - [ACS] Buscando Graphical Abstracts para 1 artículo(s)...
+2026-12-21 22:44:21,676 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_07.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 July
@@ -58,6 +59,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c00983
      🆔 PMID: 42540221
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/29/10.1021_acsomega.6c00983/1/m_ao6c00983_0009.png?Expires=1800538665&Signature=tv0gxlUkV8lgk4NWv15fYWphWufv~6rtLVJtsd6GxcsGK~ng~kcKmer~8qXgjiqP4OjMdcsQrZQR0jTakb-VtO2OTvsBSRM9bfHa5h6knw6qWkQ-F5ufF98xpXk2k5xFlZOJuR6WUu1bfIjbjYmlPVrFh~oVETBCW-ckfCSD2COYiiZjKpt-zYXMg9akeF0KnNC1uOz6CiKzPyAsQx7wYW1wtfDQ1IjaplSHd~vd5zmTpS9nN3nfTQagUxSWIAw6ES5wUDBC40V9xJ4I~8QUV0QmTIynTOOxPA9QOaO~M5j1db2ydNZYeZmebUsRZ36EeluVK8hC9pXvdEwyAfPmwg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Diego Rivera (1886-1957) painted his first mural La Creación (Creation, 1922-1923) with an encaustic painting technique, which was traditionally utilized by the ancient Greeks and typically employed b...
 
 📖 Nutrients (1 artículo(s))

@@ -1,15 +1,15 @@
-2026-12-20 23:08:33,058 - INFO - Buscando artículos para 2026-10
-2026-12-20 23:08:33,059 - INFO - [PubMed] Buscando artículos para 2026-10...
-2026-12-20 23:08:34,767 - INFO - [PubMed] Omitidos 5 artículos fuera de 2026-10.
-2026-12-20 23:08:34,767 - INFO - [PubMed] Encontrados 16 artículos.
-2026-12-20 23:08:34,768 - INFO - [OpenAlex] Buscando artículos para 2026-10...
-2026-12-20 23:08:36,390 - INFO - [OpenAlex] Encontrados 38 artículos.
-2026-12-20 23:08:36,394 - INFO - [CrossRef] Buscando artículos para 2026-10...
-2026-12-20 23:08:42,093 - INFO - [CrossRef] Encontrados 22 artículos.
-2026-12-20 23:08:42,098 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:08:42,107 - INFO - Eliminados 24 duplicados del mismo mes.
-2026-12-20 23:08:42,107 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
-2026-12-20 23:08:42,108 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
+2026-12-21 22:44:58,265 - INFO - Buscando artículos para 2026-10
+2026-12-21 22:44:58,266 - INFO - [PubMed] Buscando artículos para 2026-10...
+2026-12-21 22:44:59,716 - INFO - [PubMed] Omitidos 5 artículos fuera de 2026-10.
+2026-12-21 22:44:59,716 - INFO - [PubMed] Encontrados 16 artículos.
+2026-12-21 22:44:59,717 - INFO - [OpenAlex] Buscando artículos para 2026-10...
+2026-12-21 22:45:00,812 - INFO - [OpenAlex] Encontrados 38 artículos.
+2026-12-21 22:45:00,815 - INFO - [CrossRef] Buscando artículos para 2026-10...
+2026-12-21 22:45:11,961 - INFO - [CrossRef] Encontrados 22 artículos.
+2026-12-21 22:45:11,964 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:45:11,980 - INFO - Eliminados 24 duplicados del mismo mes.
+2026-12-21 22:45:11,980 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
+2026-12-21 22:45:11,982 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_10.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 October
@@ -177,17 +177,6 @@
      🆔 OpenAlex: https://openalex.org/W7215953975
      📝 Resumen: We analyse viscous heating in steady plane Poiseuille flow of a Gordon–Schowalter fluid between isothermal walls and determine how the convective-derivative parameter $$a\in [-1,1]$$ controls the ther...
 
-📖 Food Chemistry (1 artículo(s))
-------------------------------------------------------------
-
-  1. Miniaturized UAE–SPE-d-SPE–HPLC–UV method for trace determination of triazine herbicides in corn tortillas
-     📅 Fecha: 2026-10-31
-     👥 Autores: Martha Patricia García de Llasera; Carlos Martínez Rodríguez
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.foodchem.2026.151876
-     🆔 OpenAlex: https://openalex.org/W7224869847
-     📝 Resumen: An analytical methodology was developed for simultaneous extraction and determination of triazine herbicides atrazine and simazine in maize tortillas. This method combined ultrasound-assisted extracti...
-
 📖 Journal of Solid State Chemistry (1 artículo(s))
 ------------------------------------------------------------
 
@@ -198,6 +187,17 @@
      🔗 DOI: https://doi.org/10.1016/j.jssc.2026.126377
      🆔 OpenAlex: https://openalex.org/W7220703823
      📝 Resumen: Barium zirconate (BaZrO 3 ) is a promising material for high-temperature electrochemical applications such as protonic ceramic fuel cells and steam electrolyzers because of its high proton conductivit...
+
+📖 Food Chemistry (1 artículo(s))
+------------------------------------------------------------
+
+  1. Miniaturized UAE–SPE-d-SPE–HPLC–UV method for trace determination of triazine herbicides in corn tortillas
+     📅 Fecha: 2026-10-31
+     👥 Autores: Martha Patricia García de Llasera; Carlos Martínez Rodríguez
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.foodchem.2026.151876
+     🆔 OpenAlex: https://openalex.org/W7224869847
+     📝 Resumen: An analytical methodology was developed for simultaneous extraction and determination of triazine herbicides atrazine and simazine in maize tortillas. This method combined ultrasound-assisted extracti...
 
 📖 Research Square (1 artículo(s))
 ------------------------------------------------------------
@@ -308,16 +308,6 @@
      🆔 OpenAlex: https://openalex.org/W7222252528
      📝 Resumen: Strategic electronic matching between imidazolium precursors and aryldiazonium salts enables the synthesis of azoimidazolium derivatives via an operationally simple, base-promoted protocol that circum...
 
-📖 International Journal of Pharmaceutics (1 artículo(s))
-------------------------------------------------------------
-
-  1. Monoammonium glycyrrhizinate micellar systems loaded with curcuminoids: composition-dependent self-assembly, release, and ex vivo skin permeation
-     📅 Fecha: 2026-10-12
-     👥 Autores: Ileana Reyes-Hernández; José L. López-Cervantes; Arturo A. García-Figueroa; Héctor Domínguez; Estefany I. Medina‐Reyes; Yolanda Irasema Chirino; María Guadalupe Nava-Arzaluz; Yogeshvar N. Kalia; María Josefa Bernad‐Bernad; Adriana Ganem‐Rondero
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.ijpharm.2026.127549
-     🆔 OpenAlex: https://openalex.org/W7221541931
-
 📖 European Journal of Organic Chemistry (1 artículo(s))
 ------------------------------------------------------------
 
@@ -328,6 +318,16 @@
      🔗 DOI: https://doi.org/10.1002/ejoc.70857
      🆔 OpenAlex: https://openalex.org/W7220366382
      📝 Resumen: Near‐infrared (NIR) organic fluorophores have emerged as promising for biomedical imaging and theragnostics, offering deep‐tissue penetration and reduced background interference. However, poor aqueous...
+
+📖 International Journal of Pharmaceutics (1 artículo(s))
+------------------------------------------------------------
+
+  1. Monoammonium glycyrrhizinate micellar systems loaded with curcuminoids: composition-dependent self-assembly, release, and ex vivo skin permeation
+     📅 Fecha: 2026-10-12
+     👥 Autores: Ileana Reyes-Hernández; José L. López-Cervantes; Arturo A. García-Figueroa; Héctor Domínguez; Estefany I. Medina‐Reyes; Yolanda Irasema Chirino; María Guadalupe Nava-Arzaluz; Yogeshvar N. Kalia; María Josefa Bernad‐Bernad; Adriana Ganem‐Rondero
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.ijpharm.2026.127549
+     🆔 OpenAlex: https://openalex.org/W7221541931
 
 📖 Discover Plants (1 artículo(s))
 ------------------------------------------------------------

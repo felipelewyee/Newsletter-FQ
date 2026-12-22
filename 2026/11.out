@@ -1,15 +1,16 @@
-2026-12-20 23:08:42,275 - INFO - Buscando artículos para 2026-11
-2026-12-20 23:08:42,275 - INFO - [PubMed] Buscando artículos para 2026-11...
-2026-12-20 23:08:44,049 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-11.
-2026-12-20 23:08:44,050 - INFO - [PubMed] Encontrados 21 artículos.
-2026-12-20 23:08:44,050 - INFO - [OpenAlex] Buscando artículos para 2026-11...
-2026-12-20 23:08:45,122 - INFO - [OpenAlex] Encontrados 30 artículos.
-2026-12-20 23:08:45,125 - INFO - [CrossRef] Buscando artículos para 2026-11...
-2026-12-20 23:08:50,886 - INFO - [CrossRef] Encontrados 12 artículos.
-2026-12-20 23:08:50,890 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:08:50,895 - INFO - Eliminados 19 duplicados del mismo mes.
-2026-12-20 23:08:50,895 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
-2026-12-20 23:08:50,896 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
+2026-12-21 22:45:12,187 - INFO - Buscando artículos para 2026-11
+2026-12-21 22:45:12,187 - INFO - [PubMed] Buscando artículos para 2026-11...
+2026-12-21 22:45:13,567 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-11.
+2026-12-21 22:45:13,567 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-21 22:45:13,568 - INFO - [OpenAlex] Buscando artículos para 2026-11...
+2026-12-21 22:45:14,584 - INFO - [OpenAlex] Encontrados 30 artículos.
+2026-12-21 22:45:14,589 - INFO - [CrossRef] Buscando artículos para 2026-11...
+2026-12-21 22:45:29,568 - INFO - [CrossRef] Encontrados 12 artículos.
+2026-12-21 22:45:29,570 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:45:29,575 - INFO - Eliminados 19 duplicados del mismo mes.
+2026-12-21 22:45:29,575 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
+2026-12-21 22:45:29,575 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
+2026-12-21 22:45:32,729 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_11.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 November
@@ -36,6 +37,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jctc.6c01595
      🆔 PMID: 43124209
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jctcce/pap/10.1021_acs.jctc.6c01595/1/m_ct6c01595_0016.png?Expires=1800790318&Signature=vZs9zNvZ~UqiEt9kGFiAp404npG7M8tkbS3RyDWNQ3Rx-HGb-SYj-DMEDISNeZzP37udLTar~4lCfzeba0Z1Qz6f64e-90qdYwlV7L9GOl7LI0H1FDRWBiUQr2E-BeKmen3DLBgMbrgNQKSqsLuXZ~YIQhuQAyhPQy5KE9iswBKS19g2L0-8nlJPHN8XADt3WlTNBznjnguANxk1houlGcRCZIAmuUlHpW7LMhmmhN9GWZav3S3-d-gqs8I6wL0NXUgOlm1IYbCdnpAtPnZs20aMGotySDzmfVSHzPJH390undi3ZxrjLYhvLbjYdOLkA1NMdI691TsXXcvhunY79A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: By taking advantage of the fundamental convexity of the exact energy as a function of the number of electrons, we extrapolate the straight-line segments connecting the N and N + 1 states and N - 2 and...
 
 📖 Biology (1 artículo(s))

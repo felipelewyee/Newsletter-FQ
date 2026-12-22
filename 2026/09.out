@@ -1,15 +1,16 @@
-2026-12-20 23:08:21,483 - INFO - Buscando artículos para 2026-09
-2026-12-20 23:08:21,483 - INFO - [PubMed] Buscando artículos para 2026-09...
-2026-12-20 23:08:23,131 - INFO - [PubMed] Omitidos 3 artículos fuera de 2026-09.
-2026-12-20 23:08:23,131 - INFO - [PubMed] Encontrados 21 artículos.
-2026-12-20 23:08:23,132 - INFO - [OpenAlex] Buscando artículos para 2026-09...
-2026-12-20 23:08:26,505 - INFO - [OpenAlex] Encontrados 48 artículos.
-2026-12-20 23:08:26,507 - INFO - [CrossRef] Buscando artículos para 2026-09...
-2026-12-20 23:08:32,838 - INFO - [CrossRef] Encontrados 18 artículos.
-2026-12-20 23:08:32,843 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:08:32,883 - INFO - Eliminados 27 duplicados del mismo mes.
-2026-12-20 23:08:32,883 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
-2026-12-20 23:08:32,886 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
+2026-12-21 22:44:43,413 - INFO - Buscando artículos para 2026-09
+2026-12-21 22:44:43,413 - INFO - [PubMed] Buscando artículos para 2026-09...
+2026-12-21 22:44:45,210 - INFO - [PubMed] Omitidos 3 artículos fuera de 2026-09.
+2026-12-21 22:44:45,210 - INFO - [PubMed] Encontrados 21 artículos.
+2026-12-21 22:44:45,211 - INFO - [OpenAlex] Buscando artículos para 2026-09...
+2026-12-21 22:44:46,969 - INFO - [OpenAlex] Encontrados 48 artículos.
+2026-12-21 22:44:46,977 - INFO - [CrossRef] Buscando artículos para 2026-09...
+2026-12-21 22:44:55,386 - INFO - [CrossRef] Encontrados 18 artículos.
+2026-12-21 22:44:55,388 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:44:55,392 - INFO - Eliminados 27 duplicados del mismo mes.
+2026-12-21 22:44:55,392 - INFO - Omitidos 9 artículos ya registrados en meses anteriores.
+2026-12-21 22:44:55,392 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
+2026-12-21 22:44:57,851 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_09.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 September
@@ -88,6 +89,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c02161
      🆔 PMID: 42799015
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/37/10.1021_acsomega.6c02161/1/m_ao6c02161_0014.png?Expires=1800541619&Signature=2pil~ETXkzhC3a1LbPHIRRyI9Vn9rvtzOXK4hUOZNb46NhkUYyTKNEo4ubSoEIcBRojt9d2~36femj9tr0YJ6zQxrrhs9tUgrBGwFNvS7fX8gaoD2F6ZTeu6xPbMu9VxxPkc6rDknUT8mtYUMN5SqbbTAunN629GvXZfOh15ns6TBRjDRiQRl7FCNZ4M7brozgP2g2ngi2-WdxfRHe0jZgUlZduslNy7Ba5l7QGKScj0S8we2rwSsnzoWuDNkNu9jXKnGr8QBeBgrUWZJWf0KTGnmDqUPCsFwrFhKfb-nBfJkpHFmdVgD6VaWzV17eAstBEztL7UY6Ir5ZlHBiNn9w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Curcumin and 5-bromoindole-3-carboxaldehyde were tested for their ability to inhibit quorum sensing-dependent virulence factors in Pseudomonas aeruginosa strains Pa01, Pa14, and ATCC 27853. The compou...
 
   2. Elucidating the Covalent Binding of Ottelione A and Withaferin A at the Colchicine Site of β‑Tubulin.
@@ -381,7 +383,7 @@
 
   1. Selectivity and regeneration performance of natural and formaldehyde-crosslinked Fucus vesiculosus for the single and competitive adsorption of Cr3+, Cd2+, Co2+, and Ni2+
      📅 Fecha: 2026-09-18
-     👥 Autores: D. M. Polanco-Gamboa; Mohamed Abatal; Eder Claudio Lima; Arlette A. Santiago; Ismeli Alfonso; C.A. Aguilar; J. G. Cerón; F. Anguebes-Franseschi; W.E. Sosa-González
+     👥 Autores: D. M. Polanco-Gamboa; Mohamed Abatal; Eder Claudio Lima; Arlette A. Santiago; Ismeli Alfonso; C.A. Aguilar; Julia Griselda Cerón Bretón; F. Anguebes-Franseschi; W.E. Sosa-González
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1016/j.surfin.2026.110651
      🆔 OpenAlex: https://openalex.org/W7213579763

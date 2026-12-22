@@ -1,15 +1,17 @@
-2026-12-20 23:08:51,062 - INFO - Buscando artículos para 2026-12
-2026-12-20 23:08:51,062 - INFO - [PubMed] Buscando artículos para 2026-12...
-2026-12-20 23:08:52,190 - INFO - [PubMed] Omitidos 2 artículos fuera de 2026-12.
-2026-12-20 23:08:52,190 - INFO - [PubMed] Encontrados 18 artículos.
-2026-12-20 23:08:52,191 - INFO - [OpenAlex] Buscando artículos para 2026-12...
-2026-12-20 23:08:53,691 - INFO - [OpenAlex] Encontrados 35 artículos.
-2026-12-20 23:08:53,694 - INFO - [CrossRef] Buscando artículos para 2026-12...
-2026-12-20 23:09:00,048 - INFO - [CrossRef] Encontrados 16 artículos.
-2026-12-20 23:09:00,052 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:09:00,057 - INFO - Eliminados 22 duplicados del mismo mes.
-2026-12-20 23:09:00,057 - INFO - Omitidos 7 artículos ya registrados en meses anteriores.
-2026-12-20 23:09:00,058 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
+2026-12-21 22:45:32,930 - INFO - Buscando artículos para 2026-12
+2026-12-21 22:45:32,931 - INFO - [PubMed] Buscando artículos para 2026-12...
+2026-12-21 22:45:35,638 - INFO - [PubMed] Omitidos 2 artículos fuera de 2026-12.
+2026-12-21 22:45:35,638 - INFO - [PubMed] Encontrados 18 artículos.
+2026-12-21 22:45:35,639 - INFO - [OpenAlex] Buscando artículos para 2026-12...
+2026-12-21 22:45:36,771 - INFO - [OpenAlex] Encontrados 35 artículos.
+2026-12-21 22:45:36,772 - INFO - [CrossRef] Buscando artículos para 2026-12...
+2026-12-21 22:45:47,638 - INFO - [CrossRef] Encontrados 15 artículos.
+2026-12-21 22:45:47,641 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:45:47,654 - INFO - Eliminados 22 duplicados del mismo mes.
+2026-12-21 22:45:47,654 - INFO - Omitidos 7 artículos ya registrados en meses anteriores.
+2026-12-21 22:45:47,654 - INFO - [ACS] Buscando Graphical Abstracts para 2 artículo(s)...
+2026-12-21 22:45:47,852 - WARNING - [ACS] HTTP 403 con curl_cffi para 10.1021/acsomega.6c09960
+2026-12-21 22:45:49,580 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_12.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 December
@@ -88,6 +90,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c08903
      🆔 PMID: 43135669
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/47/10.1021_acsomega.6c08903/1/m_ao6c08903_0010.png?Expires=1800572921&Signature=f947nw1pH4qunnID7ol2CiuhNWCBmE376H20QJKKKC-QJr0N-1fDZOzDChD9bc8inYDgQNEGJwJ6dwHy41uvzxb6ez3EcEK02lYbxVTueiXYRoxcufA-uukTqrgRryy4h~~xSqq-gv~cUkwsqDNpncTD5DJ8lPWEwYNbz4RmG7dA-AFQZTzKc0HcMxOnv55VAmvRBYt2QPiR~73-MOQx4Jle0EQ0LAwJSDiKKwxAFPwpk1eM6Li7Ds4La-P-BM9Yf0FSLHGyR2kRdlgc8lld3xZMdVPG8tkj-qQxKkkUJiWwiRITj~rMWDJ4mRc3zSgMqR~pTgvH0upugoxVTqbnqA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Herein, we report a new strategy for the direct and selective reduction of free carboxylic acids to aldehydes, which is still a challenging organic transformation. Compared with previous approaches, t...
 
 📖 Journal of applied microbiology (1 artículo(s))
@@ -425,13 +428,3 @@
      🌐 Fuente: CrossRef
      🔗 DOI: https://doi.org/10.1002/apj.70299
      📝 Resumen: ABSTRACT Biological treatment of carbon monoxide (CO)‐contaminated air remains relatively underexplored, particularly for combustion‐derived gas streams. In this study, a CO‐oxidizing bacterium isolat...
-
-📖 Polymers (1 artículo(s))
-------------------------------------------------------------
-
-  1. Development and Characterization of Cassava Starch–Aloe Vera–Eucalyptus Oil Edible Coatings for Papaya (Carica papaya L.) Preservation
-     📅 Fecha: 2026-12-1
-     👥 Autores: Mercedes Puca-Pacheco; Alvaro Adrian Girao-Sánchez; César Bruce Saire-Rodriguez; Nilton Fernando Nicasio-Castañeda; Jorge Luis Huertas-Espinoza; César Augusto Tacuri-Puca; María Guadalupe Neira-Velázquez
-     🌐 Fuente: CrossRef
-     🔗 DOI: https://doi.org/10.3390/polym18233024
-     📝 Resumen: This study developed and characterized edible coatings composed of cassava starch and Aloe vera gel enriched with eucalyptus essential oil (0, 2, 4, and 6% w/w) to extend papaya shelf life. Structural...

@@ -1,15 +1,16 @@
-2026-12-20 23:07:36,440 - INFO - Buscando artículos para 2026-04
-2026-12-20 23:07:36,441 - INFO - [PubMed] Buscando artículos para 2026-04...
-2026-12-20 23:07:37,551 - INFO - [PubMed] Omitidos 6 artículos fuera de 2026-04.
-2026-12-20 23:07:37,551 - INFO - [PubMed] Encontrados 17 artículos.
-2026-12-20 23:07:37,552 - INFO - [OpenAlex] Buscando artículos para 2026-04...
-2026-12-20 23:07:38,738 - INFO - [OpenAlex] Encontrados 35 artículos.
-2026-12-20 23:07:38,741 - INFO - [CrossRef] Buscando artículos para 2026-04...
-2026-12-20 23:07:43,020 - INFO - [CrossRef] Encontrados 16 artículos.
-2026-12-20 23:07:43,025 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:07:43,030 - INFO - Eliminados 21 duplicados del mismo mes.
-2026-12-20 23:07:43,031 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
-2026-12-20 23:07:43,033 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_04.csv
+2026-12-21 22:43:03,192 - INFO - Buscando artículos para 2026-04
+2026-12-21 22:43:03,192 - INFO - [PubMed] Buscando artículos para 2026-04...
+2026-12-21 22:43:04,955 - INFO - [PubMed] Omitidos 6 artículos fuera de 2026-04.
+2026-12-21 22:43:04,955 - INFO - [PubMed] Encontrados 17 artículos.
+2026-12-21 22:43:04,957 - INFO - [OpenAlex] Buscando artículos para 2026-04...
+2026-12-21 22:43:06,123 - INFO - [OpenAlex] Encontrados 35 artículos.
+2026-12-21 22:43:06,126 - INFO - [CrossRef] Buscando artículos para 2026-04...
+2026-12-21 22:43:17,469 - INFO - [CrossRef] Encontrados 16 artículos.
+2026-12-21 22:43:17,473 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:43:17,483 - INFO - Eliminados 21 duplicados del mismo mes.
+2026-12-21 22:43:17,483 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-21 22:43:17,483 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
+2026-12-21 22:43:22,452 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_04.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 April
@@ -47,6 +48,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsomega.6c01037
      🆔 PMID: 42040478
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/15/10.1021_acsomega.6c01037/2/m_ao6c01037_0013.png?Expires=1800624604&Signature=iER2iiZtmnWhgpIDTXxaoxiY2Pgn1lrhdAICJI~IUEFaeFQgscOIcskspk935CAnq6ZRZcYvbsF-nOu8V1L12UJVsWHmPCAE6U2pKqyqSV8lLUKL6IOzfaNUfcKkn064bpKTY2twDzboMTDvY2qGzDpkKoRxu0VGt7nxYokqk8VPbJTXj5SGOK0dhvokOQ9nHKKl9Mf5q5~0VoYAVT24PdWHllmujAghDM3Ojj3ZVk2TsDXGDYLxSxrWzcXQH4UTZuOc21dTCslG-6rv3bZDYdrhmFH5rvEQYPDl7Rc6CIFE-76wbOqCkcPidHPCaKZuL~M5rPn7FABFQNlRbOQIqA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Hofmeisteria schaffneri (Asteraceae) is a medicinal plant used in Central Mexico for pain relief. Although thymol- and northymol-derived metabolites contribute to its antinociceptive activity, the low...
 
 📖 Chemistry & biodiversity (1 artículo(s))
@@ -80,6 +82,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jmedchem.5c02701
      🆔 PMID: 41960959
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jmcmar/69/8/10.1021_acs.jmedchem.5c02701/1/m_jm5c02701_0015.png?Expires=1800542914&Signature=vvC7PgvWRLj12iBxd8QjuxJyCG1HWH14RfPwS-VlBbYN0CYT--tGpS6Pwfm9XG11T2pm4KV4rY6ZU4kaSgjYcUXZWh6m7FRHlaXVFctMxlwqcyP4qIQDBkf95xZoBpf~49L3ZXsrMhOI-GEt-E2SUZc7eEFNQ8TU1qKUX28chtqd~nZOENI9xTxOiLi-vAd62WG-yeXUu0LCLEyNLR4DWVkqoVI2QBKMdyOCJNDzISp4xEPgRHpRRWBnty7Fi9j5AGwyAD9HNXcNrUDH2wg1wIaovm7l8j9PW4hedadZzq2ZAwzJik1kJbpAu7J1B6jWbXTmvDKtcdLBgn~3T84WVQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Microtubules are key pharmacological targets in clinical and agricultural contexts. Their dynamic assembly is essential for cell function, making tubulin polymerization a prime target for treating can...
 
 📖 Journal of molecular evolution (1 artículo(s))
@@ -204,6 +207,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acsomega.6c01311
      🆔 OpenAlex: https://openalex.org/W7155061553
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/17/10.1021_acsomega.6c01311/5/m_ao6c01311_0010.png?Expires=1800777270&Signature=UDiqvKUXWbeXtF~3o36m3F5b88WaZZyRVcsSRQtcdopfaO41U02LBFMRIL~KxD199PCFMyCaRAsivXciYNUZcvEyYuVpqVAubyEmo~JY2x4WHQgIAqYKI0fMUaHQhMVGb7Qko00XudUQTZF4mqN8cBAA78vpsll6d5hfGrLTC9Y~5~9MGCrXJEx09M9qE8jKUQ-QgYj74wmRyiyLiDxQtx3ruHYUPADKeQiGcVwJfqVDwoNLmpA~YOQ38biv2dCRLTtgCwyzc59M4zkwEjU6MPa3CXMVR5DPIlguDSyQt4DyST9BsrzNmU3OWJX6sa~0h69~zHAPJkObFcTQ6F9NbA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: The genus Fusarium comprises several plant pathogenic species, some of which are etiological agents of vascular wilt in agave plants, inducing systemic necrosis across the roots, caudex (cone), and fo...
 
 📖 Journal of Molecular Structure (3 artículo(s))

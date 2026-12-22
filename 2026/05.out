@@ -1,15 +1,16 @@
-2026-12-20 23:07:43,198 - INFO - Buscando artículos para 2026-05
-2026-12-20 23:07:43,198 - INFO - [PubMed] Buscando artículos para 2026-05...
-2026-12-20 23:07:44,427 - INFO - [PubMed] Omitidos 8 artículos fuera de 2026-05.
-2026-12-20 23:07:44,427 - INFO - [PubMed] Encontrados 15 artículos.
-2026-12-20 23:07:44,429 - INFO - [OpenAlex] Buscando artículos para 2026-05...
-2026-12-20 23:07:45,766 - INFO - [OpenAlex] Encontrados 43 artículos.
-2026-12-20 23:07:45,769 - INFO - [CrossRef] Buscando artículos para 2026-05...
-2026-12-20 23:07:50,406 - INFO - [CrossRef] Encontrados 21 artículos.
-2026-12-20 23:07:50,411 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:07:50,417 - INFO - Eliminados 27 duplicados del mismo mes.
-2026-12-20 23:07:50,417 - INFO - Omitidos 4 artículos ya registrados en meses anteriores.
-2026-12-20 23:07:50,420 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_05.csv
+2026-12-21 22:43:22,664 - INFO - Buscando artículos para 2026-05
+2026-12-21 22:43:22,664 - INFO - [PubMed] Buscando artículos para 2026-05...
+2026-12-21 22:43:25,566 - INFO - [PubMed] Omitidos 8 artículos fuera de 2026-05.
+2026-12-21 22:43:25,566 - INFO - [PubMed] Encontrados 15 artículos.
+2026-12-21 22:43:25,567 - INFO - [OpenAlex] Buscando artículos para 2026-05...
+2026-12-21 22:43:27,520 - INFO - [OpenAlex] Encontrados 43 artículos.
+2026-12-21 22:43:27,522 - INFO - [CrossRef] Buscando artículos para 2026-05...
+2026-12-21 22:43:36,431 - INFO - [CrossRef] Encontrados 21 artículos.
+2026-12-21 22:43:36,434 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:43:36,439 - INFO - Eliminados 27 duplicados del mismo mes.
+2026-12-21 22:43:36,439 - INFO - Omitidos 4 artículos ya registrados en meses anteriores.
+2026-12-21 22:43:36,440 - INFO - [ACS] Buscando Graphical Abstracts para 4 artículo(s)...
+2026-12-21 22:43:44,803 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_05.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 May
@@ -135,6 +136,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acschemneuro.6c00080
      🆔 PMID: 42068555
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/acncdm/17/10/10.1021_acschemneuro.6c00080/1/m_cn6c00080_0009.png?Expires=1800572177&Signature=igaACumAqB9CwC0qzXtx~pNt17yUtm0w9I8N1D3fcUqdxjm-HEbHK-DmCn1VExjXnIx-GEbKzgH3df6mU3pzliPECuTGSkquaAbgDp4apHFwn2NY3C3bES-JP-l~gFtDkn-IVJ6j5lhUMMXeKgYyn6pjHFDgUZkV9AR4CwKZAcDb2zxyxUJO42q0lA-e7nPRMbD5QhXdCqwxEL-NRzMnbPphMPiMM-Z4NXH5J-dfwzlu9PXtX~9C6xMC7kTatHeLLuRbZytiYmOVOmXhu7W32n1Mq4HZuYasey~LiWhYMY8buAQKPfWVbRuqorjHVtDTveZAaQlFnRhXxkf6ByuwOQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: γ-Secretase (GS) is a key therapeutic target in Alzheimer's disease because it catalyzes amyloid-β production. To reduce toxic amyloid-β species, several γ-secretase modulators (GSMs) have been develo...
 
 📖 FEBS Journal (1 artículo(s))
@@ -179,6 +181,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.jcim.6c00123
      🆔 OpenAlex: https://openalex.org/W7161628899
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/66/11/10.1021_acs.jcim.6c00123/3/m_ci6c00123_0012.png?Expires=1800536291&Signature=DgaH6o3DPSJ3cEpuyJ5~upe~1Z3S6-k8pF8AMt5OM9XVT25a-Pj8UnPM65-II5W0dwcy73o4X984ZRHerCVlZOjHgiMifc48wk103e7gBoBwC3gvSPv~DY4ZYTvXK25MdM5im5-2IWO~T3JYAkQzlN8-u7w-XbH6iEOHGyVqX0svtwcI0WQv93Cco3Xc7nbIfy~IWJkh4aS8lt-PSpwaq4SPxMs~1-frX2SpbOw-~vLd~Dxs8oNbgU6ns8wWoqNI9GhM6Zk5287mARQfDDI2OUSyWBam6R9zVuPpvOJw9-RODESnr-~BRp-UNwV20E2DsoUi6cOPKDD8wxjIUGgarg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Torsional parametrization remains one of the most persistent challenges and weaknesses of modern force fields, particularly for dihedrals whose asymmetry and multimodality evade traditional Fourier or...
 
 📖 Journal of Chemical Education (1 artículo(s))
@@ -190,6 +193,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01180
      🆔 OpenAlex: https://openalex.org/W7161547035
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jceda8/103/6/10.1021_acs.jchemed.5c01180/3/m_ed5c01180_0011.png?Expires=1800536400&Signature=tNKc64sOCvGxugjHBN7B-tOABzDqli8E84b9QNdzxNGeelK8egS2FhCLegV~gdzJXu6jPCDVv-8oTAJLkyrZfhs6tWK7Mhzh14R09cbhyErkl6hyaYeGRBzoXZhCZ~MmD-8js3z65nWpPOf0AhoIxaAacqilS8VfDHDD2~Pjy2tVpjzwBRZaiujFZG5XOY8wWlNAD5IowofkaSJXVn2sCtDqJsCKi9j7sggkYOKkkDozPPAaEpFFuKtSvMTppZONGHx5QctIj-1CW3zte8kEK00aL-or-4l-IwXw4PbLFwNe81~rXCEjFrn16wfGVR9spPOW1~PxqnXG9glh9hJ7JA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Chemistry education seeks materials for inspiring students for deep analysis to reinforce fundamental concepts. This study explores the potential of Justicia spicigera (commonly known as muicle), a pl...
 
 📖 RD-ICUAP (1 artículo(s))
@@ -323,7 +327,7 @@
      🆔 OpenAlex: https://openalex.org/W7161558789
      📝 Resumen: This work presents the geometric optimization of an axial–radial impeller (ARI) hybrid to maximize gas–liquid mass transfer using response surface methodology. A Box–Behnken design was applied to eval...
 
-📖 TIES Revista de Tecnología e Innovación en Educación Superior (1 artículo(s))
+📖 TIES, Revista de Tecnología e Innovación en Educación Superior (1 artículo(s))
 ------------------------------------------------------------
 
   1. Desde la quinolina hasta el Alzheimer. Diseño computacional de fármacos multifuncionales usando cómputo de alto desempeño
@@ -343,6 +347,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.iecr.6c01657
      🆔 OpenAlex: https://openalex.org/W7162494576
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/iecred/65/22/10.1021_acs.iecr.6c01657/1/m_ie6c01657_0019.png?Expires=1800945822&Signature=OP7P3XZrdWObVVfMgJxb-eA16ESq0IGAbxVtsAwy-FQmMtdcZwhNtsohYOr4e8P-SaiTSBai1hY3NVxdwU-idvCiAmEGMuUMjiVQUA62m1eq6bWlgFmnr~BfRuKJ7~qDbr6DVspSoeQohFIAtmyindZkFmEA6iUuFdpZf7Mw4sz8JjnQYRTCovoGoRiktJgzGlMAm3Hb-zW12lbxwI3sXu4yo~gv2d7HCre-RmwGru9OZ96pzUk4WphB5DRIgGeqHstVa2yzCTpMDHnLS6KSFEe4sIayP5dP4l3wMVLYPYutQPVR7pK9HTFbJdk1BcxlkD0ZiKf-okfUmXHTq2g5tw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: In this study, titanium (Ti) and aluminum (Al) were simultaneously incorporated into the SBA-15 material using a one-step sol–gel method to obtain bifunctional acid catalysts. The physicochemical prop...
 
 📖 Buildings (1 artículo(s))
@@ -356,17 +361,6 @@
      🆔 OpenAlex: https://openalex.org/W7161737404
      📝 Resumen: Reinforced concrete (RC) buildings in coastal seismic regions are exposed to coupled deterioration processes driven by chloride-induced corrosion and earthquake loading. This interaction is particular...
 
-📖 European Polymer Journal (1 artículo(s))
-------------------------------------------------------------
-
-  1. Synthesis of water-soluble Fréchet type dendrimers with peripheral cyclodextrin units and EDTA core using click chemistry
-     📅 Fecha: 2026-05-05
-     👥 Autores: Hector Luis Valdés-Negrín; Mireille Vonlanthen; Fabián Cuétara‐Guadarrama; David García-Bassoco; Josue Valdes‐García; Víctor López-Guerrero; Kendra Sorroza-Martínez; Israel González‐Méndez; María Josefa Bernad‐Bernad; Ernesto Rivera
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1016/j.eurpolymj.2026.114791
-     🆔 OpenAlex: https://openalex.org/W7160280295
-     📝 Resumen: Two Fréchet type dendritic platforms were obtained by selective functionalization of readily accessible ethylenediaminetetraacetic acid (EDTA) core with four and eight peripheral β-cyclodextrin (β-CD)...
-
 📖 Clinical Genetics (1 artículo(s))
 ------------------------------------------------------------
 
@@ -377,6 +371,17 @@
      🔗 DOI: https://doi.org/10.1111/cge.70179
      🆔 OpenAlex: https://openalex.org/W7160264406
      📝 Resumen: CTLA-4 haploinsufficiency is caused by heterozygous variants in CTLA4. We report a cohort of five patients with a clinical presentation including immune dysregulation, hypogammaglobulinemia, lung dama...
+
+📖 European Polymer Journal (1 artículo(s))
+------------------------------------------------------------
+
+  1. Synthesis of water-soluble Fréchet type dendrimers with peripheral cyclodextrin units and EDTA core using click chemistry
+     📅 Fecha: 2026-05-05
+     👥 Autores: Hector Luis Valdés-Negrín; Mireille Vonlanthen; Fabián Cuétara‐Guadarrama; David García-Bassoco; Josue Valdes‐García; Víctor López-Guerrero; Kendra Sorroza-Martínez; Israel González‐Méndez; María Josefa Bernad‐Bernad; Ernesto Rivera
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1016/j.eurpolymj.2026.114791
+     🆔 OpenAlex: https://openalex.org/W7160280295
+     📝 Resumen: Two Fréchet type dendritic platforms were obtained by selective functionalization of readily accessible ethylenediaminetetraacetic acid (EDTA) core with four and eight peripheral β-cyclodextrin (β-CD)...
 
 📖 ChemRxiv (1 artículo(s))
 ------------------------------------------------------------

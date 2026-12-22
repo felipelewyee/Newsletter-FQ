@@ -1,15 +1,16 @@
-2026-12-20 23:07:27,856 - INFO - Buscando artículos para 2026-03
-2026-12-20 23:07:27,856 - INFO - [PubMed] Buscando artículos para 2026-03...
-2026-12-20 23:07:29,351 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-03.
-2026-12-20 23:07:29,351 - INFO - [PubMed] Encontrados 15 artículos.
-2026-12-20 23:07:29,351 - INFO - [OpenAlex] Buscando artículos para 2026-03...
-2026-12-20 23:07:30,854 - INFO - [OpenAlex] Encontrados 38 artículos.
-2026-12-20 23:07:30,856 - INFO - [CrossRef] Buscando artículos para 2026-03...
-2026-12-20 23:07:36,266 - INFO - [CrossRef] Encontrados 17 artículos.
-2026-12-20 23:07:36,270 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:07:36,275 - INFO - Eliminados 23 duplicados del mismo mes.
-2026-12-20 23:07:36,275 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
-2026-12-20 23:07:36,277 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
+2026-12-21 22:42:43,944 - INFO - Buscando artículos para 2026-03
+2026-12-21 22:42:43,944 - INFO - [PubMed] Buscando artículos para 2026-03...
+2026-12-21 22:42:45,167 - INFO - [PubMed] Omitidos 4 artículos fuera de 2026-03.
+2026-12-21 22:42:45,167 - INFO - [PubMed] Encontrados 15 artículos.
+2026-12-21 22:42:45,167 - INFO - [OpenAlex] Buscando artículos para 2026-03...
+2026-12-21 22:42:46,649 - INFO - [OpenAlex] Encontrados 38 artículos.
+2026-12-21 22:42:46,651 - INFO - [CrossRef] Buscando artículos para 2026-03...
+2026-12-21 22:42:54,654 - INFO - [CrossRef] Encontrados 17 artículos.
+2026-12-21 22:42:54,657 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:42:54,661 - INFO - Eliminados 23 duplicados del mismo mes.
+2026-12-21 22:42:54,662 - INFO - Omitidos 6 artículos ya registrados en meses anteriores.
+2026-12-21 22:42:54,662 - INFO - [ACS] Buscando Graphical Abstracts para 5 artículo(s)...
+2026-12-21 22:43:02,988 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_03.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 March
@@ -25,6 +26,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acsapm.5c03888
      🆔 PMID: 41983098
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/aapmcd/8/6/10.1021_acsapm.5c03888/3/m_ap5c03888_0009.png?Expires=1800741205&Signature=WnFzoFTg9v5flmiH7e-LG2oHJIoeysIORoENopCDTZCxZjGohbumvhUgBvXfQllNASFFI~qB0CikP2za7MEWrwQFgx04K3ZHvyBoydPbzyifzUF6idCFN5L8efzi6Xg6zgP-07P53R8bPoHnkmfQLl74vViYuF7fFGp4nrmqN3U-gD0zqM4BpFdZO~gSkkZ2fpM1yWQyuPvidbE8Xl2TykdqPy4BI~8mlUvYSq2AbIJOgstOUOM9zkNM6DwqvD4xZ~pgob0Wj6sORtbwretNARYSzPJh1LSgOTUGyEtYE6hCBPkPbSGTyrSsGC9jnuojzLrQLWKKlSymtXgJrv4UXw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: This study details synthesizing and characterizing a series of N-substituted aromatic polybenzimidazoles (N-PBIs) obtained via post-polymerization modifications of fluorinated polybenzimidazole (PBI-6...
 
 📖 Polymers (1 artículo(s))
@@ -91,6 +93,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jctc.5c01861
      🆔 PMID: 41787782
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jctcce/22/6/10.1021_acs.jctc.5c01861/3/m_ct5c01861_0006.png?Expires=1800546501&Signature=1fWBzDmqxkA1AWm4t40jiqvv0eZd0pFvshyI8z4ra-dc5n2nA12KdYpDQaHKJCnujWTKJwWEolOKeFtQXfyHCSit54V1OtIHv5TmrDV8PbyXc7JBFRWyemDlmj1huFMfervG4r2zzVLwCH5au38VlNm58K1my84Z~vTZhueVk9~R2Ty5WtQCzHJo70c4EgNziBhQBtUveg2G4L1F1oInDgOqHE-GXc7clkyEt4rOo5Y4HXPZgiTdL-rTuj6kV9x8NpBDh~cltW8ZhrEbtBrIULRG2q7ofQSrHQSJnw1EJtBFQAHMua-SplDH65Si9XEkxsknrudU5BMpGri9Zig23g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: The Global Natural Orbital Functional (GNOF) provides a straightforward approach to capture most electron correlation effects without needing perturbative corrections or limited active spaces selectio...
 
 📖 Nanoscale (1 artículo(s))
@@ -168,6 +171,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acs.jchemed.5c01195
      🆔 OpenAlex: https://openalex.org/W7134977867
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jceda8/103/4/10.1021_acs.jchemed.5c01195/2/m_ed5c01195_0009.png?Expires=1800587142&Signature=P29YUEl5~M332qb9hum9DQtncHJAClF5sSzVLPjwRPMwBE4P6-GUAo7CM5iXieyXLhVgwcW1COdtJ888v6Yaif1r46oNy26tQ9vfk5~LltDptSlN5ygsFxO89WN03NMRAQJHj7BFJLaz-WXiWAd5w~hBULbK8ElnUoF1YOuiGDUhQFZv79uYZcWIJHRGyxMyp9xNsDRwdwJg6dDy7iKFKolDdAzC8EbLStMc4cvrgvJE3bhrEsj2m~-gA42N8CwjjzrqqqrKlHWRiWaoJJFe7e0Kd1BK0J0UbS0cFozka25RTq5S1H5GV4~6kZO~I3r0gjWM~oOgGx4nvZiliy6sEA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Understanding functional groups is essential for mastering organic chemistry, particularly at advanced levels, where students must recognize less common chemical moieties. While organic chemistry text...
 
 📖 Planta Medica (1 artículo(s))
@@ -325,6 +329,7 @@
      🌐 Fuente: OpenAlex
      🔗 DOI: https://doi.org/10.1021/acsfoodscitech.5c01120
      🆔 OpenAlex: https://openalex.org/W7134916553
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/afsthl/6/4/10.1021_acsfoodscitech.5c01120/1/m_fs5c01120_0005.png?Expires=1800606708&Signature=J6u3t-D2WAlPGlq~jbkLtJMp4JFRP5dU6lm2pgTF1BYcQIngbNAE0Ncshqq~Ob0NUfEmoBxGStuoy11K8F6smrPLg2i0nIFeACOfAMVsSZxD3kT3mTlTSYvmxutxBsF5dd1Ki2VJ-1n-8t~xGdjN26ggoaRRTrf8vPIeQJFAMonzVGafCDyLlGiQx6RaJm72QtJeD2E8l0nqMBsAiz9dGtHqeBCxOKg-biuyhgm8BlIRblfAhjllN0egZGOKA7Ma8rVlfAaHH~nNVfrE84lcjyHuTni3LNyQuqivfRrSKS1PpFdlsiLeAa7Llfjq~sr9w6Vyd895jXQsI9K4F6eTZA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Requesón is a traditional Mexican whey cheese produced by protein precipitation from the whey remaining after cheese manufacturing. This process generates a byproduct called requesón whey (RW), which ...
 
 📖 International Journal of Biological Macromolecules (1 artículo(s))
@@ -379,17 +384,6 @@
      🆔 OpenAlex: https://openalex.org/W7133647564
      📝 Resumen: Cyanide residues represent a critical environmental concern, particularly in mining and metallurgical industries. This study introduces a novel approach for cyanide bioremediation through the microenc...
 
-📖 Crystal Growth & Design (1 artículo(s))
-------------------------------------------------------------
-
-  1. Study of Calcite Crystallite Size as a Marker of Age in Stucco from the Archeological Site “El Cerrito,” Querétaro
-     📅 Fecha: 2026-03-12
-     👥 Autores: Leon R. Bernal-Alvarez; Porfirio E. Martinez-Muñoz; Omar M. Gómez-Vázquez; Brandon A. Correa‐Piña; Mario E. Rodriguez‐Juarez; Luis F. Zubieta‐Otero; Nancy L. Morales-Villamizar; Maria M. Garcia-Espino; Mario Enrique Rodríguez-García
-     🌐 Fuente: OpenAlex
-     🔗 DOI: https://doi.org/10.1021/acs.cgd.5c01196
-     🆔 OpenAlex: https://openalex.org/W7135077161
-     📝 Resumen: This study examines calcite crystallite size variation as a potential chronological marker in ancient stucco from the “El Cerrito” archeological site in Querétaro, México. The pyramid, built in three ...
-
 📖 Catalysts (1 artículo(s))
 ------------------------------------------------------------
 
@@ -400,6 +394,18 @@
      🔗 DOI: https://doi.org/10.3390/catal16030229
      🆔 OpenAlex: https://openalex.org/W7133320627
      📝 Resumen: In this work, the coordination compound sulfate of aqua{tris(2-pyridylmethyl) amine}zinc(II) ([Zn(TPA)(H2O)]SO4) is investigated as a catalyst for the molecular reduction of CO2. The complex was synth...
+
+📖 Crystal Growth & Design (1 artículo(s))
+------------------------------------------------------------
+
+  1. Study of Calcite Crystallite Size as a Marker of Age in Stucco from the Archeological Site “El Cerrito,” Querétaro
+     📅 Fecha: 2026-03-12
+     👥 Autores: Leon R. Bernal-Alvarez; Porfirio E. Martinez-Muñoz; Omar M. Gómez-Vázquez; Brandon A. Correa‐Piña; Mario E. Rodriguez‐Juarez; Luis F. Zubieta‐Otero; Nancy L. Morales-Villamizar; Maria M. Garcia-Espino; Mario Enrique Rodríguez-García
+     🌐 Fuente: OpenAlex
+     🔗 DOI: https://doi.org/10.1021/acs.cgd.5c01196
+     🆔 OpenAlex: https://openalex.org/W7135077161
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/cgdefu/26/9/10.1021_acs.cgd.5c01196/4/m_cg5c01196_0009.png?Expires=1800586479&Signature=VEHw9ZZ-TpgEG~4bBqwvIgFafoaTzcEA7-0VbvrrZXXaJxaoW8RaMSmDPfVqwiBrBQr4tAtaXIfNlYSWY-aQx~qgff8eV2NUpFus1KhdwtWekh5GxZWRzKQ7lPGXFE~Z6oQmjRq8SLQmAAr3ErD9jsYb4larnVygl1IwDDItYa-zaUiyfd~L7hL5b5W2SNcFGaOWSOZSH9XUVEU3PHVCHr0WMoqJqqxL-E0SC7f7AYE3gv6v~VN0P~2Zf4jaaOzfmd27rOPNtNSJHAt~OWSlJ5h~S0FjKLrqt22-Hxh4Und8UjtutwH3kTNH1BOFCH3YMtMj99yPlux0E9X5llBbDw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+     📝 Resumen: This study examines calcite crystallite size variation as a potential chronological marker in ancient stucco from the “El Cerrito” archeological site in Querétaro, México. The pyramid, built in three ...
 
 📖 Tissue and Cell (1 artículo(s))
 ------------------------------------------------------------

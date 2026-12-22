@@ -1,15 +1,16 @@
-2026-12-20 23:08:07,730 - INFO - Buscando artículos para 2026-08
-2026-12-20 23:08:07,730 - INFO - [PubMed] Buscando artículos para 2026-08...
-2026-12-20 23:08:09,416 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-08.
-2026-12-20 23:08:09,416 - INFO - [PubMed] Encontrados 17 artículos.
-2026-12-20 23:08:09,417 - INFO - [OpenAlex] Buscando artículos para 2026-08...
-2026-12-20 23:08:11,470 - INFO - [OpenAlex] Encontrados 27 artículos.
-2026-12-20 23:08:11,471 - INFO - [CrossRef] Buscando artículos para 2026-08...
-2026-12-20 23:08:21,303 - INFO - [CrossRef] Encontrados 8 artículos.
-2026-12-20 23:08:21,307 - INFO - Revisa manualmente: https://repositorio.unam.mx
-2026-12-20 23:08:21,312 - INFO - Eliminados 13 duplicados del mismo mes.
-2026-12-20 23:08:21,312 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
-2026-12-20 23:08:21,313 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
+2026-12-21 22:44:21,904 - INFO - Buscando artículos para 2026-08
+2026-12-21 22:44:21,905 - INFO - [PubMed] Buscando artículos para 2026-08...
+2026-12-21 22:44:23,651 - INFO - [PubMed] Omitidos 7 artículos fuera de 2026-08.
+2026-12-21 22:44:23,651 - INFO - [PubMed] Encontrados 17 artículos.
+2026-12-21 22:44:23,652 - INFO - [OpenAlex] Buscando artículos para 2026-08...
+2026-12-21 22:44:24,867 - INFO - [OpenAlex] Encontrados 27 artículos.
+2026-12-21 22:44:24,870 - INFO - [CrossRef] Buscando artículos para 2026-08...
+2026-12-21 22:44:38,206 - INFO - [CrossRef] Encontrados 8 artículos.
+2026-12-21 22:44:38,213 - INFO - Revisa manualmente: https://repositorio.unam.mx
+2026-12-21 22:44:38,220 - INFO - Eliminados 13 duplicados del mismo mes.
+2026-12-21 22:44:38,221 - INFO - Omitidos 8 artículos ya registrados en meses anteriores.
+2026-12-21 22:44:38,221 - INFO - [ACS] Buscando Graphical Abstracts para 3 artículo(s)...
+2026-12-21 22:44:43,187 - INFO - Resultados guardados en: /home/jfhlewyee/Newsletter-FQ/resultados/articulos_FQ_UNAM_2026_08.csv
 
 ================================================================================
 📰 ARTÍCULOS DE LA FACULTAD DE QUÍMICA UNAM - 2026 August
@@ -88,6 +89,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.joc.6c01277
      🆔 PMID: 42631937
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/91/33/10.1021_acs.joc.6c01277/1/m_jo6c01277_0013.png?Expires=1800530648&Signature=Art02qCil94KIvvxYrOaSlKRbBFap~kMaSV~kVACYOCElxkpUELloWmEoKgysCotZ4xlNrz3EDQ86XLfxR-VIO7Nn80VeAuKXgElBrNR09Az~9ZEAKl3lXEVz9c1a9wRKPD1k8xTWxaByc3yUY3EPld7~QO~Lh9chy6wOaWKuA8wcVF4q1Fw8bLFzGNmrbrkqKNMMUDoWnaV1N0ERKdpyXruGSgzliz3absRuozXLxIs~LS8bJEMMXEawSHCMEFVXwgfr099MBHKNPiFAmK7rfSKRm-UQlLR3xaJv-39f0koy-dBQ0XOc97t0FEefbyUeKrjBsJzHZryfcsRkldPww__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: Despite its ubiquity, the SN1 carbocation intermediate and its reaction profile have remained computationally elusive, owing to the sensitivity to the number of solvating molecules and the flat potent...
 
 📖 ACS omega (1 artículo(s))
@@ -121,6 +123,7 @@
      🌐 Fuente: PubMed
      🔗 DOI: https://doi.org/10.1021/acs.jctc.6c00370
      🆔 PMID: 42473137
+     🖼️ Graphical Abstract: https://acs.silverchair-cdn.com/acs/content_public/journal/jctcce/22/15/10.1021_acs.jctc.6c00370/1/m_ct6c00370_0015.png?Expires=1800574923&Signature=TsxBHmvAezfTOUuNEMoXpGWrbKaytcuis882vWr~j~wNbFd0-TC2KKmBZ07AViyUvgFgSQPd8AuOZ5vwGOFi-5NnCoeF935Kzoofs2iLo5W9VLuG2p9b95hWvDAE~JirPnUnVSRSynJFYjcZdgKdwt9qtZBX42K3ySqhiCHEFrRoOveQBgCWlIBgeNPPHHk6oZ-9DyFqL39ehArcShLG6FghcLK2LWnpZIEtAzNwXgmLO0QPhtU-D7MxTPkbXhT4JEIC9fweLECp3iSV-XVx8I3PPDHoQ0bvYLd0BS8ghDOF6VSWEPAcHCa4e44d2D6mEtU~uH~oo~3qO5sc3zGtdQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
      📝 Resumen: A systematic calibration methodology of the theoretically estimated Pourbaix diagrams (PD) of organic molecules is presented. This methodology considers the availability of experimental data and can b...
 
 📖 Journal of Heterocyclic Chemistry (1 artículo(s))
