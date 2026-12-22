@@ -1,19 +1,22 @@
-"""Genera un newsletter mensual en HTML (1 columna, apto para email) desde un CSV.
+"""Genera un newsletter mensual en HTML (2 columnas, apto para email) desde un CSV.
 
-Este script toma un archivo CSV generado por buscar_articulos_fq_unam.py y
-produce un newsletter en formato HTML apto para correo electrónico.
+Este script toma un archivo CSV generado por buscar_articulos_fq_unam.py,
+clasifica los artículos según el departamento académico de la Facultad de Química
+(UNAM) asociado a cada revista y produce un newsletter en formato HTML apto para
+correo electrónico.
 
 Uso:
     python generar_newsletter.py                              # Mes anterior, todas las revistas
     python generar_newsletter.py --fecha 2026-12             # Diciembre 2026
     python generar_newsletter.py --fecha 2026-12 --revistas "JCTC,Accounts of chemical research"
+    python generar_newsletter.py --fecha 2026-12 --departamentos "Fisicoquímica,Química Orgánica"
     python generar_newsletter.py --csv resultados/articulos_FQ_UNAM_2026_12.csv
 
 Estructura del CSV esperado:
     fuente, titulo, autores, revista, fecha, doi, pmid, resumen, openalex_id, graphical_abstract_url
 
 Requisitos:
-    - Archivo CSV generado por buscar_articulos_fq_unam.py
+- Archivo CSV generado por buscar_articulos_fq_unam.py
 """
 
 import argparse
@@ -25,12 +28,177 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timedelta
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 
 
 # =============================================================================
-# CONFIGURACIÓN
+# CONFIGURACIÓN Y CLASIFICACIÓN POR DEPARTAMENTO
 # =============================================================================
+
+ORDEN_DEPARTAMENTOS: List[str] = [
+    "Física y Química Teórica",
+    "Fisicoquímica",
+    "Alimentos y Biotecnología",
+    "Biología",
+    "Bioquímica",
+    "Farmacia",
+    "Ingeniería Metalúrgica",
+    "Ingeniería Química",
+    "Matemáticas",
+    "Química Analítica",
+    "Química Inorgánica y Nuclear",
+    "Química Orgánica",
+    "Otros",
+]
+
+JOURNAL_A_DEPARTAMENTO: Dict[str, str] = {
+    # --- Alimentos y Biotecnología ---
+    "acs food science & technology": "Alimentos y Biotecnología",
+    "alimentación y ciencia de los alimentos": "Alimentos y Biotecnología",
+    "biocatalysis and agricultural biotechnology": "Alimentos y Biotecnología",
+    "biocatalysis and biotransformation": "Alimentos y Biotecnología",
+    "biomass conversion and biorefinery": "Alimentos y Biotecnología",
+    "bioresource technology reports": "Alimentos y Biotecnología",
+    "biotechnology reports": "Alimentos y Biotecnología",
+    "carbohydrate polymer technologies and applications": "Alimentos y Biotecnología",
+    "current developments in nutrition": "Alimentos y Biotecnología",
+    "food chemistry advances": "Alimentos y Biotecnología",
+    "food frontiers": "Alimentos y Biotecnología",
+    "food science & nutrition": "Alimentos y Biotecnología",
+    "foods (basel, switzerland)": "Alimentos y Biotecnología",
+    "journal of food measurement & characterization": "Alimentos y Biotecnología",
+    "journal of food process engineering": "Alimentos y Biotecnología",
+    "nutrients": "Alimentos y Biotecnología",
+
+    # --- Biología ---
+    "american journal of human biology : the official journal of the human biology council": "Biología",
+    "biology of reproduction": "Biología",
+    "biorxiv (cold spring harbor laboratory)": "Biología",
+    "communications biology": "Biología",
+    "conservation physiology": "Biología",
+    "g3 genes genomes genetics": "Biología",
+    "hormones and behavior": "Biología",
+    "isme communications": "Biología",
+    "microbial genomics": "Biología",
+    "microbiology resource announcements": "Biología",
+    "mycoses": "Biología",
+    "pathogens (basel, switzerland)": "Biología",
+    "persoonia - molecular phylogeny and evolution of fungi": "Biología",
+    "physiologia plantarum": "Biología",
+    "plant biology (stuttgart, germany)": "Biología",
+    "stem cell reviews and reports": "Biología",
+    "tissue and cell": "Biología",
+
+    # --- Bioquímica ---
+    "advances in experimental medicine and biology": "Bioquímica",
+    "archives of biochemistry and biophysics": "Bioquímica",
+    "biopolymers": "Bioquímica",
+    "cell stress & chaperones": "Bioquímica",
+    "frontiers in chemical biology": "Bioquímica",
+    "international journal of biological macromolecules": "Bioquímica",
+    "metallomics : integrated biometal science": "Bioquímica",
+    "methods in molecular biology (clifton, n.j.)": "Bioquímica",
+
+    # --- Farmacia ---
+    "chemmedchem": "Farmacia",
+    "fitoterapia": "Farmacia",
+    "journal of ethnopharmacology": "Farmacia",
+    "marine drugs": "Farmacia",
+    "pharmaceutics": "Farmacia",
+    "planta medica": "Farmacia",
+    "rsc pharmaceutics": "Farmacia",
+
+    # --- Física y Química Teórica ---
+    "computational and theoretical chemistry": "Física y Química Teórica",
+    "journal of chemical theory and computation": "Física y Química Teórica",
+    "journal of computational chemistry": "Física y Química Teórica",
+    "structural chemistry": "Física y Química Teórica",
+    "the journal of chemical physics": "Física y Química Teórica",
+
+    # --- Fisicoquímica ---
+    "accounts of chemical research": "Fisicoquímica",
+    "chemical thermodynamics and thermal analysis": "Fisicoquímica",
+    "chemphotochem": "Fisicoquímica",
+    "colloid & polymer science": "Fisicoquímica",
+    "crystal growth & design": "Fisicoquímica",
+    "journal of molecular liquids": "Fisicoquímica",
+    "journal of molecular structure": "Fisicoquímica",
+    "physical chemistry chemical physics": "Fisicoquímica",
+
+    # --- Ingeniería Metalúrgica ---
+    "metallurgical research & technology": "Ingeniería Metalúrgica",
+    "minerals engineering": "Ingeniería Metalúrgica",
+
+    # --- Ingeniería Química ---
+    "acs applied polymer materials": "Ingeniería Química",
+    "energies": "Ingeniería Química",
+    "energy conversion and management": "Ingeniería Química",
+    "fluids": "Ingeniería Química",
+    "journal of industrial and engineering chemistry": "Ingeniería Química",
+    "korea-australia rheology journal": "Ingeniería Química",
+    "polymers": "Ingeniería Química",
+    "processes": "Ingeniería Química",
+    "reaction chemistry & engineering": "Ingeniería Química",
+    "the canadian journal of chemical engineering": "Ingeniería Química",
+    "theoretical and computational fluid dynamics": "Ingeniería Química",
+
+    # --- Química Analítica ---
+    "analytical chemistry": "Química Analítica",
+    "electroanalysis": "Química Analítica",
+    "journal of chromatography a": "Química Analítica",
+    "magnetic resonance in chemistry : mrc": "Química Analítica",
+    "sensors": "Química Analítica",
+
+    # --- Química Inorgánica y Nuclear ---
+    "catalysts": "Química Inorgánica y Nuclear",
+    "chemcatchem": "Química Inorgánica y Nuclear",
+    "dalton transactions": "Química Inorgánica y Nuclear",
+    "european journal of inorganic chemistry": "Química Inorgánica y Nuclear",
+    "inorganica chimica acta": "Química Inorgánica y Nuclear",
+    "journal of inorganic biochemistry": "Química Inorgánica y Nuclear",
+    "journal of materials chemistry c": "Química Inorgánica y Nuclear",
+
+    # --- Química Orgánica ---
+    "advanced synthesis & catalysis": "Química Orgánica",
+    "journal of heterocyclic chemistry": "Química Orgánica",
+    "journal of natural products": "Química Orgánica",
+    "molecules (basel, switzerland)": "Química Orgánica",
+    "organic & biomolecular chemistry": "Química Orgánica",
+    "steroids": "Química Orgánica",
+    "synthesis": "Química Orgánica",
+
+    # --- Otros ---
+    "acs omega": "Otros",
+    "chemistryselect": "Otros",
+    "new journal of chemistry": "Otros",
+    "proceedings of the national academy of sciences of the united states of america": "Otros",
+    "scientific reports": "Otros",
+    "cienciacierta": "Otros",
+    "international journal of exact sciences": "Otros",
+    "educación química": "Otros",
+    "journal of chemical education": "Otros",
+    "aims materials science": "Otros",
+    "applied clay science": "Otros",
+    "materials today communications": "Otros",
+    "materials today energy": "Otros",
+    "mrs advances": "Otros",
+    "nanoscale": "Otros",
+    "archives of medical research": "Otros",
+    "clinical rheumatology": "Otros",
+    "european journal of clinical microbiology & infectious diseases": "Otros",
+    "gaceta medica de mexico": "Otros",
+    "health science reports": "Otros",
+    "preventive veterinary medicine": "Otros",
+    "bulletin of environmental contamination and toxicology": "Otros",
+    "egu general assembly conference abstracts": "Otros",
+    "journal of contaminant hydrology": "Otros",
+    "journal of marine science and engineering": "Otros",
+    "urban science": "Otros",
+    "elsevier ebooks": "Otros",
+    "springer ebooks": "Otros",
+    "ssrn electronic journal": "Otros",
+}
+
 
 @dataclass
 class Config:
@@ -49,9 +217,9 @@ class Config:
     COLOR_BORDE = "#e0e0e0"         # Gris claro para bordes
     
     # --- Dimensiones ---
-    ANCHO_EMAIL = 600              # Ancho estándar para emails
-    # Cálculo: 600px - padding exterior (10px * 2) - borde (1px * 2) - padding interno (15px * 2)
-    ANCHO_IMAGEN = ANCHO_EMAIL - 52
+    ANCHO_EMAIL = 680              # Ancho adecuado para 2 columnas en escritorio
+    # Cálculo por columna: (680px / 2) - padding exterior (8px * 2) - borde (1px * 2) - padding interno (12px * 2)
+    ANCHO_IMAGEN = (ANCHO_EMAIL // 2) - 42
     
     # --- Nombres de meses ---
     MESES = {
@@ -85,26 +253,14 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class Articulo:
-    """Representa un artículo para el newsletter.
-    
-    Atributos:
-        fuente: Origen de los datos (PubMed, OpenAlex, CrossRef)
-        titulo: Título del artículo
-        autores: Lista de autores
-        revista: Nombre de la revista
-        fecha: Fecha de publicación
-        doi: Identificador Digital de Objeto
-        pmid: ID de PubMed (opcional)
-        resumen: Resumen del artículo
-        openalex_id: ID de OpenAlex (opcional)
-        graphical_abstract_url: URL de la imagen del graphical abstract (opcional)
-    """
+    """Representa un artículo para el newsletter."""
     fuente: str
     titulo: str
     autores: str
     revista: str
     fecha: str
     doi: str
+    departamento: str = "Otros"
     pmid: str = ""
     resumen: str = ""
     openalex_id: str = ""
@@ -115,28 +271,22 @@ class Articulo:
 # FUNCIONES DE UTILIDAD
 # =============================================================================
 
+def clasificar_journal(nombre_journal: Optional[str]) -> str:
+    """Normaliza el nombre de la revista y devuelve su departamento asignado."""
+    if not nombre_journal:
+        return "Otros"
+    clave = html.unescape(nombre_journal).strip().lower()
+    return JOURNAL_A_DEPARTAMENTO.get(clave, "Otros")
+
+
 def obtener_mes_anterior() -> tuple:
-    """Devuelve una tupla (año, mes) del mes anterior al actual.
-    
-    Returns:
-        tuple: (año, mes) del mes anterior
-    """
+    """Devuelve una tupla (año, mes) del mes anterior al actual."""
     ultimo_dia = datetime.now().replace(day=1) - timedelta(days=1)
     return ultimo_dia.year, ultimo_dia.month
 
 
 def parsear_fecha(texto: str) -> tuple:
-    """Parsea una fecha en formato 'YYYY-MM', 'YYYY MM' o 'YYYY'.
-    
-    Args:
-        texto: Texto de la fecha a parsear
-        
-    Returns:
-        tuple: (año, mes)
-        
-    Raises:
-        ValueError: Si el formato es inválido
-    """
+    """Parsea una fecha en formato 'YYYY-MM', 'YYYY MM' o 'YYYY'."""
     partes = texto.strip().replace(" ", "-").split("-")
     
     # Solo año
@@ -157,14 +307,7 @@ def parsear_fecha(texto: str) -> tuple:
 
 
 def normalizar_doi(doi: str) -> str:
-    """Normaliza un DOI a formato URL completo.
-    
-    Args:
-        doi: DOI en cualquier formato
-        
-    Returns:
-        str: DOI normalizado como URL completa
-    """
+    """Normaliza un DOI a formato URL completo."""
     if not doi:
         return ""
     doi = doi.strip()
@@ -178,17 +321,7 @@ def normalizar_doi(doi: str) -> str:
 # =============================================================================
 
 def leer_csv(ruta: str) -> List[Articulo]:
-    """Lee artículos desde un archivo CSV.
-    
-    Args:
-        ruta: Ruta al archivo CSV
-        
-    Returns:
-        List[Articulo]: Lista de artículos
-        
-    Raises:
-        FileNotFoundError: Si el archivo no existe
-    """
+    """Lee artículos desde un archivo CSV y asigna su departamento."""
     if not os.path.exists(ruta):
         raise FileNotFoundError(f"Archivo no encontrado: {ruta}")
     
@@ -196,13 +329,15 @@ def leer_csv(ruta: str) -> List[Articulo]:
     with open(ruta, encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for fila in reader:
+            revista = fila.get("revista", "Sin revista")
             articulo = Articulo(
                 fuente=fila.get("fuente", ""),
                 titulo=fila.get("titulo", "Sin título"),
                 autores=fila.get("autores", "Sin autores"),
-                revista=fila.get("revista", "Sin revista"),
+                revista=revista,
                 fecha=fila.get("fecha", "Sin fecha"),
                 doi=normalizar_doi(fila.get("doi", "")),
+                departamento=clasificar_journal(revista),
                 pmid=fila.get("pmid", ""),
                 resumen=fila.get("resumen", ""),
                 openalex_id=fila.get("openalex_id", ""),
@@ -215,16 +350,7 @@ def leer_csv(ruta: str) -> List[Articulo]:
 
 
 def filtrar_por_revistas(articulos: List[Articulo], revistas: List[str]) -> List[Articulo]:
-    """Filtra artículos por nombre de revista.
-    
-    Args:
-        articulos: Lista de artículos a filtrar
-        revistas: Lista de nombres de revistas (separados por coma en el input)
-        
-    Returns:
-        List[Articulo]: Lista de artículos filtrados
-    """
-    # Normalizar patrones de revista a minúsculas
+    """Filtra artículos por nombre de revista."""
     patrones = [r.strip().lower() for r in revistas if r.strip()]
     
     if not patrones:
@@ -232,7 +358,7 @@ def filtrar_por_revistas(articulos: List[Articulo], revistas: List[str]) -> List
     
     articulos_filtrados = [
         art for art in articulos
-        if any(p in art.revista.lower() for p in patrones)
+        if any(p in html.unescape(art.revista).lower() for p in patrones)
     ]
     
     logger.info(
@@ -242,134 +368,171 @@ def filtrar_por_revistas(articulos: List[Articulo], revistas: List[str]) -> List
     return articulos_filtrados
 
 
+def filtrar_por_departamentos(articulos: List[Articulo], departamentos: List[str]) -> List[Articulo]:
+    """Filtra artículos por departamento académico."""
+    patrones = [d.strip().lower() for d in departamentos if d.strip()]
+    
+    if not patrones:
+        return articulos
+    
+    articulos_filtrados = [
+        art for art in articulos
+        if any(p in art.departamento.lower() for p in patrones)
+    ]
+    
+    logger.info(
+        f"Filtrados {len(articulos_filtrados)} artículos "
+        f"de {len(articulos)} (departamentos: {', '.join(patrones)})"
+    )
+    return articulos_filtrados
+
+
 # =============================================================================
 # GENERACIÓN DE HTML
 # =============================================================================
 
 class GeneradorHTML:
-    """Genera el HTML del newsletter.
-    
-    Proporciona métodos para renderizar tarjetas de artículos,
-    secciones por revista y el documento HTML completo.
-    """
+    """Genera el HTML del newsletter a dos columnas agrupado por departamento."""
     
     def __init__(self):
         """Inicializa el generador HTML."""
         self.config = config
     
     def _escape(self, texto: str) -> str:
-        """Escapa texto para HTML.
-        
-        Args:
-            texto: Texto a escapar
-            
-        Returns:
-            str: Texto escapado
-        """
-        return html.escape(texto) if texto else ""
-    
-    def renderizar_tarjeta(self, articulo: Articulo, revista: str) -> str:
-        """Genera el HTML de una tarjeta de artículo.
-        
-        Args:
-            articulo: Artículo a renderizar
-            revista: Nombre de la revista (para contexto)
-            
-        Returns:
-            str: HTML de la tarjeta
-        """
-        # Escapar datos
+        """Desescapa entidades previas y escapa texto limpiamente para HTML."""
+        return html.escape(html.unescape(texto)) if texto else ""
+
+    def _renderizar_caja_articulo(self, articulo: Articulo) -> str:
+        """Genera la tabla interna (tarjeta) de un artículo sin el <td> contenedor."""
         titulo = self._escape(articulo.titulo)
         autores = self._escape(articulo.autores)
-        revista_esc = self._escape(revista)
+        revista_esc = self._escape(articulo.revista)
         
-        # Normalizar DOI
         doi_url = articulo.doi if articulo.doi.startswith("http") else articulo.doi
         doi_display = self._escape(articulo.doi)
-        
-        # URL de imagen (graphical abstract)
         imagen_url = articulo.graphical_abstract_url.strip()
         
-        # Bloque de imagen (opcional)
         bloque_img = ""
         if imagen_url:
             bloque_img = (
-                f'\n                      <p style="margin: 5px 0; text-align: center;">'
+                f'\n                      <p style="margin: 8px 0; text-align: center;">'
                 f'<img src="{imagen_url}" alt="Graphical Abstract" '
                 f'width="{self.config.ANCHO_IMAGEN}" '
                 f'style="max-width: 100%; width: auto; height: auto; '
                 f'display: block; margin: 0 auto; border: 0;" /></p>'
             )
         
-        # Bloque de autores (opcional)
         bloque_autores = ""
         if autores:
             bloque_autores = (
-                f'\n                      <p style="margin: 5px 0; font-size: 14px; '
+                f'\n                      <p style="margin: 5px 0; font-size: 13px; '
                 f'color: {self.config.COLOR_TEXTO_CLARO};">'
                 f'<strong>Autores:</strong> {autores}</p>'
             )
         
-        # Bloque de DOI (opcional)
         bloque_doi = ""
         if doi_url:
             bloque_doi = (
-                f'\n                      <p style="margin: 5px 0; font-size: 14px; '
-                f'color: {self.config.COLOR_TEXTO_CLARO};">'
+                f'\n                      <p style="margin: 5px 0 0 0; font-size: 13px; '
+                f'color: {self.config.COLOR_TEXTO_CLARO}; word-break: break-all;">'
                 f'<strong>DOI:</strong> <a href="{doi_url}" target="_blank">'
                 f'<font color="{self.config.COLOR_SECUNDARIO}" '
                 f'style="text-decoration: none; font-weight: bold;">'
                 f'{doi_display}</font></a></p>'
             )
         
-        # Renderizar tarjeta completa
-        return f"""              <tr>
-                <td width="100%" valign="top" style="padding: 10px;">
-                  <table width="100%" border="0" cellspacing="0" cellpadding="0" 
+        return f"""                  <table width="100%" border="0" cellspacing="0" cellpadding="0" 
                          bgcolor="{self.config.COLOR_FONDO_CARD}" 
                          style="border: 1px solid {self.config.COLOR_BORDE}; border-collapse: collapse;">
-                    <tr><td style="padding: 15px; word-wrap: break-word; overflow-wrap: break-word;">
-                      <h3 style="margin: 0 0 10px 0; color: {self.config.COLOR_TEXTO}; font-size: 16px;">{titulo}</h3>{bloque_img}
-                      <p style="margin: 5px 0; font-size: 14px; color: {self.config.COLOR_TEXTO_CLARO};">
+                    <tr><td style="padding: 12px; word-wrap: break-word; overflow-wrap: break-word;">
+                      <h3 style="margin: 0 0 8px 0; color: {self.config.COLOR_TEXTO}; font-size: 15px; line-height: 1.35;">{titulo}</h3>{bloque_img}
+                      <p style="margin: 5px 0; font-size: 13px; color: {self.config.COLOR_TEXTO_CLARO};">
                         <strong>Revista:</strong> 
                         <font color="{self.config.COLOR_PRIMARIO}"><i><b>{revista_esc}</b></i></font>
                       </p>{bloque_autores}{bloque_doi}
                     </td></tr>
-                  </table>
-                </td>
-              </tr>"""
+                  </table>"""
     
-    def renderizar_seccion_revista(self, revista: str, articulos: List[Articulo]) -> str:
-        """Genera el HTML de una sección por revista.
+    def renderizar_celda_tarjeta(self, articulo: Optional[Articulo]) -> str:
+        """Genera el HTML de una celda (<td>) con la tarjeta de un artículo."""
+        if articulo is None:
+            return '                <td class="columna-articulo" width="50%" valign="top" style="padding: 8px;"></td>'
+
+        caja_html = self._renderizar_caja_articulo(articulo)
+        return f"""                <td class="columna-articulo" width="50%" valign="top" style="padding: 8px;">
+{caja_html}
+                </td>"""
+
+    def renderizar_celda_departamento_unitario(self, item: Optional[Tuple[str, Articulo]]) -> str:
+        """Genera una celda (<td>) de 50% de ancho con el título del departamento y su único artículo."""
+        if item is None:
+            return '                <td class="columna-articulo" width="50%" valign="top" style="padding: 8px;"></td>'
+
+        departamento, articulo = item
+        depto_esc = self._escape(departamento)
+        caja_html = self._renderizar_caja_articulo(articulo)
+
+        return f"""                <td class="columna-articulo" width="50%" valign="top" style="padding: 15px 8px 8px 8px;">
+                  <h2 style="margin: 0 0 12px 0; color: {self.config.COLOR_PRIMARIO}; 
+                             font-size: 18px; font-family: Arial, sans-serif; 
+                             border-bottom: 2px solid {self.config.COLOR_PRIMARIO}; 
+                             padding-bottom: 6px; word-wrap: break-word;">{depto_esc}</h2>
+{caja_html}
+                </td>"""
+    
+    def renderizar_seccion_departamento(self, departamento: str, articulos: List[Articulo]) -> str:
+        """Genera el HTML de una sección por departamento con tarjetas en 2 columnas."""
+        # Ordenar alfabéticamente por revista dentro del departamento
+        articulos_ordenados = sorted(articulos, key=lambda a: html.unescape(a.revista).lower())
         
-        Args:
-            revista: Nombre de la revista
-            articulos: Lista de artículos de esta revista
+        filas = []
+        for i in range(0, len(articulos_ordenados), 2):
+            art_izq = articulos_ordenados[i]
+            art_der = articulos_ordenados[i + 1] if (i + 1) < len(articulos_ordenados) else None
             
-        Returns:
-            str: HTML de la sección
-        """
-        # Renderizar todas las tarjetas de artículos
-        tarjetas = "\n".join(
-            self.renderizar_tarjeta(art, revista) 
-            for art in articulos
-        )
+            celda_izq = self.renderizar_celda_tarjeta(art_izq)
+            celda_der = self.renderizar_celda_tarjeta(art_der)
+            
+            filas.append(f"              <tr>\n{celda_izq}\n{celda_der}\n              </tr>")
         
-        revista_esc = self._escape(revista)
+        tarjetas_html = "\n".join(filas)
+        depto_esc = self._escape(departamento)
         
         return f"""        <tr>
-          <td style="padding: 30px 0 0 0;">
+          <td style="padding: 25px 8px 0 8px;">
             <h2 style="margin: 0; color: {self.config.COLOR_PRIMARIO}; 
                        font-size: 20px; font-family: Arial, sans-serif; 
                        border-bottom: 2px solid {self.config.COLOR_PRIMARIO}; 
-                       padding-bottom: 10px;">{revista_esc}</h2>
+                       padding-bottom: 8px;">{depto_esc}</h2>
           </td>
         </tr>
         <tr>
+          <td style="padding: 6px 0;">
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" 
+                   style="border-collapse: collapse; table-layout: fixed;">
+{tarjetas_html}
+            </table>
+          </td>
+        </tr>"""
+
+    def renderizar_departamentos_unitarios(self, deptos_unitarios: List[Tuple[str, Articulo]]) -> str:
+        """Genera filas de 2 columnas colocando un departamento de 1 artículo al lado de otro."""
+        filas = []
+        for i in range(0, len(deptos_unitarios), 2):
+            item_izq = deptos_unitarios[i]
+            item_der = deptos_unitarios[i + 1] if (i + 1) < len(deptos_unitarios) else None
+
+            celda_izq = self.renderizar_celda_departamento_unitario(item_izq)
+            celda_der = self.renderizar_celda_departamento_unitario(item_der)
+
+            filas.append(f"              <tr>\n{celda_izq}\n{celda_der}\n              </tr>")
+
+        filas_html = "\n".join(filas)
+        return f"""        <tr>
           <td style="padding: 10px 0;">
             <table width="100%" border="0" cellspacing="0" cellpadding="0" 
                    style="border-collapse: collapse; table-layout: fixed;">
-{tarjetas}
+{filas_html}
             </table>
           </td>
         </tr>"""
@@ -380,26 +543,33 @@ class GeneradorHTML:
         año: int, 
         mes: int
     ) -> str:
-        """Genera el HTML completo del newsletter.
-        
-        Args:
-            articulos: Lista de todos los artículos
-            año: Año del newsletter
-            mes: Mes del newsletter
-            
-        Returns:
-            str: HTML completo del newsletter
-        """
-        # Agrupar artículos por revista
-        grupos = defaultdict(list)
+        """Genera el HTML completo del newsletter agrupado por departamento."""
+        # Agrupar artículos por departamento
+        grupos: Dict[str, List[Articulo]] = defaultdict(list)
         for art in articulos:
-            revista = art.revista if art.revista else "Sin revista"
-            grupos[revista].append(art)
+            grupos[art.departamento].append(art)
         
-        # Renderizar secciones para cada revista
+        # Respetar el orden configurado de departamentos (y al final cualquier categoría extra)
+        orden_claves = list(ORDEN_DEPARTAMENTOS) + [
+            d for d in grupos.keys() if d not in ORDEN_DEPARTAMENTOS
+        ]
+        
+        # Separar departamentos con múltiples artículos de los que tienen un solo artículo
         secciones = []
-        for revista, arts in grupos.items():
-            secciones.append(self.renderizar_seccion_revista(revista, arts))
+        deptos_unitarios: List[Tuple[str, Articulo]] = []
+
+        for depto in orden_claves:
+            arts = grupos.get(depto, [])
+            if not arts:
+                continue
+            if len(arts) == 1:
+                deptos_unitarios.append((depto, arts[0]))
+            else:
+                secciones.append(self.renderizar_seccion_departamento(depto, arts))
+        
+        # Agregar los departamentos con un solo artículo emparejados lado a lado
+        if deptos_unitarios:
+            secciones.append(self.renderizar_departamentos_unitarios(deptos_unitarios))
         
         # Formatear fecha legible
         mes_nombre = self.config.MESES.get(mes, "")
@@ -416,6 +586,18 @@ class GeneradorHTML:
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <title>Newsletter - Facultad de Química UNAM</title>
+<style type="text/css">
+  @media only screen and (max-width: 600px) {{
+    .contenedor-principal {{
+      width: 100% !important;
+    }}
+    .columna-articulo {{
+      display: block !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }}
+  }}
+</style>
 </head>
 <body style="margin: 0; padding: 0; font-family: Arial, sans-serif; 
              line-height: 1.5; color: {self.config.COLOR_TEXTO}; 
@@ -424,15 +606,19 @@ class GeneradorHTML:
        bgcolor="{self.config.COLOR_FONDO}" style="border-collapse: collapse;">
   <tr>
     <td align="center" valign="top">
-      <table width="{self.config.ANCHO_EMAIL}" border="0" cellspacing="0" cellpadding="0" 
+      <table class="contenedor-principal" width="{self.config.ANCHO_EMAIL}" border="0" cellspacing="0" cellpadding="0" 
              style="border-collapse: collapse; table-layout: fixed;">
         <!-- Encabezado -->
         <tr>
           <td bgcolor="{self.config.COLOR_PRIMARIO}" 
               style="padding: 20px; text-align: center;">
             <h1 style="margin: 0; color: white; font-size: 24px; font-family: Arial, sans-serif;">
-              📰 Newsletter - Facultad de Química UNAM
+              📰 Newsletter
             </h1>
+            <p style="margin: 10px 0 0 0; color: white; font-size: 16px; 
+                      font-family: Arial, sans-serif;">
+              Facultad de Química, UNAM
+            </p>
             <p style="margin: 10px 0 0 0; color: white; font-size: 16px; 
                       font-family: Arial, sans-serif;">
               Artículos publicados en {fecha_legible}
@@ -465,11 +651,7 @@ class GeneradorHTML:
 # =============================================================================
 
 def main():
-    """Función principal del script.
-    
-    Orquesta la lectura del CSV, filtrado, generación de HTML y guardado.
-    """
-    # Parsear argumentos
+    """Función principal del script."""
     parser = argparse.ArgumentParser(
         description="Generar newsletter HTML desde artículos de la FQ UNAM."
     )
@@ -480,6 +662,10 @@ def main():
     parser.add_argument(
         "--revistas",
         help="Revistas a filtrar, separadas por coma (ej: 'JCTC,Accounts of chemical research')"
+    )
+    parser.add_argument(
+        "--departamentos",
+        help="Departamentos a filtrar, separados por coma (ej: 'Fisicoquímica,Química Orgánica')"
     )
     parser.add_argument(
         "--fecha",
@@ -517,9 +703,11 @@ def main():
     # Leer artículos
     articulos = leer_csv(ruta_csv)
     
-    # Filtrar por revistas si se especifica
+    # Filtrar por revistas o departamentos si se especifica
     if args.revistas:
         articulos = filtrar_por_revistas(articulos, args.revistas.split(","))
+    if args.departamentos:
+        articulos = filtrar_por_departamentos(articulos, args.departamentos.split(","))
     
     # Verificar que hay artículos
     if not articulos:
