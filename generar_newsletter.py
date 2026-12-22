@@ -1,15 +1,7 @@
-#!/usr/bin/env python3
 """Genera un newsletter mensual en HTML (1 columna, apto para email) desde un CSV.
 
 Este script toma un archivo CSV generado por buscar_articulos_fq_unam.py y
 produce un newsletter en formato HTML apto para correo electrónico.
-
-Características:
-    - Diseño de 1 columna (600px) compatible con la mayoría de clientes de email
-    - Agrupación automática de artículos por revista
-    - Inclusión de graphical abstracts (imágenes) cuando están disponibles
-    - Estilo visual consistente con la identidad de la UNAM
-    - Filtro opcional por revistas específicas
 
 Uso:
     python generar_newsletter.py                              # Mes anterior, todas las revistas
